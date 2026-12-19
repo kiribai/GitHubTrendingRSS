@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Text Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of Text on GitHub</description>
+    
+    <pubDate>Sat, 19 Dec 2026 06:13:04 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>hagezi/dns-blocklists</title>
+      <link>https://github.com/hagezi/dns-blocklists</link>
+      <description>&lt;p&gt;DNS-Blocklists: For a better internet - keep the internet clean!&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ea673b721142666621e47b66dc4b7a416f003b94b3e64699c42446e426cf8719/hagezi/dns-blocklists" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>
