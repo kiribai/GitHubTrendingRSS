@@ -1,0 +1,1099 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub C Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of C on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 07:58:22 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>FreeRTOS/FreeRTOS-Kernel</title>
+      <link>https://github.com/FreeRTOS/FreeRTOS-Kernel</link>
+      <description>&lt;p&gt;FreeRTOS kernel files only, submoduled into https://github.com/FreeRTOS/FreeRTOS and various other repos.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.FreeRTOS.org&quot;&gt;https://www.FreeRTOS.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/FreeRTOS/FreeRTOS-Kernel/actions/workflows/unit-tests.yml?query=branch%3Amain+event%3Apush+workflow%3A%22CMock+Unit+Tests%22++&quot;&gt;&lt;img src=&quot;https://github.com/FreeRTOS/FreeRTOS-Kernel/actions/workflows/unit-tests.yml/badge.svg?branch=main&amp;amp;event=push&quot; alt=&quot;CMock Unit Tests&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://codecov.io/gh/FreeRTOS/FreeRTOS-Kernel&quot;&gt;&lt;img src=&quot;https://app.codecov.io/gh/FreeRTOS/FreeRTOS-Kernel/badge.svg?branch=main&quot; alt=&quot;codecov&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;h2&gt;Getting started&lt;/h2&gt; 
+&lt;p&gt;This repository contains FreeRTOS kernel source/header files and kernel ports only. This repository is referenced as a submodule in &lt;a href=&quot;https://github.com/FreeRTOS/FreeRTOS&quot;&gt;FreeRTOS/FreeRTOS&lt;/a&gt; repository, which contains pre-configured demo application projects under &lt;code&gt;FreeRTOS/Demo&lt;/code&gt; directory.&lt;/p&gt; 
+&lt;p&gt;The easiest way to use FreeRTOS is to start with one of the pre-configured demo application projects. That way you will have the correct FreeRTOS source files included, and the correct include paths configured. Once a demo application is building and executing you can remove the demo application files, and start to add in your own application source files. See the &lt;a href=&quot;https://www.freertos.org/Documentation/01-FreeRTOS-quick-start/01-Beginners-guide/02-Quick-start-guide&quot;&gt;FreeRTOS Kernel Quick Start Guide&lt;/a&gt; for detailed instructions and other useful links.&lt;/p&gt; 
+&lt;p&gt;Additionally, for FreeRTOS kernel feature information refer to the &lt;a href=&quot;https://www.freertos.org/Documentation/02-Kernel/02-Kernel-features/00-Developer-docs&quot;&gt;Developer Documentation&lt;/a&gt;, and &lt;a href=&quot;https://www.freertos.org/Documentation/02-Kernel/04-API-references/01-Task-creation/00-TaskHandle&quot;&gt;API Reference&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;Also for contributing and creating a Pull Request please refer to &lt;a href=&quot;https://raw.githubusercontent.com/FreeRTOS/FreeRTOS-Kernel/main/.github/CONTRIBUTING.md#contributing-via-pull-request&quot;&gt;the instructions here&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;FreeRTOS-Kernel V11.1.0 &lt;a href=&quot;https://github.com/FreeRTOS/FreeRTOS-Kernel/tree/V11.1.0&quot;&gt;source code&lt;/a&gt; is part of the &lt;a href=&quot;https://github.com/FreeRTOS/FreeRTOS-LTS/tree/202406-LTS&quot;&gt;FreeRTOS 202406.00 LTS&lt;/a&gt; release.&lt;/strong&gt;&lt;/p&gt; 
+&lt;h3&gt;Getting help&lt;/h3&gt; 
+&lt;p&gt;If you have any questions or need assistance troubleshooting your FreeRTOS project, we have an active community that can help on the &lt;a href=&quot;https://forums.freertos.org&quot;&gt;FreeRTOS Community Support Forum&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;To consume FreeRTOS-Kernel&lt;/h2&gt; 
+&lt;h3&gt;Consume with CMake&lt;/h3&gt; 
+&lt;p&gt;If using CMake, it is recommended to use this repository using FetchContent. Add the following into your project&#39;s main or a subdirectory&#39;s &lt;code&gt;CMakeLists.txt&lt;/code&gt;:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Define the source and version/tag you want to use:&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-cmake&quot;&gt;FetchContent_Declare( freertos_kernel
+  GIT_REPOSITORY https://github.com/FreeRTOS/FreeRTOS-Kernel.git
+  GIT_TAG        main #Note: Best practice to use specific git-hash or tagged version
+)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;In case you prefer to add it as a git submodule, do:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;git submodule add https://github.com/FreeRTOS/FreeRTOS-Kernel.git &amp;lt;path of the submodule&amp;gt;
+git submodule update --init
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Add a freertos_config library (typically an INTERFACE library) The following assumes the directory structure: 
+  &lt;ul&gt; 
+   &lt;li&gt;&lt;code&gt;include/FreeRTOSConfig.h&lt;/code&gt;&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-cmake&quot;&gt;add_library(freertos_config INTERFACE)
+
+target_include_directories(freertos_config SYSTEM
+INTERFACE
+    include
+)
+
+target_compile_definitions(freertos_config
+  INTERFACE
+    projCOVERAGE_TEST=0
+)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;In case you installed FreeRTOS-Kernel as a submodule, you will have to add it as a subdirectory:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-cmake&quot;&gt;add_subdirectory(${FREERTOS_PATH})
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Configure the FreeRTOS-Kernel and make it available 
+  &lt;ul&gt; 
+   &lt;li&gt;this particular example supports a native and cross-compiled build option.&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-cmake&quot;&gt;set( FREERTOS_HEAP &quot;4&quot; CACHE STRING &quot;&quot; FORCE)
+# Select the native compile PORT
+set( FREERTOS_PORT &quot;GCC_POSIX&quot; CACHE STRING &quot;&quot; FORCE)
+# Select the cross-compile PORT
+if (CMAKE_CROSSCOMPILING)
+  set(FREERTOS_PORT &quot;GCC_ARM_CA9&quot; CACHE STRING &quot;&quot; FORCE)
+endif()
+
+FetchContent_MakeAvailable(freertos_kernel)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;In case of cross compilation, you should also add the following to &lt;code&gt;freertos_config&lt;/code&gt;:&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-cmake&quot;&gt;target_compile_definitions(freertos_config INTERFACE ${definitions})
+target_compile_options(freertos_config INTERFACE ${options})
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h3&gt;Consuming stand-alone - Cloning this repository&lt;/h3&gt; 
+&lt;p&gt;To clone using HTTPS:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;git clone https://github.com/FreeRTOS/FreeRTOS-Kernel.git
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Using SSH:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;git clone git@github.com:FreeRTOS/FreeRTOS-Kernel.git
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;Repository structure&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt; &lt;p&gt;The root of this repository contains the three files that are common to every port - list.c, queue.c and tasks.c. The kernel is contained within these three files. croutine.c implements the optional co-routine functionality - which is normally only used on very memory limited systems.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;The &lt;code&gt;./portable&lt;/code&gt; directory contains the files that are specific to a particular microcontroller and/or compiler. See the readme file in the &lt;code&gt;./portable&lt;/code&gt; directory for more information.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;The &lt;code&gt;./include&lt;/code&gt; directory contains the real time kernel header files.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;The &lt;code&gt;./examples/template_configuration&lt;/code&gt; directory contains a sample &lt;code&gt;FreeRTOSConfig.h&lt;/code&gt; to help jumpstart a new project. See the &lt;a href=&quot;https://raw.githubusercontent.com/FreeRTOS/FreeRTOS-Kernel/main/examples/template_configuration/FreeRTOSConfig.h&quot;&gt;FreeRTOSConfig.h&lt;/a&gt; file for instructions.&lt;/p&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Code Formatting&lt;/h3&gt; 
+&lt;p&gt;FreeRTOS files are formatted using the &quot;&lt;a href=&quot;https://github.com/uncrustify/uncrustify&quot;&gt;uncrustify&lt;/a&gt;&quot; tool. The configuration file used by uncrustify can be found in the &lt;a href=&quot;https://github.com/FreeRTOS/CI-CD-Github-Actions&quot;&gt;FreeRTOS/CI-CD-GitHub-Actions&#39;s&lt;/a&gt; &lt;a href=&quot;https://github.com/FreeRTOS/CI-CD-Github-Actions/tree/main/formatting&quot;&gt;uncrustify.cfg&lt;/a&gt; file.&lt;/p&gt; 
+&lt;h3&gt;Line Endings&lt;/h3&gt; 
+&lt;p&gt;File checked into the FreeRTOS-Kernel repository use unix-style LF line endings for the best compatibility with git.&lt;/p&gt; 
+&lt;p&gt;For optimal compatibility with Microsoft Windows tools, it is best to enable the git autocrlf feature. You can enable this setting for the current repository using the following command:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;git config core.autocrlf true
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h3&gt;Git History Optimizations&lt;/h3&gt; 
+&lt;p&gt;Some commits in this repository perform large refactors which touch many lines and lead to unwanted behavior when using the &lt;code&gt;git blame&lt;/code&gt; command. You can configure git to ignore the list of large refactor commits in this repository with the following command:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;git config blame.ignoreRevsFile .git-blame-ignore-revs
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h3&gt;Spelling and Formatting&lt;/h3&gt; 
+&lt;p&gt;We recommend using &lt;a href=&quot;https://code.visualstudio.com&quot;&gt;Visual Studio Code&lt;/a&gt;, commonly referred to as VSCode, when working on the FreeRTOS-Kernel. The FreeRTOS-Kernel also uses &lt;a href=&quot;https://cspell.org/&quot;&gt;cSpell&lt;/a&gt; as part of its spelling check. The config file for which can be found at &lt;a href=&quot;https://raw.githubusercontent.com/FreeRTOS/FreeRTOS-Kernel/main/cspell.config.yaml&quot;&gt;cspell.config.yaml&lt;/a&gt; There is additionally a &lt;a href=&quot;https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker&quot;&gt;cSpell plugin for VSCode&lt;/a&gt; that can be used as well. &lt;em&gt;&lt;a href=&quot;https://raw.githubusercontent.com/FreeRTOS/FreeRTOS-Kernel/main/.github/.cSpellWords.txt&quot;&gt;.cSpellWords.txt&lt;/a&gt;&lt;/em&gt; contains words that are not traditionally found in an English dictionary. It is used by the spellchecker to verify the various jargon, variable names, and other odd words used in the FreeRTOS code base are correct. If your pull request fails to pass the spelling and you believe this is a mistake, then add the word to &lt;em&gt;&lt;a href=&quot;https://raw.githubusercontent.com/FreeRTOS/FreeRTOS-Kernel/main/.github/.cSpellWords.txt&quot;&gt;.cSpellWords.txt&lt;/a&gt;&lt;/em&gt;. When adding a word please then sort the list, which can be done by running the bash command: &lt;code&gt;sort -u .cSpellWords.txt -o .cSpellWords.txt&lt;/code&gt; Note that only the FreeRTOS-Kernel Source Files, &lt;a href=&quot;https://raw.githubusercontent.com/FreeRTOS/FreeRTOS-Kernel/main/include&quot;&gt;include&lt;/a&gt;, &lt;a href=&quot;https://raw.githubusercontent.com/FreeRTOS/FreeRTOS-Kernel/main/portable/MemMang&quot;&gt;portable/MemMang&lt;/a&gt;, and &lt;a href=&quot;https://raw.githubusercontent.com/FreeRTOS/FreeRTOS-Kernel/main/portable/Common&quot;&gt;portable/Common&lt;/a&gt; files are checked for proper spelling, and formatting at this time.&lt;/p&gt; 
+&lt;h2&gt;Third Party Tools&lt;/h2&gt; 
+&lt;p&gt;Visit &lt;a href=&quot;https://raw.githubusercontent.com/FreeRTOS/FreeRTOS-Kernel/main/.github/third_party_tools.md&quot;&gt;this link&lt;/a&gt; for detailed information about third-party tools with FreeRTOS support.&lt;/p&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/207354223/e63e2500-de4a-11ea-8461-0b7548012ab6" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>valkey-io/valkey</title>
+      <link>https://github.com/valkey-io/valkey</link>
+      <description>&lt;p&gt;A flexible distributed key-value database that is optimized for caching and other realtime workloads.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://valkey.io&quot;&gt;https://valkey.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;p&gt;&lt;a href=&quot;https://codecov.io/gh/valkey-io/valkey&quot;&gt;&lt;img src=&quot;https://codecov.io/gh/valkey-io/valkey/graph/badge.svg?token=KYYSJAYC5F&quot; alt=&quot;codecov&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://securityscorecards.dev/viewer/?uri=github.com/valkey-io/valkey&quot;&gt;&lt;img src=&quot;https://api.securityscorecards.dev/projects/github.com/valkey-io/valkey/badge&quot; alt=&quot;OpenSSF Scorecard&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;This project was forked from the open source Redis project right before the transition to their new source available licenses.&lt;/p&gt; 
+&lt;p&gt;This README is just a fast &lt;em&gt;quick start&lt;/em&gt; document. More details can be found under &lt;a href=&quot;https://valkey.io/&quot;&gt;valkey.io&lt;/a&gt;&lt;/p&gt; 
+&lt;h1&gt;What is Valkey?&lt;/h1&gt; 
+&lt;p&gt;Valkey is a high-performance data structure server that primarily serves key/value workloads. It supports a wide range of native structures and an extensible plugin system for adding new data structures and access patterns.&lt;/p&gt; 
+&lt;h1&gt;Building Valkey using &lt;code&gt;Makefile&lt;/code&gt;&lt;/h1&gt; 
+&lt;p&gt;Valkey can be compiled and used on Linux, macOS, OpenBSD, NetBSD, FreeBSD. We support big endian and little endian architectures, and both 32 bit and 64 bit systems.&lt;/p&gt; 
+&lt;p&gt;It may compile on Solaris derived systems (for instance SmartOS) but our support for this platform is &lt;em&gt;best effort&lt;/em&gt; and Valkey is not guaranteed to work as well as in Linux, macOS, and *BSD.&lt;/p&gt; 
+&lt;p&gt;It is as simple as:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% make
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;To build with TLS support, you&#39;ll need OpenSSL development libraries (e.g. libssl-dev on Debian/Ubuntu).&lt;/p&gt; 
+&lt;p&gt;To build TLS support as Valkey built-in:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% make BUILD_TLS=yes
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;To build TLS as Valkey module:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% make BUILD_TLS=module
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Note that sentinel mode does not support TLS module.&lt;/p&gt; 
+&lt;p&gt;To build with experimental RDMA support you&#39;ll need RDMA development libraries (e.g. librdmacm-dev and libibverbs-dev on Debian/Ubuntu).&lt;/p&gt; 
+&lt;p&gt;To build RDMA support as Valkey built-in:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% make BUILD_RDMA=yes
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;To build RDMA as Valkey module:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% make BUILD_RDMA=module
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;To build with systemd support, you&#39;ll need systemd development libraries (such as libsystemd-dev on Debian/Ubuntu or systemd-devel on CentOS) and run:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% make USE_SYSTEMD=yes
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;To build with enhanced stack traces that include file names and line numbers for all functions (including static functions), use libbacktrace:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% make USE_LIBBACKTRACE=yes
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Streaming RDB and replication compression can use Zstandard 1.4.7 or newer. Its static archive is required because Valkey uses Zstandard&#39;s static-linking-only custom allocator APIs to include codec allocations in memory accounting. Use &lt;code&gt;make BUILD_ZSTD=yes&lt;/code&gt; to enable Zstandard support, and optionally set &lt;code&gt;ZSTD_PREFIX&lt;/code&gt; for a custom installation.&lt;/p&gt; 
+&lt;p&gt;To build Valkey without the Lua engine:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% make BUILD_LUA=no
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;To append a suffix to Valkey program names, use:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% make PROG_SUFFIX=&quot;-alt&quot;
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;You can build a 32 bit Valkey binary using:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% make 32bit
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;After building Valkey, it is a good idea to test it using:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% make test
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;The above runs the main integration tests. Additional tests are started using:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% make test-unit     # Unit tests
+% make test-modules  # Tests of the module API
+% make test-sentinel # Valkey Sentinel integration tests
+% make test-cluster  # Valkey Cluster integration tests
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;More about running the integration tests can be found in &lt;a href=&quot;https://raw.githubusercontent.com/valkey-io/valkey/unstable/tests/README.md&quot;&gt;tests/README.md&lt;/a&gt; and for unit tests, see &lt;a href=&quot;https://raw.githubusercontent.com/valkey-io/valkey/unstable/src/unit/README.md&quot;&gt;src/unit/README.md&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Performance monitoring&lt;/h2&gt; 
+&lt;p&gt;Valkey Performance Dashboards provide a consolidated view of throughput trends across versions, helping contributors validate improvements and identify regressions quickly.&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://valkey.io/performance/&quot;&gt;Performance Overview&lt;/a&gt; - Compare throughput across Valkey versions&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://perf-dashboard.valkey.io/public-dashboards/3e45bf8ded3043edaa941331cd1a94e2&quot;&gt;Unstable Branch Dashboard&lt;/a&gt; - Track performance of all commits in the unstable branch&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Fixing build problems with dependencies or cached build options&lt;/h2&gt; 
+&lt;p&gt;Valkey has some dependencies which are included in the &lt;code&gt;deps&lt;/code&gt; directory. &lt;code&gt;make&lt;/code&gt; does not automatically rebuild dependencies even if something in the source code of dependencies changes.&lt;/p&gt; 
+&lt;p&gt;When you update the source code with &lt;code&gt;git pull&lt;/code&gt; or when code inside the dependencies tree is modified in any other way, make sure to use the following command in order to really clean everything and rebuild from scratch:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% make distclean
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;This will clean: jemalloc, lua, libvalkey, linenoise and other dependencies.&lt;/p&gt; 
+&lt;p&gt;Also if you force certain build options like 32bit target, no C compiler optimizations (for debugging purposes), and other similar build time options, those options are cached indefinitely until you issue a &lt;code&gt;make distclean&lt;/code&gt; command.&lt;/p&gt; 
+&lt;h2&gt;Fixing problems building 32 bit binaries&lt;/h2&gt; 
+&lt;p&gt;If after building Valkey with a 32 bit target you need to rebuild it with a 64 bit target, or the other way around, you need to perform a &lt;code&gt;make distclean&lt;/code&gt; in the root directory of the Valkey distribution.&lt;/p&gt; 
+&lt;p&gt;In case of build errors when trying to build a 32 bit binary of Valkey, try the following steps:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Install the package libc6-dev-i386 (also try g++-multilib).&lt;/li&gt; 
+ &lt;li&gt;Try using the following command line instead of &lt;code&gt;make 32bit&lt;/code&gt;: &lt;code&gt;make CFLAGS=&quot;-m32 -march=native&quot; LDFLAGS=&quot;-m32&quot;&lt;/code&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Allocator&lt;/h2&gt; 
+&lt;p&gt;Selecting a non-default memory allocator when building Valkey is done by setting the &lt;code&gt;MALLOC&lt;/code&gt; environment variable. Valkey is compiled and linked against libc malloc by default, with the exception of jemalloc being the default on Linux systems. This default was picked because jemalloc has proven to have fewer fragmentation problems than libc malloc.&lt;/p&gt; 
+&lt;p&gt;To force compiling against libc malloc, use:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% make MALLOC=libc
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;To compile against jemalloc on Mac OS X systems, use:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% make MALLOC=jemalloc
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;To link against the jemalloc installed on the system instead of the bundled copy in &lt;code&gt;deps/jemalloc&lt;/code&gt;, you&#39;ll need the jemalloc development package (e.g. libjemalloc-dev on Debian/Ubuntu or jemalloc-devel on Fedora/RHEL) and run:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% make MALLOC=system-jemalloc
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;The system library is usually built with different options than the bundled one, so active defragmentation is not available in this mode.&lt;/p&gt; 
+&lt;h2&gt;Monotonic clock&lt;/h2&gt; 
+&lt;p&gt;By default, Valkey uses the processor&#39;s internal instruction clock (TSC on x86, CNTVCT on ARM) for monotonic time tracking, which provides approximately 3x faster time access compared to POSIX clock_gettime (~10-30ns vs ~100ns). This is enabled by default on supported architectures (x86_64 Linux and aarch64) and automatically falls back to POSIX clock_gettime on unsupported systems.&lt;/p&gt; 
+&lt;p&gt;For more information about processor clock usage, see: &lt;a href=&quot;http://oliveryang.net/2015/09/pitfalls-of-TSC-usage/&quot;&gt;http://oliveryang.net/2015/09/pitfalls-of-TSC-usage/&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;To disable the processor clock and force POSIX clock_gettime, use:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% make CFLAGS=&quot;-DNO_PROCESSOR_CLOCK&quot;
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;Verbose build&lt;/h2&gt; 
+&lt;p&gt;Valkey will build with a user-friendly colorized output by default. If you want to see a more verbose output, use the following:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% make V=1
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h1&gt;Running Valkey&lt;/h1&gt; 
+&lt;p&gt;To run Valkey with the default configuration, just type:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% cd src
+% ./valkey-server
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;If you want to provide your valkey.conf, you have to run it using an additional parameter (the path of the configuration file):&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% cd src
+% ./valkey-server /path/to/valkey.conf
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;It is possible to alter the Valkey configuration by passing parameters directly as options using the command line. Examples:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% ./valkey-server --port 9999 --replicaof 127.0.0.1 6379
+% ./valkey-server /etc/valkey/6379.conf --loglevel debug
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;All the options in valkey.conf are also supported as options using the command line, with exactly the same name.&lt;/p&gt; 
+&lt;h1&gt;Running Valkey with TLS:&lt;/h1&gt; 
+&lt;h2&gt;Running manually&lt;/h2&gt; 
+&lt;p&gt;To manually run a Valkey server with TLS mode (assuming &lt;code&gt;./utils/gen-test-certs.sh&lt;/code&gt; was invoked so sample certificates/keys are available):&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt; &lt;p&gt;TLS built-in mode:&lt;/p&gt; &lt;pre&gt;&lt;code&gt;./src/valkey-server --tls-port 6379 --port 0 \
+    --tls-cert-file ./tests/tls/valkey.crt \
+    --tls-key-file ./tests/tls/valkey.key \
+    --tls-ca-cert-file ./tests/tls/ca.crt
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;TLS module mode:&lt;/p&gt; &lt;pre&gt;&lt;code&gt;./src/valkey-server --tls-port 6379 --port 0 \
+    --tls-cert-file ./tests/tls/valkey.crt \
+    --tls-key-file ./tests/tls/valkey.key \
+    --tls-ca-cert-file ./tests/tls/ca.crt \
+    --loadmodule src/valkey-tls.so
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Note that you can disable TCP by specifying &lt;code&gt;--port 0&lt;/code&gt; explicitly. It&#39;s also possible to have both TCP and TLS available at the same time, but you&#39;ll have to assign different ports.&lt;/p&gt; 
+&lt;p&gt;Use &lt;code&gt;valkey-cli&lt;/code&gt; to connect to the Valkey server:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;./src/valkey-cli --tls \
+    --cert ./tests/tls/valkey.crt \
+    --key ./tests/tls/valkey.key \
+    --cacert ./tests/tls/ca.crt
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Specifying &lt;code&gt;--tls-replication yes&lt;/code&gt; makes a replica connect to the primary.&lt;/p&gt; 
+&lt;p&gt;Using &lt;code&gt;--tls-cluster yes&lt;/code&gt; makes Valkey Cluster use TLS across nodes.&lt;/p&gt; 
+&lt;h1&gt;Running Valkey with RDMA:&lt;/h1&gt; 
+&lt;p&gt;Note that Valkey Over RDMA is an experimental feature. It may be changed or removed in any minor or major version. Currently, it is only supported on Linux.&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt; &lt;p&gt;RDMA built-in mode:&lt;/p&gt; &lt;pre&gt;&lt;code&gt;./src/valkey-server --protected-mode no \
+     --rdma-bind 192.168.122.100 --rdma-port 6379
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;RDMA module mode:&lt;/p&gt; &lt;pre&gt;&lt;code&gt;./src/valkey-server --protected-mode no \
+     --loadmodule src/valkey-rdma.so --rdma-bind 192.168.122.100 --rdma-port 6379
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;It&#39;s possible to change bind address/port of RDMA by runtime command:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;192.168.122.100:6379&amp;gt; CONFIG SET rdma-port 6380
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;It&#39;s also possible to have both RDMA and TCP available, and there is no conflict of TCP(6379) and RDMA(6379), Ex:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% ./src/valkey-server --protected-mode no \
+     --loadmodule src/valkey-rdma.so --rdma-bind 192.168.122.100 --rdma-port 6379 \
+     --port 6379
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Note that the network card (192.168.122.100 of this example) should support RDMA. To test a server supports RDMA or not:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% rdma res show (a new version iproute2 package)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Or:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% ibv_devices
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h1&gt;Playing with Valkey&lt;/h1&gt; 
+&lt;p&gt;You can use valkey-cli to play with Valkey. Start a valkey-server instance, then in another terminal try the following:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% cd src
+% ./valkey-cli
+valkey&amp;gt; ping
+PONG
+valkey&amp;gt; set foo bar
+OK
+valkey&amp;gt; get foo
+&quot;bar&quot;
+valkey&amp;gt; incr mycounter
+(integer) 1
+valkey&amp;gt; incr mycounter
+(integer) 2
+valkey&amp;gt;
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h1&gt;Installing Valkey&lt;/h1&gt; 
+&lt;p&gt;In order to install Valkey binaries into /usr/local/bin, just use:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% make install
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;You can use &lt;code&gt;make PREFIX=/some/other/directory install&lt;/code&gt; if you wish to use a different destination.&lt;/p&gt; 
+&lt;p&gt;&lt;em&gt;Note&lt;/em&gt;: For compatibility with Redis, we create symlinks from the Redis names (&lt;code&gt;redis-server&lt;/code&gt;, &lt;code&gt;redis-cli&lt;/code&gt;, etc.) to the Valkey binaries installed by &lt;code&gt;make install&lt;/code&gt;. The symlinks are created in same directory as the Valkey binaries. The symlinks are removed when using &lt;code&gt;make uninstall&lt;/code&gt;. The creation of the symlinks can be skipped by setting the makefile variable &lt;code&gt;USE_REDIS_SYMLINKS=no&lt;/code&gt;.&lt;/p&gt; 
+&lt;p&gt;&lt;code&gt;make install&lt;/code&gt; will just install binaries in your system, but will not configure init scripts and configuration files in the appropriate place. This is not needed if you just want to play a bit with Valkey, but if you are installing it the proper way for a production system, we have a script that does this for Ubuntu and Debian systems:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;% cd utils
+% ./install_server.sh
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;&lt;em&gt;Note&lt;/em&gt;: &lt;code&gt;install_server.sh&lt;/code&gt; will not work on macOS; it is built for Linux only.&lt;/p&gt; 
+&lt;p&gt;The script will ask you a few questions and will setup everything you need to run Valkey properly as a background daemon that will start again on system reboots.&lt;/p&gt; 
+&lt;p&gt;You&#39;ll be able to stop and start Valkey using the script named &lt;code&gt;/etc/init.d/valkey_&amp;lt;portnumber&amp;gt;&lt;/code&gt;, for instance &lt;code&gt;/etc/init.d/valkey_6379&lt;/code&gt;.&lt;/p&gt; 
+&lt;h1&gt;Building using &lt;code&gt;CMake&lt;/code&gt;&lt;/h1&gt; 
+&lt;p&gt;In addition to the traditional &lt;code&gt;Makefile&lt;/code&gt; build, Valkey supports an alternative, &lt;strong&gt;experimental&lt;/strong&gt;, build system using &lt;code&gt;CMake&lt;/code&gt;.&lt;/p&gt; 
+&lt;p&gt;To build and install &lt;code&gt;Valkey&lt;/code&gt;, in &lt;code&gt;Release&lt;/code&gt; mode (an optimized build), type this into your terminal:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;mkdir build-release
+cd $_
+cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/valkey
+sudo make install
+# Valkey is now installed under /opt/valkey
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Other options supported by Valkey&#39;s &lt;code&gt;CMake&lt;/code&gt; build system:&lt;/p&gt; 
+&lt;h2&gt;Special build flags&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;code&gt;-DBUILD_TLS=&amp;lt;yes|no&amp;gt;&lt;/code&gt; enable TLS build for Valkey. Default: &lt;code&gt;no&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;-DBUILD_RDMA=&amp;lt;no|module&amp;gt;&lt;/code&gt; enable RDMA module build (only module mode supported). Default: &lt;code&gt;no&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;-DBUILD_ZSTD=&amp;lt;yes|no&amp;gt;&lt;/code&gt; configure Zstandard streaming compression support. Default: &lt;code&gt;no&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;-DBUILD_MALLOC=&amp;lt;libc|jemalloc|system-jemalloc|tcmalloc|tcmalloc_minimal&amp;gt;&lt;/code&gt; choose the allocator to use. &lt;code&gt;system-jemalloc&lt;/code&gt; links the jemalloc installed on the system instead of the bundled copy, without active defragmentation. Default on Linux: &lt;code&gt;jemalloc&lt;/code&gt;, for other OS: &lt;code&gt;libc&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;-DBUILD_SANITIZER=&amp;lt;address|thread|undefined&amp;gt;&lt;/code&gt; build with address sanitizer enabled. Default: disabled (no sanitizer)&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;-DBUILD_UNIT_GTESTS=[yes|no]&lt;/code&gt; when set, the build will produce unit tests executable &lt;code&gt;valkey-unit-gtests&lt;/code&gt;. Default: &lt;code&gt;no&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;-DBUILD_TEST_MODULES=[yes|no]&lt;/code&gt; when set, the build will include the modules located under the &lt;code&gt;tests/modules&lt;/code&gt; folder. Default: &lt;code&gt;no&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;-DBUILD_EXAMPLE_MODULES=[yes|no]&lt;/code&gt; when set, the build will include the example modules located under the &lt;code&gt;src/modules&lt;/code&gt; folder. Default: &lt;code&gt;no&lt;/code&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Common flags&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;code&gt;-DCMAKE_BUILD_TYPE=&amp;lt;Debug|Release...&amp;gt;&lt;/code&gt; define the build type, see CMake manual for more details&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;-DCMAKE_INSTALL_PREFIX=/installation/path&lt;/code&gt; override this value to define a custom install prefix. Default: &lt;code&gt;/usr/local&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;-G&quot;&amp;lt;Generator Name&amp;gt;&quot;&lt;/code&gt; generate build files for &quot;Generator Name&quot;. By default, CMake will generate &lt;code&gt;Makefile&lt;/code&gt;s.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Verbose build&lt;/h2&gt; 
+&lt;p&gt;&lt;code&gt;CMake&lt;/code&gt; generates a user-friendly colorized output by default. If you want to see a more verbose output, use the following:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;make VERBOSE=1
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;Troubleshooting&lt;/h2&gt; 
+&lt;p&gt;During the &lt;code&gt;CMake&lt;/code&gt; stage, &lt;code&gt;CMake&lt;/code&gt; caches variables in a local file named &lt;code&gt;CMakeCache.txt&lt;/code&gt;. All variables generated by Valkey are removed from the cache once consumed (this is done by calling to &lt;code&gt;unset(VAR-NAME CACHE)&lt;/code&gt;). However, some variables, like the compiler path, are kept in cache. To start a fresh build either remove the cache file &lt;code&gt;CMakeCache.txt&lt;/code&gt; from the build folder, or delete the build folder completely.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;It is important to re-run &lt;code&gt;CMake&lt;/code&gt; when adding new source files.&lt;/strong&gt;&lt;/p&gt; 
+&lt;h2&gt;Integration with IDE&lt;/h2&gt; 
+&lt;p&gt;During the &lt;code&gt;CMake&lt;/code&gt; stage of the build, &lt;code&gt;CMake&lt;/code&gt; generates a JSON file named &lt;code&gt;compile_commands.json&lt;/code&gt; and places it under the build folder. This file is used by many IDEs and text editors for providing code completion (via &lt;code&gt;clangd&lt;/code&gt;).&lt;/p&gt; 
+&lt;p&gt;A small caveat is that these tools will look for &lt;code&gt;compile_commands.json&lt;/code&gt; under the Valkey&#39;s top folder. A common workaround is to create a symbolic link to it:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;cd /path/to/valkey/
+# We assume here that your build folder is `build-release`
+ln -sf $(pwd)/build-release/compile_commands.json $(pwd)/compile_commands.json
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Restart your IDE and voila&lt;/p&gt; 
+&lt;h1&gt;Code contributions&lt;/h1&gt; 
+&lt;p&gt;Please see the &lt;a href=&quot;https://github.com/valkey-io/valkey/raw/unstable/CONTRIBUTING.md&quot;&gt;CONTRIBUTING.md&lt;/a&gt;. For security bugs and vulnerabilities, please see &lt;a href=&quot;https://github.com/valkey-io/valkey/raw/unstable/SECURITY.md&quot;&gt;SECURITY.md&lt;/a&gt;.&lt;/p&gt; 
+&lt;h1&gt;Valkey is an open community project under LF Projects&lt;/h1&gt; 
+&lt;p&gt;Valkey a Series of LF Projects, LLC 2810 N Church St, PMB 57274 Wilmington, Delaware 19802-4447&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/247d4e8b0797d27d3b75158912f8ddb8fd70c978fe24d4d93b998ffd34b9d66f/valkey-io/valkey" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>armory3d/armory</title>
+      <link>https://github.com/armory3d/armory</link>
+      <description>&lt;p&gt;3D Graphics Creation Tools&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://armory3d.com&quot;&gt;https://armory3d.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;p&gt;&lt;img src=&quot;https://armory3d.com/img/git.jpg&quot; alt=&quot;&quot; /&gt;&lt;/p&gt; 
+&lt;h1&gt;armory&lt;/h1&gt; 
+&lt;p&gt;3D Graphics Creation Tools&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/armory3d/armory/tree/main/editor&quot;&gt;/editor&lt;/a&gt; - 3D editor&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/armory3d/armory/tree/main/paint&quot;&gt;/paint&lt;/a&gt; - 3D texture painting&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;hr /&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/armory3d/armorblend&quot;&gt;blend&lt;/a&gt; - Armory Engine for Blender&lt;/li&gt; 
+&lt;/ul&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5b56c23fe9b1792db2bd2a6e3cf88b59c76d3feecae2511c29badac701bb4dda/armory3d/armory" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>obsproject/obs-studio</title>
+      <link>https://github.com/obsproject/obs-studio</link>
+      <description>&lt;p&gt;OBS Studio - Free and open source software for live streaming and screen recording&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://obsproject.com&quot;&gt;https://obsproject.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;OBS Studio &lt;a href=&quot;https://obsproject.com&quot;&gt;https://obsproject.com&lt;/a&gt;&lt;/h1&gt; 
+&lt;p&gt;.. image:: &lt;a href=&quot;https://github.com/obsproject/obs-studio/actions/workflows/push.yaml/badge.svg?branch=master&quot;&gt;https://github.com/obsproject/obs-studio/actions/workflows/push.yaml/badge.svg?branch=master&lt;/a&gt; :alt: OBS Studio Build Status - GitHub Actions :target: &lt;a href=&quot;https://github.com/obsproject/obs-studio/actions/workflows/push.yaml?query=branch%3Amaster&quot;&gt;https://github.com/obsproject/obs-studio/actions/workflows/push.yaml?query=branch%3Amaster&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;.. image:: &lt;a href=&quot;https://badges.crowdin.net/obs-studio/localized.svg&quot;&gt;https://badges.crowdin.net/obs-studio/localized.svg&lt;/a&gt; :alt: OBS Studio Translation Project Progress :target: &lt;a href=&quot;https://crowdin.com/project/obs-studio&quot;&gt;https://crowdin.com/project/obs-studio&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;.. image:: &lt;a href=&quot;https://img.shields.io/discord/348973006581923840.svg?label=&amp;amp;logo=discord&amp;amp;logoColor=ffffff&amp;amp;color=7389D8&amp;amp;labelColor=6A7EC2&quot;&gt;https://img.shields.io/discord/348973006581923840.svg?label=&amp;amp;logo=discord&amp;amp;logoColor=ffffff&amp;amp;color=7389D8&amp;amp;labelColor=6A7EC2&lt;/a&gt; :alt: OBS Studio Discord Server :target: &lt;a href=&quot;https://obsproject.com/discord&quot;&gt;https://obsproject.com/discord&lt;/a&gt;&lt;/p&gt; 
+&lt;h2&gt;What is OBS Studio?&lt;/h2&gt; 
+&lt;p&gt;OBS Studio is software designed for capturing, compositing, encoding, recording, and streaming video content, efficiently.&lt;/p&gt; 
+&lt;p&gt;It&#39;s distributed under the GNU General Public License v2 (or any later version) - see the accompanying COPYING file for more details.&lt;/p&gt; 
+&lt;h2&gt;Quick Links&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt; &lt;p&gt;Website: &lt;a href=&quot;https://obsproject.com&quot;&gt;https://obsproject.com&lt;/a&gt;&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Help/Documentation/Guides: &lt;a href=&quot;https://github.com/obsproject/obs-studio/wiki&quot;&gt;https://github.com/obsproject/obs-studio/wiki&lt;/a&gt;&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Forums: &lt;a href=&quot;https://obsproject.com/forum/&quot;&gt;https://obsproject.com/forum/&lt;/a&gt;&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Build Instructions: &lt;a href=&quot;https://github.com/obsproject/obs-studio/wiki/Install-Instructions&quot;&gt;https://github.com/obsproject/obs-studio/wiki/Install-Instructions&lt;/a&gt;&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Developer/API Documentation: &lt;a href=&quot;https://obsproject.com/docs&quot;&gt;https://obsproject.com/docs&lt;/a&gt;&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Donating/backing/sponsoring: &lt;a href=&quot;https://obsproject.com/contribute&quot;&gt;https://obsproject.com/contribute&lt;/a&gt;&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Bug Tracker: &lt;a href=&quot;https://github.com/obsproject/obs-studio/issues&quot;&gt;https://github.com/obsproject/obs-studio/issues&lt;/a&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Contributing&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt; &lt;p&gt;If you would like to help fund or sponsor the project, you can do so via &lt;code&gt;Patreon &amp;lt;https://www.patreon.com/obsproject&amp;gt;&lt;/code&gt;&lt;em&gt;, &lt;code&gt;OpenCollective &amp;lt;https://opencollective.com/obsproject&amp;gt;&lt;/code&gt;&lt;/em&gt;, or &lt;code&gt;PayPal &amp;lt;https://www.paypal.me/obsproject&amp;gt;&lt;/code&gt;&lt;em&gt;. See our &lt;code&gt;contribute page &amp;lt;https://obsproject.com/contribute&amp;gt;&lt;/code&gt;&lt;/em&gt; for more information.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;If you wish to contribute code to the project, please make sure to read the coding and commit guidelines: &lt;a href=&quot;https://github.com/obsproject/obs-studio/raw/master/CONTRIBUTING.md&quot;&gt;https://github.com/obsproject/obs-studio/blob/master/CONTRIBUTING.md&lt;/a&gt;&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Code for the project follows the code style guidelines, located here: &lt;a href=&quot;https://github.com/obsproject/obs-studio/raw/master/CODESTYLE.md&quot;&gt;https://github.com/obsproject/obs-studio/blob/master/CODESTYLE.md&lt;/a&gt;&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Developer/API documentation can be found here: &lt;a href=&quot;https://obsproject.com/docs&quot;&gt;https://obsproject.com/docs&lt;/a&gt;&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;If you wish to contribute translations, do not submit pull requests. Instead, please use Crowdin. For more information read this page: &lt;a href=&quot;https://obsproject.com/wiki/How-To-Contribute-Translations-For-OBS&quot;&gt;https://obsproject.com/wiki/How-To-Contribute-Translations-For-OBS&lt;/a&gt;&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Contributors to OBS Studio and related repositories are expected to follow our Code of Conduct, which can be read here: &lt;a href=&quot;https://github.com/obsproject/obs-studio/raw/master/COC.rst&quot;&gt;https://github.com/obsproject/obs-studio/blob/master/COC.rst&lt;/a&gt;&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Other ways to contribute are by helping people out with support on our forums or in our community chat. Please limit support to topics you fully understand -- bad advice is worse than no advice. When it comes to something that you don&#39;t fully know or understand, please defer to the official help or official channels.&lt;/p&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;SAST Tools&lt;/h2&gt; 
+&lt;p&gt;&lt;code&gt;PVS-Studio &amp;lt;https://pvs-studio.com/pvs-studio/?utm_source=website&amp;amp;utm_medium=github&amp;amp;utm_campaign=open_source&amp;gt;&lt;/code&gt;_ - static analyzer for C, C++, C#, and Java code.&lt;/p&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/13233158/2e2fae80-da26-11e9-8da2-e1e0b931a235" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>opa334/Dopamine</title>
+      <link>https://github.com/opa334/Dopamine</link>
+      <description>&lt;p&gt;Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)&lt;/p&gt;&lt;hr&gt;&lt;img src=&quot;https://github.com/opa334/Dopamine/assets/52459150/ed04dd3e-d879-456d-9aa3-d4ed44819c7e&quot; width=&quot;64&quot; /&gt; 
+&lt;h1&gt;Dopamine&lt;/h1&gt; 
+&lt;p&gt;A rootless semi-untethered jailbreak for iOS 15.0 - 17.3.1 (arm64e), iOS 15.0 - 18.7.1, 26.0 - 26.0.1 (A12/A13) and iOS 15.0 - 18.7.1 (arm64). More details will follow here soon.&lt;/p&gt; 
+&lt;p&gt;Please note that all issues related to version support will be deleted without response.&lt;/p&gt; 
+&lt;p&gt;Official website / download: &lt;a href=&quot;https://ellekit.space/dopamine/&quot;&gt;https://ellekit.space/dopamine/&lt;/a&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4fee641b810c86ff07cd5e2cdaa75689b039f8b642fff90578fa5ea4244cf6bb/opa334/Dopamine" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>FRRouting/frr</title>
+      <link>https://github.com/FRRouting/frr</link>
+      <description>&lt;p&gt;The FRRouting Protocol Suite&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://frrouting.org/&quot;&gt;https://frrouting.org/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;p align=&quot;center&quot;&gt; &lt;img src=&quot;https://docs.frrouting.org/en/latest/_static/frr-icon.svg?sanitize=true&quot; alt=&quot;Icon&quot; width=&quot;20%&quot; /&gt; &lt;/p&gt; 
+&lt;h1&gt;FRRouting&lt;/h1&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/FRRouting/frr/actions/workflows/github-ci.yml&quot;&gt;&lt;img src=&quot;https://github.com/FRRouting/frr/actions/workflows/github-ci.yml/badge.svg?branch=master&quot; alt=&quot;github-ci&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://docs.frrouting.org/en/latest/&quot;&gt;&lt;img src=&quot;https://readthedocs.org/projects/frrouting/badge/?version=latest&quot; alt=&quot;Documentation Status&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;FRR is free software that implements and manages various IPv4 and IPv6 routing protocols. It runs on nearly all distributions of Linux and BSD and supports all modern CPU architectures. The project website is &lt;a href=&quot;https://frrouting.org/&quot;&gt;frrouting.org&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;FRR currently supports the following protocols:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;BGP&lt;/li&gt; 
+ &lt;li&gt;OSPFv2&lt;/li&gt; 
+ &lt;li&gt;OSPFv3&lt;/li&gt; 
+ &lt;li&gt;RIPv1&lt;/li&gt; 
+ &lt;li&gt;RIPv2&lt;/li&gt; 
+ &lt;li&gt;RIPng&lt;/li&gt; 
+ &lt;li&gt;IS-IS&lt;/li&gt; 
+ &lt;li&gt;PIM (SM, DM, SSM, MSDP)&lt;/li&gt; 
+ &lt;li&gt;LDP&lt;/li&gt; 
+ &lt;li&gt;BFD&lt;/li&gt; 
+ &lt;li&gt;Babel&lt;/li&gt; 
+ &lt;li&gt;PBR&lt;/li&gt; 
+ &lt;li&gt;OpenFabric&lt;/li&gt; 
+ &lt;li&gt;VRRP&lt;/li&gt; 
+ &lt;li&gt;EIGRP (alpha)&lt;/li&gt; 
+ &lt;li&gt;NHRP (alpha)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Not every protocol or feature is available on every platform; see the &lt;a href=&quot;https://docs.frrouting.org/en/latest/about.html#feature-matrix&quot;&gt;feature matrix&lt;/a&gt; in the user guide.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;Centralized FRR configuration (work in progress):&lt;/strong&gt; the &lt;strong&gt;mgmtd&lt;/strong&gt; daemon applies &lt;strong&gt;YANG&lt;/strong&gt; configuration to the routing protocol daemons through the &lt;strong&gt;northbound&lt;/strong&gt; API (instead of each daemon only having its own legacy configuration path). &lt;strong&gt;Not all daemons are migrated yet&lt;/strong&gt;; expect ongoing changes. See &lt;a href=&quot;https://docs.frrouting.org/en/latest/mgmtd.html&quot;&gt;mgmtd&lt;/a&gt; in the user guide.&lt;/p&gt; 
+&lt;h2&gt;Installation &amp;amp; Use&lt;/h2&gt; 
+&lt;p&gt;For source tarballs, see the &lt;a href=&quot;https://github.com/FRRouting/frr/releases&quot;&gt;releases page&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;Pre-built packages: APT for Debian and derivatives (&lt;a href=&quot;https://deb.frrouting.org/&quot;&gt;deb.frrouting.org&lt;/a&gt;), and RPM for RHEL, Fedora, and related distributions (&lt;a href=&quot;https://rpm.frrouting.org/&quot;&gt;rpm.frrouting.org&lt;/a&gt;).&lt;/p&gt; 
+&lt;p&gt;Instructions on building and installing from source for supported platforms may be found in the &lt;a href=&quot;https://docs.frrouting.org/projects/dev-guide/en/latest/building.html&quot;&gt;developer docs&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;Once installed, please refer to the &lt;a href=&quot;https://docs.frrouting.org/&quot;&gt;user guide&lt;/a&gt; for instructions on use.&lt;/p&gt; 
+&lt;h2&gt;Community&lt;/h2&gt; 
+&lt;p&gt;See &lt;a href=&quot;https://lists.frrouting.org/&quot;&gt;lists.frrouting.org&lt;/a&gt; for the list index, subscription, and archives. The public lists include:&lt;/p&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Topic&lt;/th&gt; 
+   &lt;th&gt;List&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Development&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;mailto:dev@lists.frrouting.org&quot;&gt;dev@lists.frrouting.org&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Users &amp;amp; Operators&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;mailto:frog@lists.frrouting.org&quot;&gt;frog@lists.frrouting.org&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Announcements&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;mailto:announce@lists.frrouting.org&quot;&gt;announce@lists.frrouting.org&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;p&gt;For chat, we use &lt;a href=&quot;https://frrouting.slack.com&quot;&gt;Slack&lt;/a&gt;. New members can join via the invite link on the &lt;a href=&quot;https://frrouting.org/community/&quot;&gt;community&lt;/a&gt; page.&lt;/p&gt; 
+&lt;h2&gt;Contributing&lt;/h2&gt; 
+&lt;p&gt;See &lt;a href=&quot;https://docs.frrouting.org/projects/dev-guide/en/latest/workflow.html#submitting-patches-and-enhancements&quot;&gt;submitting patches and enhancements&lt;/a&gt; and the &lt;a href=&quot;https://docs.frrouting.org/projects/dev-guide/en/latest/workflow.html#commit-guidelines&quot;&gt;commit guidelines&lt;/a&gt; when contributing. FRR maintains &lt;a href=&quot;https://docs.frrouting.org/projects/dev-guide/en/latest/index.html&quot;&gt;developer&#39;s documentation&lt;/a&gt; with the full &lt;a href=&quot;https://docs.frrouting.org/projects/dev-guide/en/latest/workflow.html&quot;&gt;project workflow&lt;/a&gt; and contributor expectations; technical documentation on internals is also available.&lt;/p&gt; 
+&lt;p&gt;We welcome and appreciate all contributions, no matter how small!&lt;/p&gt; 
+&lt;h2&gt;License&lt;/h2&gt; 
+&lt;p&gt;Per-file licenses use SPDX identifiers; see &lt;code&gt;COPYING&lt;/code&gt; and &lt;code&gt;doc/licenses/&lt;/code&gt;. The combined work is generally understood to be distributable under &lt;strong&gt;GNU General Public License version 2 or later&lt;/strong&gt; (GPLv2+); see &lt;code&gt;COPYING&lt;/code&gt; for details. FRR&#39;s documentation uses a separate custom permissive license (see &lt;code&gt;COPYING&lt;/code&gt; for background).&lt;/p&gt; 
+&lt;h2&gt;Security&lt;/h2&gt; 
+&lt;p&gt;To report security issues, please use our security mailing list:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;security [at] lists.frrouting.org
+&lt;/code&gt;&lt;/pre&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/694b66cc41127e989a5c56a5278bb62105d6ce3ecc08c15d6a1499d1ca7c3713/FRRouting/frr" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>tmux/tmux</title>
+      <link>https://github.com/tmux/tmux</link>
+      <description>&lt;p&gt;tmux source code&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;Welcome to tmux!&lt;/h1&gt; 
+&lt;p&gt;tmux is a terminal multiplexer: it enables a number of terminals to be created, accessed, and controlled from a single screen. tmux may be detached from a screen and continue running in the background, then later reattached.&lt;/p&gt; 
+&lt;p&gt;This release runs on OpenBSD, FreeBSD, NetBSD, Linux, macOS and Solaris.&lt;/p&gt; 
+&lt;h2&gt;Dependencies&lt;/h2&gt; 
+&lt;p&gt;tmux depends on &lt;a href=&quot;https://libevent.org&quot;&gt;libevent&lt;/a&gt; 2.x, available from &lt;a href=&quot;https://github.com/libevent/libevent/releases/latest&quot;&gt;this page&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;It also depends on &lt;a href=&quot;https://www.gnu.org/software/ncurses/&quot;&gt;ncurses&lt;/a&gt;, available from &lt;a href=&quot;https://invisible-mirror.net/archives/ncurses/&quot;&gt;this page&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;To build tmux, a C compiler (for example gcc or clang), make, pkg-config and a suitable yacc (yacc or bison) are needed.&lt;/p&gt; 
+&lt;h2&gt;Installation&lt;/h2&gt; 
+&lt;h3&gt;Binary packages&lt;/h3&gt; 
+&lt;p&gt;Some platforms provide binary packages for tmux, although these are sometimes out of date. Examples are listed on &lt;a href=&quot;https://github.com/tmux/tmux/wiki/Installing&quot;&gt;this page&lt;/a&gt;.&lt;/p&gt; 
+&lt;h3&gt;From release tarball&lt;/h3&gt; 
+&lt;p&gt;To build and install tmux from a release tarball, use:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;./configure &amp;amp;&amp;amp; make
+sudo make install
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;tmux can use the utempter library to update utmp(5), if it is installed - run configure with &lt;code&gt;--enable-utempter&lt;/code&gt; to enable this.&lt;/p&gt; 
+&lt;p&gt;For more detailed instructions on building and installing tmux, see &lt;a href=&quot;https://github.com/tmux/tmux/wiki/Installing&quot;&gt;this page&lt;/a&gt;.&lt;/p&gt; 
+&lt;h3&gt;From version control&lt;/h3&gt; 
+&lt;p&gt;To get and build the latest from version control - note that this requires &lt;code&gt;autoconf&lt;/code&gt;, &lt;code&gt;automake&lt;/code&gt; and &lt;code&gt;pkg-config&lt;/code&gt;:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;git clone https://github.com/tmux/tmux.git
+cd tmux
+sh autogen.sh
+./configure &amp;amp;&amp;amp; make
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;Contributing&lt;/h2&gt; 
+&lt;p&gt;Bug reports, feature suggestions and especially code contributions are most welcome. Please send by email to:&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;mailto:tmux-users@googlegroups.com&quot;&gt;tmux-users@googlegroups.com&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;Or open a GitHub issue or pull request. &lt;strong&gt;Please read &lt;a href=&quot;https://raw.githubusercontent.com/tmux/tmux/master/CONTRIBUTING.md&quot;&gt;this document&lt;/a&gt; before opening an issue.&lt;/strong&gt;&lt;/p&gt; 
+&lt;p&gt;There is &lt;a href=&quot;https://github.com/tmux/tmux/wiki/Contributing&quot;&gt;a list of suggestions for contributions&lt;/a&gt;. Please feel free to ask on the mailing list if you&#39;re thinking of working on something or need further information.&lt;/p&gt; 
+&lt;h2&gt;Documentation&lt;/h2&gt; 
+&lt;p&gt;For documentation on using tmux, see the tmux.1 manpage. View it from the source tree with:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;nroff -mdoc tmux.1|less
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;A small example configuration is in &lt;code&gt;example_tmux.conf&lt;/code&gt;.&lt;/p&gt; 
+&lt;p&gt;And a bash(1) completion file at:&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/scop/bash-completion/raw/main/completions-core/tmux.bash&quot;&gt;https://github.com/scop/bash-completion/blob/main/completions-core/tmux.bash&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;For debugging, run tmux with &lt;code&gt;-v&lt;/code&gt; or &lt;code&gt;-vv&lt;/code&gt; to generate server and client log files in the current directory.&lt;/p&gt; 
+&lt;h2&gt;Support&lt;/h2&gt; 
+&lt;p&gt;The tmux mailing list for general discussion and bug reports is:&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://groups.google.com/forum/#!forum/tmux-users&quot;&gt;https://groups.google.com/forum/#!forum/tmux-users&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;Subscribe by sending an email to:&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;mailto:tmux-users+subscribe@googlegroups.com&quot;&gt;tmux-users+subscribe@googlegroups.com&lt;/a&gt;&lt;/p&gt; 
+&lt;h2&gt;Merchandise&lt;/h2&gt; 
+&lt;p&gt;tmux merchandise is available from &lt;a href=&quot;https://commitgoods.com/collections/tmux?utm_source=github&amp;amp;utm_medium=referral&quot;&gt;Commit Goods&lt;/a&gt; - purchases help support the tmux project.&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2de377df7b09a0c6e5c5da1d7b30a504f9471b88f36e5afe95b3b2da381bc3d6/tmux/tmux" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>redis/redis</title>
+      <link>https://github.com/redis/redis</link>
+      <description>&lt;p&gt;For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://redis.io&quot;&gt;http://redis.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;p&gt;&lt;a href=&quot;https://codecov.io/github/redis/redis&quot;&gt;&lt;img src=&quot;https://codecov.io/github/redis/redis/graph/badge.svg?token=6bVHb5fRuz&quot; alt=&quot;codecov&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://community.tracebit.com/supplychainattacks&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/redis/redis/unstable/.github/assets/tracebit-badge-compact.svg?sanitize=true&quot; alt=&quot;Protected by Tracebit Community Edition&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;This document serves as both a quick start guide to Redis and a detailed resource for building it from source.&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;New to Redis? Start with &lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#what-is-redis&quot;&gt;What is Redis&lt;/a&gt; and &lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#getting-started&quot;&gt;Getting Started&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Ready to build from source? Jump to &lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#build-redis-from-source&quot;&gt;Build Redis from Source&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Want to contribute? See the &lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#code-contributions&quot;&gt;Code contributions&lt;/a&gt; section and &lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/CONTRIBUTING.md&quot;&gt;CONTRIBUTING.md&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Looking for detailed documentation? Navigate to &lt;a href=&quot;https://redis.io/docs/&quot;&gt;redis.io/docs&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Table of contents&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#what-is-redis&quot;&gt;What is Redis?&lt;/a&gt; 
+  &lt;ul&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#key-use-cases&quot;&gt;Key use cases&lt;/a&gt;&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#why-choose-redis&quot;&gt;Why choose Redis?&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#what-is-redis-open-source&quot;&gt;What is Redis Open Source?&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#getting-started&quot;&gt;Getting started&lt;/a&gt; 
+  &lt;ul&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#redis-starter-projects&quot;&gt;Redis starter projects&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#using-redis-with-client-libraries&quot;&gt;Using Redis with client libraries&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#using-redis-with-redis-cli&quot;&gt;Using Redis with redis-cli&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#using-redis-with-redis-insight&quot;&gt;Using Redis with Redis Insight&lt;/a&gt;&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#redis-data-types-processing-engines-and-capabilities&quot;&gt;Redis data types, processing engines, and capabilities&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#cloud-hosted-redis&quot;&gt;Cloud hosted Redis&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#community&quot;&gt;Community&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#build-redis-from-source&quot;&gt;Build Redis from source&lt;/a&gt; 
+  &lt;ul&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#install-dependencies-and-build&quot;&gt;Install dependencies and build&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#building-redis---flags-and-general-notes&quot;&gt;Building Redis - flags and general notes&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#fixing-build-problems-with-dependencies-or-cached-build-options&quot;&gt;Fixing build problems with dependencies or cached build options&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#fixing-problems-building-32-bit-binaries&quot;&gt;Fixing problems building 32 bit binaries&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#allocator&quot;&gt;Allocator&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#monotonic-clock&quot;&gt;Monotonic clock&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#verbose-build&quot;&gt;Verbose build&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#running-redis-with-tls&quot;&gt;Running Redis with TLS&lt;/a&gt;&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#code-contributions&quot;&gt;Code contributions&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#redis-trademarks&quot;&gt;Redis Trademarks&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;What is Redis?&lt;/h2&gt; 
+&lt;p&gt;For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.&lt;/p&gt; 
+&lt;h3&gt;Key use cases&lt;/h3&gt; 
+&lt;p&gt;Redis excels in various applications, including:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Caching:&lt;/strong&gt; Supports multiple eviction policies, key expiration, and hash-field expiration.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Distributed Session Store:&lt;/strong&gt; Offers flexible session data modeling (string, JSON, hash).&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Data Structure Server:&lt;/strong&gt; Provides low-level data structures (strings, lists, sets, hashes, sorted sets, JSON, etc.) with high-level semantics (counters, queues, leaderboards, rate limiters) and supports transactions &amp;amp; scripting.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;NoSQL Data Store:&lt;/strong&gt; Key-value, document, and time series data storage.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Search and Query Engine:&lt;/strong&gt; Indexing for hash/JSON documents, supporting vector search, full-text search, geospatial queries, ranking, and aggregations via Redis Search.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Event Store &amp;amp; Message Broker:&lt;/strong&gt; Implements queues (lists), priority queues (sorted sets), event deduplication (sets), streams, and pub/sub with probabilistic stream processing capabilities.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Vector Store for GenAI:&lt;/strong&gt; Integrates with AI applications (e.g. LangGraph, mem0) for short-term memory, long-term memory, LLM response caching (semantic caching), and retrieval augmented generation (RAG).&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Real-Time Analytics:&lt;/strong&gt; Powers personalization, recommendations, fraud detection, and risk assessment.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Why choose Redis?&lt;/h2&gt; 
+&lt;p&gt;Redis is a popular choice for developers worldwide due to its combination of speed, flexibility, and rich feature set. Here&#39;s why people choose Redis for:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Performance:&lt;/strong&gt; Because Redis keeps data primarily in memory and uses efficient data structures, it achieves extremely low latency (often sub-millisecond) for both read and write operations. This makes it ideal for applications demanding real-time responsiveness.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Flexibility:&lt;/strong&gt; Redis isn&#39;t just a key-value store, it provides native support for a wide range of data structures and capabilities listed in &lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#what-is-redis&quot;&gt;What is Redis?&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Extensibility:&lt;/strong&gt; Redis is not limited to the built-in data structures, it has a &lt;a href=&quot;https://redis.io/docs/latest/develop/reference/modules/&quot;&gt;modules API&lt;/a&gt; that makes it possible to extend Redis functionality and rapidly implement new Redis commands&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Simplicity:&lt;/strong&gt; Redis has a simple, text-based protocol and &lt;a href=&quot;https://redis.io/docs/latest/commands/&quot;&gt;well-documented command set&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Ubiquity:&lt;/strong&gt; Redis is battle tested in production workloads at a massive scale. There is a good chance you indirectly interact with Redis several times daily&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Versatility&lt;/strong&gt;: Redis is the de facto standard for use cases such as: 
+  &lt;ul&gt; 
+   &lt;li&gt;&lt;strong&gt;Caching:&lt;/strong&gt; quickly access frequently used data without needing to query your primary database&lt;/li&gt; 
+   &lt;li&gt;&lt;strong&gt;Session management:&lt;/strong&gt; read and write user session data without hurting user experience or slowing down every API call&lt;/li&gt; 
+   &lt;li&gt;&lt;strong&gt;Querying, sorting, and analytics:&lt;/strong&gt; perform deduplication, full text search, and secondary indexing on in-memory data as fast as possible&lt;/li&gt; 
+   &lt;li&gt;&lt;strong&gt;Messaging and interservice communication:&lt;/strong&gt; job queues, message brokering, pub/sub, and streams for communicating between services&lt;/li&gt; 
+   &lt;li&gt;&lt;strong&gt;Vector operations:&lt;/strong&gt; Long-term and short-term LLM memory, RAG content retrieval, semantic caching, semantic routing, and vector similarity search&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;In summary, Redis provides a powerful, fast, and flexible toolkit for solving a wide variety of data management challenges. If you want to know more, here is a list of starting points:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/&quot;&gt;&lt;strong&gt;Introduction to Redis data types&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/commands/&quot;&gt;&lt;strong&gt;The full list of Redis commands&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/ai/&quot;&gt;&lt;strong&gt;Redis for AI&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/documentation/&quot;&gt;&lt;strong&gt;Redis documentation&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;What is Redis Open Source?&lt;/h2&gt; 
+&lt;p&gt;Redis Community Edition (Redis CE) was renamed Redis Open Source with the v8.0 release.&lt;/p&gt; 
+&lt;p&gt;Redis Ltd. also offers &lt;a href=&quot;https://redis.io/enterprise/&quot;&gt;Redis Software&lt;/a&gt;, a self-managed software with additional compliance, reliability, and resiliency for enterprise scaling, and &lt;a href=&quot;https://redis.io/cloud/&quot;&gt;Redis Cloud&lt;/a&gt;, a fully managed service integrated with Google Cloud, Azure, and AWS for production-ready apps.&lt;/p&gt; 
+&lt;p&gt;Read more about the differences between Redis Open Source and Redis &lt;a href=&quot;https://redis.io/technology/advantages/&quot;&gt;here&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Getting started&lt;/h2&gt; 
+&lt;p&gt;If you want to get up and running with Redis quickly without needing to build from source, use one of the following methods:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://cloud.redis.io/&quot;&gt;&lt;strong&gt;Redis Cloud&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://hub.docker.com/_/redis&quot;&gt;&lt;strong&gt;Official Redis Docker images (Alpine/Debian)&lt;/strong&gt;&lt;/a&gt;&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;docker run -d -p 6379:6379 redis:latest
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Redis binary distributions&lt;/strong&gt; 
+  &lt;ul&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://github.com/redis/redis-snap&quot;&gt;&lt;strong&gt;Snap&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://github.com/redis/homebrew-redis&quot;&gt;&lt;strong&gt;Homebrew&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://github.com/redis/redis-rpm&quot;&gt;&lt;strong&gt;RPM&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://github.com/redis/redis-debian&quot;&gt;&lt;strong&gt;Debian&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/get-started/&quot;&gt;&lt;strong&gt;Redis quick start guides&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;If you prefer to &lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#build-redis-from-source&quot;&gt;build Redis from source&lt;/a&gt; - see instructions below.&lt;/p&gt; 
+&lt;h3&gt;Redis starter projects&lt;/h3&gt; 
+&lt;p&gt;To get started as quickly as possible in your language of choice, use one of the following starter projects:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/redis-developer/redis-starter-python&quot;&gt;&lt;strong&gt;Python (redis-py)&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/redis-developer/redis-starter-csharp&quot;&gt;&lt;strong&gt;C#/.NET (NRedisStack/StackExchange.Redis)&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/redis-developer/redis-starter-go&quot;&gt;&lt;strong&gt;Go (go-redis)&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/redis-developer/redis-starter-js&quot;&gt;&lt;strong&gt;JavaScript (node-redis)&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/redis-developer/redis-starter-java&quot;&gt;&lt;strong&gt;Java/Spring (Jedis)&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Using Redis with client libraries&lt;/h3&gt; 
+&lt;p&gt;To connect your application to Redis, you will need a client library. Redis has documented client libraries in most popular languages, with community-supported client libraries in additional languages.&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/clients/redis-py/&quot;&gt;&lt;strong&gt;Python (redis-py)&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/integrate/redisvl/&quot;&gt;&lt;strong&gt;Python (RedisVL)&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/clients/dotnet/&quot;&gt;&lt;strong&gt;C#/.NET (NRedisStack/StackExchange.Redis)&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/clients/nodejs/&quot;&gt;&lt;strong&gt;JavaScript (node-redis)&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/clients/jedis/&quot;&gt;&lt;strong&gt;Java (Jedis)&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/clients/lettuce/&quot;&gt;&lt;strong&gt;Java (Lettuce)&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/clients/go/&quot;&gt;&lt;strong&gt;Go (go-redis)&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/clients/php/&quot;&gt;&lt;strong&gt;PHP (Predis)&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/clients/hiredis/&quot;&gt;&lt;strong&gt;C (hiredis)&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/clients/&quot;&gt;&lt;strong&gt;Full list of client libraries&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Using Redis with redis-cli&lt;/h3&gt; 
+&lt;p&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/tools/cli/&quot;&gt;&lt;code&gt;redis-cli&lt;/code&gt;&lt;/a&gt; is Redis&#39; command line interface. It is available as part of all the binary distributions and when you build Redis from source.&lt;/p&gt; 
+&lt;p&gt;You can start a redis-server instance, and then, in another terminal try the following:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;cd src
+./redis-cli
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;redis&amp;gt; ping
+PONG
+redis&amp;gt; set foo bar
+OK
+redis&amp;gt; get foo
+&quot;bar&quot;
+redis&amp;gt; incr mycounter
+(integer) 1
+redis&amp;gt; incr mycounter
+(integer) 2
+redis&amp;gt;
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h3&gt;Using Redis with Redis Insight&lt;/h3&gt; 
+&lt;p&gt;For a more visual and user-friendly experience, use &lt;a href=&quot;https://redis.io/docs/latest/develop/tools/insight/&quot;&gt;Redis Insight&lt;/a&gt; - a tool that lets you explore data, design, develop, and optimize your applications while also serving as a platform for Redis education and onboarding. Redis Insight integrates &lt;a href=&quot;https://redis.io/chat&quot;&gt;Redis Copilot&lt;/a&gt;, a natural language AI assistant that improves the experience when working with data and commands.&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/tools/insight/&quot;&gt;&lt;strong&gt;Redis Insight documentation&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/RedisInsight/RedisInsight&quot;&gt;&lt;strong&gt;Redis Insight GitHub repository&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Redis data types, processing engines, and capabilities&lt;/h2&gt; 
+&lt;p&gt;Redis provides a variety of data types, processing engines, and capabilities to support a wide range of use cases:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/strings&quot;&gt;&lt;strong&gt;String:&lt;/strong&gt;&lt;/a&gt; Sequences of bytes, including text, serialized objects, and binary arrays used for caching, counters, and bitwise operations.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/json/&quot;&gt;&lt;strong&gt;JSON:&lt;/strong&gt;&lt;/a&gt; Nested JSON documents that are indexed and searchable using JSONPath expressions and with &lt;a href=&quot;https://redis.io/docs/latest/develop/ai/search-and-query/&quot;&gt;Redis Search&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/arrays/&quot;&gt;&lt;strong&gt;Array:&lt;/strong&gt;&lt;/a&gt; Sparse, index-addressable collection of string values&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/hashes/&quot;&gt;&lt;strong&gt;Hash:&lt;/strong&gt;&lt;/a&gt; Field-value maps used to represent basic objects and store groupings of key-value pairs with support for &lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/hashes/#field-expiration&quot;&gt;hash field expiration (TTL)&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/ai/search-and-query/&quot;&gt;&lt;strong&gt;Redis Search:&lt;/strong&gt;&lt;/a&gt; Use Redis as a document database, a vector database, a secondary index, and a search engine. Define indexes for hash and JSON documents and then use a rich query language for vector search, full-text search, geospatial queries, and aggregations.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/lists/&quot;&gt;&lt;strong&gt;List:&lt;/strong&gt;&lt;/a&gt; Linked lists of string values used as stacks, queues, and for queue management.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/sets/&quot;&gt;&lt;strong&gt;Set:&lt;/strong&gt;&lt;/a&gt; Unordered collection of unique strings used for tracking unique items, relations, and common set operations (intersections, unions, differences).&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/sorted-sets/&quot;&gt;&lt;strong&gt;Sorted set:&lt;/strong&gt;&lt;/a&gt; Collection of unique strings ordered by an associated score used for leaderboards and rate limiters.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/vector-sets/&quot;&gt;&lt;strong&gt;Vector set (beta):&lt;/strong&gt;&lt;/a&gt; Collection of vector embeddings used for semantic similarity search, semantic caching, semantic routing, and Retrieval Augmented Generation (RAG).&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/geospatial/&quot;&gt;&lt;strong&gt;Geospatial indexes:&lt;/strong&gt;&lt;/a&gt; Coordinates used for finding nearby points within a given radius or bounding box.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/bitmaps/&quot;&gt;&lt;strong&gt;Bitmap:&lt;/strong&gt;&lt;/a&gt; A set of bit-oriented operations defined on the string type used for efficient set representations and object permissions.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/bitfields/&quot;&gt;&lt;strong&gt;Bitfield:&lt;/strong&gt;&lt;/a&gt; Binary-encoded strings that let you set, increment, and get integer values of arbitrary bit length used for limited-range counters, numeric values, and multi-level object permissions such as role-based access control (RBAC)&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/probabilistic/hyperloglogs/&quot;&gt;&lt;strong&gt;Hyperloglog:&lt;/strong&gt;&lt;/a&gt; A probabilistic data structure for approximating the cardinality of a set used for analytics such as counting unique visits, form fills, etc.&lt;/li&gt; 
+ &lt;li&gt;*&lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/probabilistic/bloom-filter/&quot;&gt;&lt;strong&gt;Bloom filter:&lt;/strong&gt;&lt;/a&gt; A probabilistic data structure to check if a given value is present in a set. Used for fraud detection, ad placement, and unique column (i.e. username/email/slug) checks.&lt;/li&gt; 
+ &lt;li&gt;*&lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/probabilistic/cuckoo-filter/&quot;&gt;&lt;strong&gt;Cuckoo filter:&lt;/strong&gt;&lt;/a&gt; A probabilistic data structure for checking if a given value is present in a set while also allowing limited counting and deletions used in targeted advertising and coupon code validation.&lt;/li&gt; 
+ &lt;li&gt;*&lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/probabilistic/t-digest/&quot;&gt;&lt;strong&gt;t-digest:&lt;/strong&gt;&lt;/a&gt; A probabilistic data structure used for estimating the percentile of a large dataset without having to store and order all the data points. Used for hardware/software monitoring, online gaming, network traffic monitoring, and predictive maintenance.&lt;/li&gt; 
+ &lt;li&gt;*&lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/probabilistic/top-k/&quot;&gt;&lt;strong&gt;Top-k:&lt;/strong&gt;&lt;/a&gt; A probabilistic data structure for finding the most frequent values in a data stream used for trend discovery.&lt;/li&gt; 
+ &lt;li&gt;*&lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/probabilistic/count-min-sketch/&quot;&gt;&lt;strong&gt;Count-min sketch:&lt;/strong&gt;&lt;/a&gt; A probabilistic data structure for estimating how many times a given value appears in a data stream used for sales volume calculations.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/timeseries/&quot;&gt;&lt;strong&gt;Time series:&lt;/strong&gt;&lt;/a&gt; Data points indexed in time order used for monitoring sensor data, asset tracking, and predictive analytics&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/interact/pubsub/&quot;&gt;&lt;strong&gt;Pub/sub&lt;/strong&gt;:&lt;/a&gt; A lightweight messaging capability. Publishers send messages to a channel, and subscribers receive messages from that channel.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/data-types/streams/&quot;&gt;&lt;strong&gt;Stream&lt;/strong&gt;:&lt;/a&gt; An append-only log with random access capabilities and complex consumption strategies such as consumer groups. Used for event sourcing, sensor monitoring, and notifications.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/interact/transactions/&quot;&gt;&lt;strong&gt;Transaction:&lt;/strong&gt;&lt;/a&gt; Allows the execution of a group of commands in a single step. A request sent by another client will never be served in the middle of the execution of a transaction. This guarantees that the commands are executed as a single isolated operation.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://redis.io/docs/latest/develop/interact/programmability/eval-intro/&quot;&gt;&lt;strong&gt;Programmability:&lt;/strong&gt;&lt;/a&gt; Upload and execute Lua scripts on the server. Scripts can employ programmatic control structures and use most of the commands while executing to access the database. Because scripts are executed on the server, reading and writing data from scripts is very efficient.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Cloud hosted Redis&lt;/h2&gt; 
+&lt;p&gt;Fully-managed Redis with real-time performance at scale.&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://redis.io/cloud/&quot;&gt;&lt;strong&gt;Redis Cloud&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;h2&gt;Community&lt;/h2&gt; 
+&lt;p&gt;&lt;a href=&quot;https://redis.io/community/&quot;&gt;&lt;strong&gt;Redis Community Resources&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;h2&gt;Build Redis from source&lt;/h2&gt; 
+&lt;p&gt;This section refers to building Redis from source. If you want to get up and running with Redis quickly without needing to build from source see the &lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#getting-started&quot;&gt;Getting started section&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;These instructions apply to Redis 8.10 and above.&lt;/strong&gt; For versions lower than 8.10, see the &lt;a href=&quot;https://github.com/redis/redis/tree/8.8#build-redis-from-source&quot;&gt;8.8 build instructions&lt;/a&gt;.&lt;/p&gt; 
+&lt;blockquote&gt; 
+ &lt;p&gt;&lt;strong&gt;Configuration files&lt;/strong&gt;: the build steps below tell you to run &lt;code&gt;./src/redis-server redis.conf&lt;/code&gt;. Release tarballs bake the bundled modules&#39; &lt;code&gt;loadmodule&lt;/code&gt; lines and per-module settings directly into &lt;code&gt;redis.conf&lt;/code&gt; during packaging, so an extracted release tarball is ready to run as-is. When building from a git checkout instead, that module config lives in the auto-generated &lt;code&gt;redis-full.conf&lt;/code&gt; produced by &lt;code&gt;make modules-update&lt;/code&gt; (and regenerated by &lt;code&gt;make sync-redis-conf&lt;/code&gt;) — run &lt;code&gt;./src/redis-server redis-full.conf&lt;/code&gt; there. Edit Redis-core settings in &lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/redis.conf&quot;&gt;&lt;code&gt;redis.conf&lt;/code&gt;&lt;/a&gt;. See &lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/modules/MODULES.md&quot;&gt;modules/MODULES.md&lt;/a&gt; for the full config flow.&lt;/p&gt; 
+&lt;/blockquote&gt; 
+&lt;h3&gt;Install dependencies and build&lt;/h3&gt; 
+&lt;p&gt;Building Redis with all data structures (JSON, time series, Bloom / cuckoo / count-min / top-k, t-digest, and the Query Engine) needs a build toolchain plus a few version-sensitive dependencies — GCC/Clang, &lt;strong&gt;LLVM 21&lt;/strong&gt;, &lt;strong&gt;CMake 3.25–3.31.6&lt;/strong&gt;, &lt;strong&gt;Rust 1.94&lt;/strong&gt;, OpenSSL, Python 3, and assorted &lt;code&gt;-dev&lt;/code&gt; libraries. Instead of a per-OS package list, the repo installs them for you with &lt;strong&gt;&lt;code&gt;make bootstrap&lt;/code&gt;&lt;/strong&gt;, which detects your OS and installs each bundled module&#39;s prerequisites.&lt;/p&gt; 
+&lt;blockquote&gt; 
+ &lt;p&gt;&lt;strong&gt;CMake version range matters.&lt;/strong&gt; The modules require &lt;strong&gt;3.25 ≤ CMake ≤ 3.31.6&lt;/strong&gt; — CMake 4.x is &lt;em&gt;not&lt;/em&gt; supported and the build will fail with it. On distros that ship CMake 4.x by default (e.g. Ubuntu 26.04), pin a supported version, e.g. &lt;code&gt;pip3 install &#39;cmake==3.31.6&#39;&lt;/code&gt;. Note &lt;code&gt;make bootstrap&lt;/code&gt; only installs CMake when it&#39;s missing or too old; it won&#39;t downgrade a pre-installed 4.x, so remove/pin that yourself.&lt;/p&gt; 
+&lt;/blockquote&gt; 
+&lt;h4&gt;1. Get the source&lt;/h4&gt; 
+&lt;p&gt;Either works — the release tarball already bundles the module sources; a git checkout needs one extra step to fetch them:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;# A) Release tarball (recommended for building/running a release).
+#    Replace &amp;lt;version&amp;gt; with the release tag — extracts into redis-&amp;lt;version&amp;gt;/:
+wget https://github.com/redis/redis/releases/download/&amp;lt;version&amp;gt;/redis-full-&amp;lt;version&amp;gt;.tar.gz
+tar xvf redis-full-&amp;lt;version&amp;gt;.tar.gz &amp;amp;&amp;amp; cd redis-&amp;lt;version&amp;gt;
+
+# B) git checkout — clone the bundled modules once:
+git clone https://github.com/redis/redis.git &amp;amp;&amp;amp; cd redis
+make modules-update
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Check the release page&#39;s Assets for the bundle filename. Older releases, including 8.10.0 and 8.10.2, provide &lt;code&gt;redis-full.tar.gz&lt;/code&gt; instead of the versioned filename. For those releases, replace the &lt;code&gt;wget&lt;/code&gt; command above with the following; the extraction command stays the same:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;wget -O redis-full-&amp;lt;version&amp;gt;.tar.gz https://github.com/redis/redis/releases/download/&amp;lt;version&amp;gt;/redis-full.tar.gz
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h4&gt;2. Install the build dependencies&lt;/h4&gt; 
+&lt;p&gt;Pick whichever option fits your environment:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Build inside the Docker build environment — recommended.&lt;/strong&gt; The repo ships &lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/docker/Dockerfile.noble&quot;&gt;&lt;code&gt;docker/Dockerfile.noble&lt;/code&gt;&lt;/a&gt; (Ubuntu 24.04) with every prerequisite baked in, so you build inside the container and never touch your host toolchain:&lt;/p&gt; &lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;docker build -f docker/Dockerfile.noble -t redis-build:noble .
+
+# Multi-arch (requires `docker buildx` configured):
+docker buildx build --platform linux/amd64,linux/arm64 \
+    -f docker/Dockerfile.noble -t redis-build:noble .
+
+# Build with the working tree mounted:
+docker run --rm -it -v &quot;$PWD&quot;:/workspace -w /workspace redis-build:noble \
+    bash -lc &#39;make -j&quot;$(nproc)&quot; &amp;amp;&amp;amp; make run&#39;
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Install everything on a fresh machine or container.&lt;/strong&gt; On a clean environment (for example a throwaway &lt;code&gt;ubuntu:24.04&lt;/code&gt; container), let bootstrap install every prerequisite for Redis core and all cloned modules:&lt;/p&gt; &lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;make bootstrap
+&lt;/code&gt;&lt;/pre&gt; 
+  &lt;blockquote&gt; 
+   &lt;p&gt;⚠️ &lt;code&gt;make bootstrap&lt;/code&gt; installs system packages and may &lt;strong&gt;override existing versions&lt;/strong&gt; of shared tools (compiler, CMake, LLVM, …). Prefer option 1, or run it in a disposable container, if that matters on your machine.&lt;/p&gt; 
+  &lt;/blockquote&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;See only what&#39;s missing.&lt;/strong&gt; To inspect which prerequisites are absent &lt;em&gt;before&lt;/em&gt; installing anything, print one deduped list across Redis core and all modules:&lt;/p&gt; &lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;make bootstrap list
+&lt;/code&gt;&lt;/pre&gt; &lt;p&gt;Then install just the reported packages yourself. (Version-gated deps are shown as &lt;code&gt;name (&amp;gt;= X)&lt;/code&gt;; optional test/coverage deps are listed separately and don&#39;t fail the check.)&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Get the exact install commands to copy-paste.&lt;/strong&gt; To run exactly what &lt;code&gt;make bootstrap&lt;/code&gt; would, but only for the missing dependencies, use dry-run — it prints the precise install command for each missing dependency and installs nothing:&lt;/p&gt; &lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;make bootstrap dry-run
+&lt;/code&gt;&lt;/pre&gt; &lt;p&gt;The commands are printed &lt;strong&gt;per module&lt;/strong&gt;, so a dependency shared by several modules appears once for each. Work through them iteratively:&lt;/p&gt; 
+  &lt;ol&gt; 
+   &lt;li&gt;Copy-paste the commands for a module to install its dependencies.&lt;/li&gt; 
+   &lt;li&gt;Re-run &lt;code&gt;make bootstrap dry-run&lt;/code&gt; — the deps you just installed no longer show, so you now see only what&#39;s still missing for the remaining modules.&lt;/li&gt; 
+   &lt;li&gt;Repeat until &lt;code&gt;make bootstrap dry-run&lt;/code&gt; prints no install commands.&lt;/li&gt; 
+  &lt;/ol&gt; &lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;blockquote&gt; 
+ &lt;p&gt;&lt;strong&gt;Manual, per-OS install&lt;/strong&gt; (no Docker, and you&#39;d rather not let &lt;code&gt;make bootstrap&lt;/code&gt; touch your host): follow the per-OS dependency instructions in the 8.8 README, which still lists them explicitly — &lt;a href=&quot;https://github.com/redis/redis/tree/8.8#readme&quot;&gt;https://github.com/redis/redis/tree/8.8#readme&lt;/a&gt;.&lt;/p&gt; 
+&lt;/blockquote&gt; 
+&lt;h4&gt;3. Build and run&lt;/h4&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;export BUILD_TLS=yes            # optional — TLS support (needs OpenSSL dev libs)
+make -j &quot;$(nproc)&quot;
+
+# Release tarball (module config is baked into redis.conf):
+./src/redis-server redis.conf
+# From a git checkout, use the auto-generated module config instead:
+./src/redis-server redis-full.conf
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;&lt;code&gt;make&lt;/code&gt; (same as &lt;code&gt;make build&lt;/code&gt; / &lt;code&gt;make all&lt;/code&gt;) builds whatever is cloned under &lt;code&gt;modules/*/src&lt;/code&gt; alongside Redis core. To build just the core data structures — even with modules cloned — use &lt;code&gt;make build redis&lt;/code&gt;.&lt;/p&gt; 
+&lt;blockquote&gt; 
+ &lt;p&gt;&lt;strong&gt;&lt;code&gt;redis-server&lt;/code&gt; won&#39;t start: &quot;Error loading the extension&quot; / can&#39;t open a &lt;code&gt;.so&lt;/code&gt;.&lt;/strong&gt; The config still lists modules that weren&#39;t built successfully — a release tarball&#39;s &lt;code&gt;redis.conf&lt;/code&gt; carries &lt;code&gt;loadmodule&lt;/code&gt; lines for every bundled module, and a module whose build failed leaves no &lt;code&gt;.so&lt;/code&gt; behind. Either build them (&lt;code&gt;make bootstrap &amp;amp;&amp;amp; make&lt;/code&gt;, or &lt;code&gt;make build &amp;lt;name&amp;gt;&lt;/code&gt; for the one that failed), or comment out everything that isn&#39;t Redis core in the config you pass: the &lt;code&gt;loadmodule &amp;lt;path&amp;gt;&lt;/code&gt; lines &lt;em&gt;and&lt;/em&gt; that module&#39;s own settings below them (e.g. &lt;code&gt;search-*&lt;/code&gt;, &lt;code&gt;ts-*&lt;/code&gt;, &lt;code&gt;bf-*&lt;/code&gt;, &lt;code&gt;json-*&lt;/code&gt;). Core-only alternative: &lt;code&gt;./src/redis-server&lt;/code&gt; with no config file, or &lt;code&gt;make build redis &amp;amp;&amp;amp; ./src/redis-server redis.conf&lt;/code&gt; from a git checkout, where &lt;code&gt;redis.conf&lt;/code&gt; has no module block at all.&lt;/p&gt; 
+&lt;/blockquote&gt; 
+&lt;h4&gt;4. Install&lt;/h4&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;make install PREFIX=/usr/local          # core binaries + every built module
+sudo make install                       # same, into the default /usr/local
+make uninstall PREFIX=/usr/local        # removes exactly what install placed
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;&lt;code&gt;install&lt;/code&gt; is an alias for &lt;code&gt;deploy&lt;/code&gt;: it builds first (nothing already up to date is recompiled), copies &lt;code&gt;redis-server&lt;/code&gt;, &lt;code&gt;redis-cli&lt;/code&gt; and &lt;code&gt;redis-benchmark&lt;/code&gt; plus the three &lt;code&gt;redis-server&lt;/code&gt; symlinks to &lt;code&gt;$PREFIX/bin&lt;/code&gt;, each module&#39;s &lt;code&gt;.so&lt;/code&gt; to &lt;code&gt;$PREFIX/lib/redis/modules&lt;/code&gt;, and rewrites the &lt;code&gt;loadmodule&lt;/code&gt; paths in the generated config to point there. &lt;code&gt;DESTDIR=&amp;lt;path&amp;gt;&lt;/code&gt; stages the files for packaging without changing the paths written to the config, and &lt;code&gt;PROG_SUFFIX=&amp;lt;suffix&amp;gt;&lt;/code&gt; installs suffixed program names (&lt;code&gt;redis-server-alt&lt;/code&gt;, …).&lt;/p&gt; 
+&lt;blockquote&gt; 
+ &lt;p&gt;To install without building at all, use &lt;code&gt;SKIP_BUILD=1&lt;/code&gt;: &lt;code&gt;sudo make install SKIP_BUILD=1&lt;/code&gt;&lt;/p&gt; 
+&lt;/blockquote&gt; 
+&lt;h3&gt;Building Redis - flags and general notes&lt;/h3&gt; 
+&lt;p&gt;Redis can be compiled and used on Linux, OSX, OpenBSD, NetBSD, FreeBSD. We support big endian and little endian architectures, and both 32 bit and 64-bit systems.&lt;/p&gt; 
+&lt;p&gt;It may compile on Solaris derived systems (for instance SmartOS) but our support for this platform is &lt;em&gt;best effort&lt;/em&gt; and Redis is not guaranteed to work as well as on Linux, OSX, and *BSD.&lt;/p&gt; 
+&lt;p&gt;To build Redis with all the data structures (including JSON, time series, Bloom filter, cuckoo filter, count-min sketch, top-k, and t-digest) and with Redis Query Engine, make sure first that all the prerequisites are installed (see &lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/#install-dependencies-and-build&quot;&gt;Install dependencies and build&lt;/a&gt; above), then clone the bundled modules once and build:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;make modules-update
+make
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;&lt;code&gt;make&lt;/code&gt; (same as &lt;code&gt;make build&lt;/code&gt; / &lt;code&gt;make all&lt;/code&gt;) always builds whatever&#39;s cloned under &lt;code&gt;modules/*/src&lt;/code&gt; alongside Redis core — there&#39;s no separate flag to opt in. If nothing is cloned yet, you get a core-only build.&lt;/p&gt; 
+&lt;p&gt;To build Redis with just the core data structures — even if modules are already cloned — use:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;make build redis
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;To build with TLS support, you need OpenSSL development libraries (e.g. libssl-dev on Debian/Ubuntu) and the following flag in the make command:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;make BUILD_TLS=yes
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;To build with systemd support, you need systemd development libraries (such as libsystemd-dev on Debian/Ubuntu or systemd-devel on CentOS), and the following flag:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;make USE_SYSTEMD=yes
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;To append a suffix to Redis program names, add the following flag:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;make PROG_SUFFIX=&quot;-alt&quot;
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;You can build a 32 bit Redis binary using:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;make 32bit
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;After building Redis, it is a good idea to test it using:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;make test
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;If TLS is built, running the tests with TLS enabled (you will need &lt;code&gt;tcl-tls&lt;/code&gt; installed):&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;./utils/gen-test-certs.sh
+./runtest --tls
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Redis supports compression of replication stream via zstd as of 8.10. To build with compression support you have to install zstd development libraries (e.g libzstd-dev on Debian/Ubuntu) and use the following flag when invoking the make command:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;make BUILD_COMPRESSION=yes
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h3&gt;Fixing build problems with dependencies or cached build options&lt;/h3&gt; 
+&lt;p&gt;Redis has some dependencies which are included in the &lt;code&gt;deps&lt;/code&gt; directory. &lt;code&gt;make&lt;/code&gt; does not automatically rebuild dependencies even if something in the source code of dependencies changes.&lt;/p&gt; 
+&lt;p&gt;When you update the source code with &lt;code&gt;git pull&lt;/code&gt; or when code inside the dependencies tree is modified in any other way, make sure to use the following command in order to really clean everything and rebuild from scratch:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;make distclean
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;This will clean: jemalloc, lua, hiredis, linenoise and other dependencies.&lt;/p&gt; 
+&lt;p&gt;Also, if you force certain build options like 32bit target, no C compiler optimizations (for debugging purposes), and other similar build time options, those options are cached indefinitely until you issue a &lt;code&gt;make distclean&lt;/code&gt; command.&lt;/p&gt; 
+&lt;h3&gt;Fixing problems building 32 bit binaries&lt;/h3&gt; 
+&lt;p&gt;If after building Redis with a 32 bit target you need to rebuild it with a 64 bit target, or the other way around, you need to perform a &lt;code&gt;make distclean&lt;/code&gt; in the root directory of the Redis distribution.&lt;/p&gt; 
+&lt;p&gt;In case of build errors when trying to build a 32 bit binary of Redis, try the following steps:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Install the package libc6-dev-i386 (also try g++-multilib).&lt;/li&gt; 
+ &lt;li&gt;Try using the following command line instead of &lt;code&gt;make 32bit&lt;/code&gt;: &lt;code&gt;make CFLAGS=&quot;-m32 -march=native&quot; LDFLAGS=&quot;-m32&quot;&lt;/code&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Allocator&lt;/h3&gt; 
+&lt;p&gt;Selecting a non-default memory allocator when building Redis is done by setting the &lt;code&gt;MALLOC&lt;/code&gt; environment variable. Redis is compiled and linked against libc malloc by default, except for jemalloc being the default on Linux systems. This default was picked because jemalloc has proven to have fewer fragmentation problems than libc malloc.&lt;/p&gt; 
+&lt;p&gt;To force compiling against libc malloc, use:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;make MALLOC=libc
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;To compile against jemalloc on Mac OS X systems, use:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;make MALLOC=jemalloc
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h3&gt;Monotonic clock&lt;/h3&gt; 
+&lt;p&gt;By default, Redis will build using the POSIX clock_gettime function as the monotonic clock source. On most modern systems, the internal processor clock can be used to improve performance. Cautions can be found here: &lt;a href=&quot;http://oliveryang.net/2015/09/pitfalls-of-TSC-usage/&quot;&gt;http://oliveryang.net/2015/09/pitfalls-of-TSC-usage/&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;On ARM aarch64 systems, the hardware clock is enabled by default because the ARM Generic Timer is architecturally guaranteed to be available and monotonic on all ARMv8-A processors (see the &lt;em&gt;“The Generic Timer in AArch64 state”&lt;/em&gt; section of the &lt;em&gt;Arm Architecture Reference Manual for Armv8-A&lt;/em&gt;).&lt;/p&gt; 
+&lt;p&gt;To build with support for the processor&#39;s internal instruction clock on other architectures, use:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;make CFLAGS=&quot;-DUSE_PROCESSOR_CLOCK&quot;
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h3&gt;Verbose build&lt;/h3&gt; 
+&lt;p&gt;Redis will build with a user-friendly colorized output by default. If you want to see a more verbose output, use the following:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;make V=1
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h3&gt;Running Redis with TLS&lt;/h3&gt; 
+&lt;p&gt;Please consult the &lt;a href=&quot;https://raw.githubusercontent.com/redis/redis/unstable/TLS.md&quot;&gt;TLS.md&lt;/a&gt; file for more information on how to use Redis with TLS.&lt;/p&gt; 
+&lt;h3&gt;Running Redis with the Query Engine and optional proprietary Intel SVS-VAMANA optimisations&lt;/h3&gt; 
+&lt;p&gt;&lt;strong&gt;License Disclaimer&lt;/strong&gt; If you are using Redis Open Source under AGPLv3 or SSPLv1, you cannot use it together with the Intel Optimizations (Leanvec and LVQ binaries). The reason is that the Intel SVS license is not compatible with those licenses. The Leanvec and LVQ techniques are closed source and are only available for use with Redis Open Source when distributed under the RSALv2 license. For more details, please refer to the information provided by Intel &lt;a href=&quot;https://github.com/intel/ScalableVectorSearch&quot;&gt;here&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;By default, Redis with the Redis Query Engine supports SVS-VAMANA index with global 8-bit quantisation. To compile Redis with the Intel SVS-VAMANA optimisations, LeanVec and LVQ, use the following:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;make BUILD_INTEL_SVS_OPT=yes
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Alternatively, you can export the variable before running the build step for your platform:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;export BUILD_INTEL_SVS_OPT=yes
+make
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;Code contributions&lt;/h2&gt; 
+&lt;p&gt;By contributing code to the Redis project in any form, including sending a pull request via GitHub, a code fragment or patch via private email or public discussion groups, you agree to release your code under the terms of the Redis Software Grant and Contributor License Agreement. Please see the &lt;a href=&quot;http://CONTRIBUTING.md&quot;&gt;CONTRIBUTING.md&lt;/a&gt; file in this source distribution for more information. For security bugs and vulnerabilities, please see &lt;a href=&quot;http://SECURITY.md&quot;&gt;SECURITY.md&lt;/a&gt; and the description of the ability of users to backport security patches under Redis Open Source 7.4+ under BSDv3. Open Source Redis releases are subject to the following licenses:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt; &lt;p&gt;Version 7.2.x and prior releases are subject to BSDv3. These contributions to the original Redis core project are owned by their contributors and licensed under the 3BSDv3 license as referenced in the REDISCONTRIBUTIONS.txt file. Any copy of that license in this repository applies only to those contributions;&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Versions 7.4.x to 7.8.x are subject to your choice of RSALv2 or SSPLv1; and&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Version 8.0.x and subsequent releases are subject to the tri-license RSALv2/SSPLv1/AGPLv3 at your option as referenced in the LICENSE.txt file.&lt;/p&gt; &lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h2&gt;Redis Trademarks&lt;/h2&gt; 
+&lt;p&gt;The purpose of a trademark is to identify the goods and services of a person or company without causing confusion. As the registered owner of its name and logo, Redis accepts certain limited uses of its trademarks, but it has requirements that must be followed as described in its Trademark Guidelines available at: &lt;a href=&quot;https://redis.io/legal/trademark-policy/&quot;&gt;https://redis.io/legal/trademark-policy/&lt;/a&gt;.&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1c89611cd1c6441ea2aee99031a7330e65fa78c172da74fc9685c85dadc9f31a/redis/redis" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>madler/zlib</title>
+      <link>https://github.com/madler/zlib</link>
+      <description>&lt;p&gt;A massively spiffy yet delicately unobtrusive compression library.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://zlib.net/&quot;&gt;http://zlib.net/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;p&gt;ZLIB DATA COMPRESSION LIBRARY&lt;/p&gt; 
+&lt;p&gt;zlib 1.4.0.1 is a general purpose data compression library. All the code is thread safe (though see the FAQ for caveats). The data format used by the zlib library is described by RFCs (Request for Comments) 1950 to 1952 at &lt;a href=&quot;https://datatracker.ietf.org/doc/html/rfc1950&quot;&gt;https://datatracker.ietf.org/doc/html/rfc1950&lt;/a&gt; (zlib format), rfc1951 (deflate format) and rfc1952 (gzip format).&lt;/p&gt; 
+&lt;p&gt;All functions of the compression library are documented in the file zlib.h (volunteer to write man pages welcome, contact &lt;a href=&quot;mailto:zlib@gzip.org&quot;&gt;zlib@gzip.org&lt;/a&gt;). A usage example of the library is given in the file test/example.c which also tests that the library is working correctly. Another example is given in the file test/minigzip.c. The compression library itself is composed of all source files in the root directory.&lt;/p&gt; 
+&lt;p&gt;To compile all files and run the test program, follow the instructions given at the top of &lt;a href=&quot;http://Makefile.in&quot;&gt;Makefile.in&lt;/a&gt;. In short &quot;./configure; make test&quot;, and if that goes well, &quot;make install&quot; should work for most flavors of Unix. For Windows, use one of the special makefiles in win32/ or contrib/vstudio/ . For VMS, use make_vms.com.&lt;/p&gt; 
+&lt;p&gt;Questions about zlib should be sent to &lt;a href=&quot;mailto:zlib@gzip.org&quot;&gt;zlib@gzip.org&lt;/a&gt;, or to Gilles Vollant &lt;a href=&quot;mailto:info@winimage.com&quot;&gt;info@winimage.com&lt;/a&gt; for the Windows DLL version. The zlib home page is &lt;a href=&quot;https://zlib.net/&quot;&gt;https://zlib.net/&lt;/a&gt; . Before reporting a problem, please check this site to verify that you have the latest version of zlib; otherwise get the latest version and check whether the problem still exists or not.&lt;/p&gt; 
+&lt;p&gt;PLEASE read the zlib FAQ &lt;a href=&quot;https://zlib.net/zlib_faq.html&quot;&gt;https://zlib.net/zlib_faq.html&lt;/a&gt; before asking for help.&lt;/p&gt; 
+&lt;p&gt;Mark Nelson &lt;a href=&quot;mailto:markn@ieee.org&quot;&gt;markn@ieee.org&lt;/a&gt; wrote an article about zlib for the Jan. 1997 issue of Dr. Dobb&#39;s Journal; a copy of the article is available at &lt;a href=&quot;https://zlib.net/nelson/&quot;&gt;https://zlib.net/nelson/&lt;/a&gt; .&lt;/p&gt; 
+&lt;p&gt;The changes made in version 1.4.0.1 are documented in the file ChangeLog.&lt;/p&gt; 
+&lt;p&gt;Unsupported third party contributions are provided in directory contrib/ .&lt;/p&gt; 
+&lt;p&gt;zlib is available in Java using the java.util.zip package. Follow the API Documentation link at: &lt;a href=&quot;https://docs.oracle.com/search/?q=java.util.zip&quot;&gt;https://docs.oracle.com/search/?q=java.util.zip&lt;/a&gt; .&lt;/p&gt; 
+&lt;p&gt;A Perl interface to zlib and bzip2 written by Paul Marquess &lt;a href=&quot;mailto:pmqs@cpan.org&quot;&gt;pmqs@cpan.org&lt;/a&gt; can be found at &lt;a href=&quot;https://github.com/pmqs/IO-Compress&quot;&gt;https://github.com/pmqs/IO-Compress&lt;/a&gt; .&lt;/p&gt; 
+&lt;p&gt;A Python interface to zlib written by A.M. Kuchling &lt;a href=&quot;mailto:amk@amk.ca&quot;&gt;amk@amk.ca&lt;/a&gt; is available in Python 1.5 and later versions, see &lt;a href=&quot;https://docs.python.org/3/library/zlib.html&quot;&gt;https://docs.python.org/3/library/zlib.html&lt;/a&gt; .&lt;/p&gt; 
+&lt;p&gt;zlib is built into tcl: &lt;a href=&quot;https://wiki.tcl-lang.org/page/zlib&quot;&gt;https://wiki.tcl-lang.org/page/zlib&lt;/a&gt; .&lt;/p&gt; 
+&lt;p&gt;An experimental package to read and write files in .zip format, written on top of zlib by Gilles Vollant &lt;a href=&quot;mailto:info@winimage.com&quot;&gt;info@winimage.com&lt;/a&gt;, is available in the contrib/minizip directory of zlib.&lt;/p&gt; 
+&lt;p&gt;Notes for some targets:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt; &lt;p&gt;For Windows DLL versions, please see win32/DLL_FAQ.txt&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;For 64-bit Irix, deflate.c must be compiled without any optimization. With -O, one libpng test fails. The test works in 32 bit mode (with the -n32 compiler flag). The compiler bug has been reported to SGI.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;zlib doesn&#39;t work with gcc 2.6.3 on a DEC 3000/300LX under OSF/1 2.1 it works when compiled with cc.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;On Digital Unix 4.0D (formerly OSF/1) on AlphaServer, the cc option -std1 is necessary to get gzprintf working correctly. This is done by configure.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;zlib doesn&#39;t work on HP-UX 9.05 with some versions of /bin/cc. It works with other compilers. Use &quot;make test&quot; to check your compiler.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;For PalmOs, see &lt;a href=&quot;https://palmzlib.sourceforge.net/&quot;&gt;https://palmzlib.sourceforge.net/&lt;/a&gt;&lt;/p&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Acknowledgments:&lt;/p&gt; 
+&lt;p&gt;The deflate format used by zlib was defined by Phil Katz. The deflate and zlib specifications were written by L. Peter Deutsch. Thanks to all the people who reported problems and suggested various improvements in zlib; they are too numerous to cite here.&lt;/p&gt; 
+&lt;p&gt;Copyright notice:&lt;/p&gt; 
+&lt;p&gt;(C) 1995-2026 Jean-loup Gailly and Mark Adler&lt;/p&gt; 
+&lt;p&gt;This software is provided &#39;as-is&#39;, without any express or implied warranty. In no event will the authors be held liable for any damages arising from the use of this software.&lt;/p&gt; 
+&lt;p&gt;Permission is granted to anyone to use this software for any purpose, including commercial applications, and to alter it and redistribute it freely, subject to the following restrictions:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;The origin of this software must not be misrepresented; you must not claim that you wrote the original software. If you use this software in a product, an acknowledgment in the product documentation would be appreciated but is not required.&lt;/li&gt; 
+ &lt;li&gt;Altered source versions must be plainly marked as such, and must not be misrepresented as being the original software.&lt;/li&gt; 
+ &lt;li&gt;This notice may not be removed or altered from any source distribution.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;p&gt;Jean-loup Gailly Mark Adler &lt;a href=&quot;mailto:jloup@gzip.org&quot;&gt;jloup@gzip.org&lt;/a&gt; &lt;a href=&quot;mailto:madler@alumni.caltech.edu&quot;&gt;madler@alumni.caltech.edu&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;If you use the zlib library in a product, we would appreciate &lt;em&gt;not&lt;/em&gt; receiving lengthy legal documents to sign. The sources are provided for free but without warranty of any kind. The library has been entirely written by Jean-loup Gailly and Mark Adler; it does not include third-party code. We make all contributions to and distributions of this project solely in our personal capacity, and are not conveying any rights to any intellectual property of any third parties.&lt;/p&gt; 
+&lt;p&gt;If you redistribute modified sources, we would appreciate that you include in the file ChangeLog history information documenting your changes. Please read the FAQ for more information on the distribution of modified source versions.&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/920dee6b7e1ffd29b255d8e6a0b499d5d628a0fb479aeac1e2415df401ffff02/madler/zlib" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Genymobile/scrcpy</title>
+      <link>https://github.com/Genymobile/scrcpy</link>
+      <description>&lt;p&gt;Display and control your Android device&lt;/p&gt;&lt;hr&gt;&lt;div class=&quot;markdown-alert markdown-alert-warning&quot;&gt;
+ &lt;p class=&quot;markdown-alert-title&quot;&gt;
+  &lt;svg class=&quot;octicon octicon-alert mr-2&quot; viewbox=&quot;0 0 16 16&quot; version=&quot;1.1&quot; width=&quot;16&quot; height=&quot;16&quot; aria-hidden=&quot;true&quot;&gt;
+   &lt;path d=&quot;M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z&quot;&gt;&lt;/path&gt;
+  &lt;/svg&gt;Warning&lt;/p&gt;
+ &lt;p&gt;&lt;strong&gt;This GitHub repo (&lt;a href=&quot;https://github.com/Genymobile/scrcpy&quot;&gt;https://github.com/Genymobile/scrcpy&lt;/a&gt;) is the only official source for the project. Do not download releases from random websites, even if their name contains &lt;code&gt;scrcpy&lt;/code&gt;.&lt;/strong&gt;&lt;/p&gt; 
+&lt;/div&gt; 
+&lt;h1&gt;scrcpy (v5.2)&lt;/h1&gt; 
+&lt;img src=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/app/data/scrcpy.svg?sanitize=true&quot; width=&quot;128&quot; height=&quot;128&quot; alt=&quot;scrcpy&quot; align=&quot;right&quot; /&gt; 
+&lt;p&gt;&lt;em&gt;pronounced &quot;&lt;strong&gt;scr&lt;/strong&gt;een &lt;strong&gt;c&lt;/strong&gt;o&lt;strong&gt;py&lt;/strong&gt;&quot;&lt;/em&gt;&lt;/p&gt; 
+&lt;p&gt;This application mirrors Android devices (video and audio) connected via USB or &lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/connection.md#tcpip-wireless&quot;&gt;TCP/IP&lt;/a&gt; and allows control using the computer&#39;s keyboard and mouse. It does not require &lt;em&gt;root&lt;/em&gt; access or an app installed on the device. It works on &lt;em&gt;Linux&lt;/em&gt;, &lt;em&gt;Windows&lt;/em&gt;, and &lt;em&gt;macOS&lt;/em&gt;.&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/linux.md&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Linux-download-orange?style=for-the-badge&amp;amp;logo=linux&quot; alt=&quot;Linux&quot; /&gt;&lt;/a&gt;&amp;nbsp; &lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/windows.md&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Windows-download-blue?style=for-the-badge&amp;amp;logo=windows&quot; alt=&quot;Windows&quot; /&gt;&lt;/a&gt;&amp;nbsp; &lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/macos.md&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/macOS-download-brightgreen?style=for-the-badge&amp;amp;logo=apple&quot; alt=&quot;macOS&quot; /&gt;&lt;/a&gt;&amp;nbsp;&lt;/p&gt; 
+&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/assets/screenshot-debian-600.jpg&quot; alt=&quot;screenshot&quot; /&gt;&lt;/p&gt; 
+&lt;p&gt;It focuses on:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;lightness&lt;/strong&gt;: native, displays only the device screen&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;performance&lt;/strong&gt;: 30~120fps, depending on the device&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;quality&lt;/strong&gt;: 1920×1080 or above&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;low latency&lt;/strong&gt;: &lt;a href=&quot;https://github.com/Genymobile/scrcpy/pull/646&quot;&gt;35~70ms&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;low startup time&lt;/strong&gt;: ~1 second to display the first image&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;non-intrusiveness&lt;/strong&gt;: nothing is left installed on the Android device&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;user benefits&lt;/strong&gt;: no account, no ads, no internet required&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;freedom&lt;/strong&gt;: free and open source software&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Its features include:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/audio.md&quot;&gt;audio forwarding&lt;/a&gt; (Android 11+)&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/recording.md&quot;&gt;recording&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/virtual-display.md&quot;&gt;virtual display&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;mirroring with &lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/device.md#turn-screen-off&quot;&gt;Android device screen off&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/control.md#copy-paste&quot;&gt;copy-paste&lt;/a&gt; in both directions&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/video.md&quot;&gt;configurable quality&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/camera.md&quot;&gt;camera mirroring&lt;/a&gt; (Android 12+)&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/v4l2.md&quot;&gt;mirroring as a webcam (V4L2)&lt;/a&gt; (Linux-only)&lt;/li&gt; 
+ &lt;li&gt;physical &lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/keyboard.md#physical-keyboard-simulation&quot;&gt;keyboard&lt;/a&gt; and &lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/mouse.md#physical-mouse-simulation&quot;&gt;mouse&lt;/a&gt; simulation (HID)&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/gamepad.md&quot;&gt;gamepad&lt;/a&gt; support&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/otg.md&quot;&gt;OTG mode&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;and more…&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Prerequisites&lt;/h2&gt; 
+&lt;p&gt;The Android device requires at least API 21 (Android 5.0).&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/audio.md&quot;&gt;Audio forwarding&lt;/a&gt; is supported for API &amp;gt;= 30 (Android 11+).&lt;/p&gt; 
+&lt;p&gt;Make sure you &lt;a href=&quot;https://developer.android.com/studio/debug/dev-options#enable&quot;&gt;enabled USB debugging&lt;/a&gt; on your device(s).&lt;/p&gt; 
+&lt;p&gt;On some devices (especially Xiaomi), you might get the following error:&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;Injecting input events requires the caller (or the source of the instrumentation, if any) to have the INJECT_EVENTS permission.
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;In that case, you need to enable &lt;a href=&quot;https://github.com/Genymobile/scrcpy/issues/70#issuecomment-373286323&quot;&gt;an additional option&lt;/a&gt; &lt;code&gt;USB debugging (Security Settings)&lt;/code&gt; (this is an item different from &lt;code&gt;USB debugging&lt;/code&gt;) to control it using a keyboard and mouse. Rebooting the device is necessary once this option is set.&lt;/p&gt; 
+&lt;p&gt;Note that USB debugging is not required to run scrcpy in &lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/otg.md&quot;&gt;OTG mode&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Get the app&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/linux.md&quot;&gt;Linux&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/windows.md&quot;&gt;Windows&lt;/a&gt; (read &lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/windows.md#run&quot;&gt;how to run&lt;/a&gt;)&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/macos.md&quot;&gt;macOS&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Must-know tips&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/video.md#size&quot;&gt;Reducing resolution&lt;/a&gt; may greatly improve performance (&lt;code&gt;scrcpy -m1024&lt;/code&gt;)&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/mouse.md#mouse-bindings&quot;&gt;&lt;em&gt;Right-click&lt;/em&gt;&lt;/a&gt; triggers &lt;code&gt;BACK&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/mouse.md#mouse-bindings&quot;&gt;&lt;em&gt;Middle-click&lt;/em&gt;&lt;/a&gt; triggers &lt;code&gt;HOME&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;kbd&gt;Alt&lt;/kbd&gt;+&lt;kbd&gt;f&lt;/kbd&gt; toggles &lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/window.md#fullscreen&quot;&gt;fullscreen&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;There are many other &lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/shortcuts.md&quot;&gt;shortcuts&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Usage examples&lt;/h2&gt; 
+&lt;p&gt;There are a lot of options, &lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/#user-documentation&quot;&gt;documented&lt;/a&gt; in separate pages. Here are just some common examples.&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt; &lt;p&gt;Capture the screen in H.265 (better quality), limit the size to 1920, limit the frame rate to 60fps, disable audio, and control the device by simulating a physical keyboard:&lt;/p&gt; &lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;scrcpy --video-codec=h265 --max-size=1920 --max-fps=60 --no-audio --keyboard=uhid
+scrcpy --video-codec=h265 -m1920 --max-fps=60 --no-audio -K  # short version
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Start VLC in a new virtual display (separate from the device display):&lt;/p&gt; &lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;scrcpy --new-display=1920x1080 --start-app=org.videolan.vlc
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Start VLC in a new &lt;em&gt;flex&lt;/em&gt; display using H.265 with a bitrate of 16 Mbps, while keeping the display active so it does not turn off:&lt;/p&gt; &lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;scrcpy --new-display -x --keep-active --start-app=org.videolan.vlc --video-codec=h265 -b16M
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Record the device camera in H.265 at 1920x1080 (and microphone) to an MP4 file:&lt;/p&gt; &lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;scrcpy --video-source=camera --video-codec=h265 --camera-size=1920x1080 --record=file.mp4
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Capture the device front camera and expose it as a webcam on the computer (on Linux):&lt;/p&gt; &lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;scrcpy --video-source=camera --camera-size=1920x1080 --camera-facing=front --v4l2-sink=/dev/video2 --no-playback
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Control the device without mirroring by simulating a physical keyboard and mouse (USB debugging not required):&lt;/p&gt; &lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;scrcpy --otg
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Control the device using gamepads plugged into the computer:&lt;/p&gt; &lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;scrcpy --gamepad=uhid
+scrcpy -G  # short version
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;User documentation&lt;/h2&gt; 
+&lt;p&gt;The application provides a lot of features and configuration options. They are documented in the following pages:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/connection.md&quot;&gt;Connection&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/video.md&quot;&gt;Video&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/audio.md&quot;&gt;Audio&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/control.md&quot;&gt;Control&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/keyboard.md&quot;&gt;Keyboard&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/mouse.md&quot;&gt;Mouse&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/gamepad.md&quot;&gt;Gamepad&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/device.md&quot;&gt;Device&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/window.md&quot;&gt;Window&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/recording.md&quot;&gt;Recording&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/virtual-display.md&quot;&gt;Virtual display&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/tunnels.md&quot;&gt;Tunnels&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/otg.md&quot;&gt;OTG&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/camera.md&quot;&gt;Camera&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/v4l2.md&quot;&gt;Video4Linux&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/shortcuts.md&quot;&gt;Shortcuts&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Resources&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/FAQ.md&quot;&gt;FAQ&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/Genymobile/scrcpy/wiki&quot;&gt;Translations&lt;/a&gt; (not necessarily up to date)&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/build.md&quot;&gt;Build instructions&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/develop.md&quot;&gt;Developers&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/verify-release.md&quot;&gt;Verify release signatures&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Articles&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://blog.rom1v.com/2018/03/introducing-scrcpy/&quot;&gt;Introducing scrcpy&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.genymotion.com/blog/open-source-project-scrcpy-now-works-wirelessly/&quot;&gt;Scrcpy now works wirelessly&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://blog.rom1v.com/2023/03/scrcpy-2-0-with-audio/&quot;&gt;Scrcpy 2.0, with audio&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Contact&lt;/h2&gt; 
+&lt;p&gt;You can open an &lt;a href=&quot;https://github.com/Genymobile/scrcpy/issues&quot;&gt;issue&lt;/a&gt; for bug reports, feature requests or general questions.&lt;/p&gt; 
+&lt;p&gt;For bug reports, please read the &lt;a href=&quot;https://raw.githubusercontent.com/Genymobile/scrcpy/master/FAQ.md&quot;&gt;FAQ&lt;/a&gt; first, you might find a solution to your problem immediately.&lt;/p&gt; 
+&lt;p&gt;You can also use:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Reddit: &lt;a href=&quot;https://www.reddit.com/r/scrcpy&quot;&gt;&lt;code&gt;r/scrcpy&lt;/code&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;BlueSky: &lt;a href=&quot;https://bsky.app/profile/scrcpy.bsky.social&quot;&gt;&lt;code&gt;@scrcpy.bsky.social&lt;/code&gt;&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Twitter: &lt;a href=&quot;https://twitter.com/scrcpy_app&quot;&gt;&lt;code&gt;@scrcpy_app&lt;/code&gt;&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Donate&lt;/h2&gt; 
+&lt;p&gt;I&#39;m &lt;a href=&quot;https://github.com/rom1v&quot;&gt;@rom1v&lt;/a&gt;, the author and maintainer of &lt;em&gt;scrcpy&lt;/em&gt;.&lt;/p&gt; 
+&lt;p&gt;If you appreciate this application, you can &lt;a href=&quot;https://blog.rom1v.com/about/#support-my-open-source-work&quot;&gt;support my open source work&lt;/a&gt;:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/sponsors/rom1v&quot;&gt;GitHub Sponsors&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://liberapay.com/rom1v/&quot;&gt;Liberapay&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://paypal.me/rom2v&quot;&gt;PayPal&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;License&lt;/h2&gt; 
+&lt;pre&gt;&lt;code&gt;Copyright (C) 2018 Genymobile
+Copyright (C) 2018-2026 Romain Vimont
+
+Licensed under the Apache License, Version 2.0 (the &quot;License&quot;);
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an &quot;AS IS&quot; BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+&lt;/code&gt;&lt;/pre&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2fabfb827e7f28e779b3643b27463acbf4c01aa5616cc373afc0a33d8e0552b9/Genymobile/scrcpy" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

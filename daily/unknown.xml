@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Unknown languages Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of Unknown languages on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 07:55:49 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>togg53192-cmd/jailbreaks</title>
+      <link>https://github.com/togg53192-cmd/jailbreaks</link>
+      <description>&lt;p&gt;LIST OF ALL MY JAILBREAKS&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/004bfebe366c7f4d0bccb4793a7dcd0cf04f2eda41d46fb852b4844f03b59d12/togg53192-cmd/jailbreaks" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>lukasz-madon/awesome-remote-job</title>
+      <link>https://github.com/lukasz-madon/awesome-remote-job</link>
+      <description>&lt;p&gt;A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3c8766af1bf0a14e622f281c9f5d6d3c8d5f899b317d4d371be86acfe82ae946/lukasz-madon/awesome-remote-job" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ByteByteGoHq/system-design-101</title>
+      <link>https://github.com/ByteByteGoHq/system-design-101</link>
+      <description>&lt;p&gt;Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://bytebytego.com/guides&quot;&gt;https://bytebytego.com/guides&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d19f27744ba031a9b290fecc763a5566201772a9e6a17310cb9e2b666a5b3a82/ByteByteGoHq/system-design-101" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>iam-veeramalla/ultimate-linux-guide</title>
+      <link>https://github.com/iam-veeramalla/ultimate-linux-guide</link>
+      <description>&lt;p&gt;Ultimate guide to learn Linux from scratch.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9b4a2d3fe13014b050563922558e242067a67e0f2028ae0bf4bf3ade790080f8/iam-veeramalla/ultimate-linux-guide" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Pascal Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of Pascal on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:08:14 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>doublecmd/doublecmd</title>
+      <link>https://github.com/doublecmd/doublecmd</link>
+      <description>&lt;p&gt;Double Commander is a free cross platform open source file manager with two panels side by side.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://doublecmd.sourceforge.io&quot;&gt;https://doublecmd.sourceforge.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/19e13883cba85eab4cf828202d0e7510b819ff4b736fd96ac483bc93ab90ff82/doublecmd/doublecmd" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>stascorp/rdpwrap</title>
+      <link>https://github.com/stascorp/rdpwrap</link>
+      <description>&lt;p&gt;RDP Wrapper Library&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e863b43808f0f163ed4d716a2a042a6eb390aa66c4e65d79f376b1af7478f8b1/stascorp/rdpwrap" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>peazip/PeaZip</title>
+      <link>https://github.com/peazip/PeaZip</link>
+      <description>&lt;p&gt;Free Zip / Unzip software and Rar file extractor. Cross-platform file and archive manager. Features volume spanning, compression, authenticated encryption. Supports 7Z, 7-Zip sfx, ACE, ARJ, Brotli, BZ2, CAB, CHM, CPIO, DEB, GZ, ISO, JAR, LHA/LZH, NSIS, OOo, PAQ/LPAQ, PEA, QUAD, RAR, RPM, split, TAR, Z, ZIP, ZIPX, Zstandard.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://peazip.github.io&quot;&gt;https://peazip.github.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d0d8e993b4521df373ed22fa963f623684edb0ac9ce7cbb82a6085a59356eee6/peazip/PeaZip" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>UltraStar-Deluxe/USDX</title>
+      <link>https://github.com/UltraStar-Deluxe/USDX</link>
+      <description>&lt;p&gt;The free and open source karaoke singing game UltraStar Deluxe, inspired by Sony SingStar™&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://usdx.eu&quot;&gt;https://usdx.eu&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f47aebe124d249db72b55debc74bfb962eefbf5c45da6ef4c18a08c197309397/UltraStar-Deluxe/USDX" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cheat-engine/cheat-engine</title>
+      <link>https://github.com/cheat-engine/cheat-engine</link>
+      <description>&lt;p&gt;Cheat Engine. A development environment focused on modding&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://cheatengine.org&quot;&gt;http://cheatengine.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4a51eab47aabee096e8699b6afc389b993db502f866a37130992cb35a9182945/cheat-engine/cheat-engine" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>transmission-remote-gui/transgui</title>
+      <link>https://github.com/transmission-remote-gui/transgui</link>
+      <description>&lt;p&gt;🧲 A feature rich cross platform Transmission BitTorrent client. Faster and has more functionality than the built-in web GUI.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/32189655/64b32980-a756-11e9-9bd1-89110eed7c55" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>jrsoftware/issrc</title>
+      <link>https://github.com/jrsoftware/issrc</link>
+      <description>&lt;p&gt;Inno Setup is an open-source installation builder for Windows applications by Jordan Russell and Martijn Laan. Since its introduction in 1997, Inno Setup has been trusted by developers and organizations of all sizes to reliably deploy software to millions of PCs worldwide.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://jrsoftware.org/isinfo.php&quot;&gt;https://jrsoftware.org/isinfo.php&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2224839006dfc6dbd9eab13732b004e6f15b76128219d8fa12ad51a9e554cfb9/jrsoftware/issrc" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>keymanapp/keyman</title>
+      <link>https://github.com/keymanapp/keyman</link>
+      <description>&lt;p&gt;Keyman cross platform input methods system running on Android, iOS, Linux, macOS, Windows and mobile and desktop web&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://keyman.com/&quot;&gt;https://keyman.com/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/26063183/17fe8b00-b210-11ea-855c-302ae0068ead" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>nofeletru/UsbAsp-flash</title>
+      <link>https://github.com/nofeletru/UsbAsp-flash</link>
+      <description>&lt;p&gt;Program allow you to program flash memory on the protocols spi, I2C, MicroWire. Supports CH341a, CH347, UsbAsp, AVRISP(LUFA), Arduino, FT232H.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/153b8eacc43c7299bf1cb0648b1f6c381986105f1b1275949fd7680114daf3ec/nofeletru/UsbAsp-flash" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>TES5Edit/TES5Edit</title>
+      <link>https://github.com/TES5Edit/TES5Edit</link>
+      <description>&lt;p&gt;xEdit by Elminster; Updated and maintained by Sharlikran, Zilav, and Hlp&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5f2333f0f28639d7e3a984c5e957b7fcdb737089b9e7f30fcefc69253f4c7fd2/TES5Edit/TES5Edit" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>rotators/Fo1in2</title>
+      <link>https://github.com/rotators/Fo1in2</link>
+      <description>&lt;p&gt;Fallout 1 to 2 engine conversion&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://nma-fallout.com/threads/218045/&quot;&gt;https://nma-fallout.com/threads/218045/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/02b9f14ea0089ce166508f9b41f01348280d1207fe8d32bae780a06502c7e49f/rotators/Fo1in2" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>benjamimgois/goverlay</title>
+      <link>https://github.com/benjamimgois/goverlay</link>
+      <description>&lt;p&gt;Goverlay is an easy graphical interface to configure linux gaming applications&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f022d504b196a8444af7f4e2a74590cf2562b34f20b08ffa60a2c551ff896551/benjamimgois/goverlay" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>FrankBijnen/ExifToolGui</title>
+      <link>https://github.com/FrankBijnen/ExifToolGui</link>
+      <description>&lt;p&gt;A GUI for ExifTool&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0c9e05a620d366deb88a0f5286d6788477d681b958b9b76c34aaf5cecdce0c89/FrankBijnen/ExifToolGui" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>graemeg/blaise</title>
+      <link>https://github.com/graemeg/blaise</link>
+      <description>&lt;p&gt;A modern, self-hosting Object Pascal compiler built for 2026 onwards. Zero legacy, full ARC, unified UTF-8 and much more.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5e2f553b39c85058a892f8bd1cbd95fd69f73d750ebbf4113cf8dee509bcc137/graemeg/blaise" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

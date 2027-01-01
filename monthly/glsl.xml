@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub GLSL Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of GLSL on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:01:31 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>KhronosGroup/SPIRV-Cross</title>
+      <link>https://github.com/KhronosGroup/SPIRV-Cross</link>
+      <description>&lt;p&gt;SPIRV-Cross is a practical tool and library for performing reflection on SPIR-V and disassembling SPIR-V back to high level languages.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0842edf3c3dc99bbc418d6bf196980aba9fd9c00faa75eda580505c2f379b7a5/KhronosGroup/SPIRV-Cross" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>SaschaWillems/Vulkan</title>
+      <link>https://github.com/SaschaWillems/Vulkan</link>
+      <description>&lt;p&gt;C++ examples for the Vulkan graphics API&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/37821236/cb480a88-3abc-4d87-b224-8746c505fb25" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

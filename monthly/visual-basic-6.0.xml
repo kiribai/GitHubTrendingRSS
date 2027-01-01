@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Visual Basic 6.0 Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of Visual Basic 6.0 on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:14:04 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>artraweditor/ART</title>
+      <link>https://github.com/artraweditor/ART</link>
+      <description>&lt;p&gt;The ART raw image processor&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://artraweditor.github.io&quot;&gt;https://artraweditor.github.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/501fc3eed27404f8d95f25cbe9d66be4f44012d47c3c3cbb56e4d49120b3aa5c/artraweditor/ART" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

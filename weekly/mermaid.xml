@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Mermaid Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of Mermaid on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:06:04 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>dotnet/EntityFramework.Docs</title>
+      <link>https://github.com/dotnet/EntityFramework.Docs</link>
+      <description>&lt;p&gt;Documentation for Entity Framework Core and Entity Framework 6&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://learn.microsoft.com/ef/&quot;&gt;https://learn.microsoft.com/ef/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/91ee6f23c4cc4cd79ccdd625a766a4c46b1e0f0b3f551933d93ea4fc8e1d4ae3/dotnet/EntityFramework.Docs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ChiefGyk3D/chiefgyk3d</title>
+      <link>https://github.com/ChiefGyk3D/chiefgyk3d</link>
+      <description>&lt;p&gt;My Bio&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/993333ed73655fb766d2557b400f65389eb287569f24fc981e8d86f72c9b79b2/ChiefGyk3D/chiefgyk3d" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Lean Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of Lean on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:04:18 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>anthropics/formal-math</title>
+      <link>https://github.com/anthropics/formal-math</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/21794475cab520f1883b370d161cda699e8b16e245687071ee72ddc86a079ab2/anthropics/formal-math" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover-community/mathlib4</title>
+      <link>https://github.com/leanprover-community/mathlib4</link>
+      <description>&lt;p&gt;The math library of Lean 4&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://leanprover-community.github.io/mathlib4_docs&quot;&gt;https://leanprover-community.github.io/mathlib4_docs&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/50db88327ded0d670c3680c8f5bd764b471366796de38b99f5f3d6a2dea413d8/leanprover-community/mathlib4" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover/lean4</title>
+      <link>https://github.com/leanprover/lean4</link>
+      <description>&lt;p&gt;Lean 4 programming language and theorem prover&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://lean-lang.org&quot;&gt;https://lean-lang.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e3bfa7e58c713122a9615884e58376224e3575bfc007b8f1f7ff1e1e6f32349e/leanprover/lean4" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>google-deepmind/formal-conjectures</title>
+      <link>https://github.com/google-deepmind/formal-conjectures</link>
+      <description>&lt;p&gt;A collection of formalized statements of conjectures in Lean.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://google-deepmind.github.io/formal-conjectures/&quot;&gt;https://google-deepmind.github.io/formal-conjectures/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2efe26930e24d2dd62e2a1a808f677f814a27d99ce79301e909e6ea57e9acb89/google-deepmind/formal-conjectures" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover-community/physlib</title>
+      <link>https://github.com/leanprover-community/physlib</link>
+      <description>&lt;p&gt;A project to digitalise results from physics into Lean.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://physlib.io&quot;&gt;https://physlib.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a430edc5227e3e14dacad98f68ae6ef672208631efbb55d4a8e42126593515c2/leanprover-community/physlib" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover/cslib</title>
+      <link>https://github.com/leanprover/cslib</link>
+      <description>&lt;p&gt;The Lean Computer Science Library (CSLib)&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.cslib.io/&quot;&gt;https://www.cslib.io/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/67b88fe5e06920fa28ed5d544d286eedc6c570a98f16e18a3126d6785c090713/leanprover/cslib" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover-community/mathlib3</title>
+      <link>https://github.com/leanprover-community/mathlib3</link>
+      <description>&lt;p&gt;Lean 3&#39;s obsolete mathematical components library: please use mathlib4&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://leanprover-community.github.io/lean3&quot;&gt;https://leanprover-community.github.io/lean3&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/807f0bad696a5185c9ec9d6090719599cee55a7ebbd6288bef8d02d9804e37f2/leanprover-community/mathlib3" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover-community/quote4</title>
+      <link>https://github.com/leanprover-community/quote4</link>
+      <description>&lt;p&gt;Intuitive, type-safe expression quotations for Lean 4.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c9b9fdd8cbfa3ba12a9b1cd827ddfa351f2d74d4855658c7483fffdd7686c86e/leanprover-community/quote4" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover-community/ProofWidgets4</title>
+      <link>https://github.com/leanprover-community/ProofWidgets4</link>
+      <description>&lt;p&gt;Helper toolkit for creating your own Lean 4 UserWidgets&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c4ec631dfb881003acbee56f05c2345e50f70d610c4a1438ee47eb7b3b029cdf/leanprover-community/ProofWidgets4" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover-community/aesop</title>
+      <link>https://github.com/leanprover-community/aesop</link>
+      <description>&lt;p&gt;White-box automation for Lean 4&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/49b49dae2e6a7aad94913daaf1a63f8674324eec1034fda20def953250371e87/leanprover-community/aesop" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover-community/LeanSearchClient</title>
+      <link>https://github.com/leanprover-community/LeanSearchClient</link>
+      <description>&lt;p&gt;Syntax for searching with natural language from Lean, using https://leansearch.net/ (may extend to other services)&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d8de90dcec57409190907480acba93514a75953a35de3ccbf81b51cd26e80c18/leanprover-community/LeanSearchClient" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover-community/batteries</title>
+      <link>https://github.com/leanprover-community/batteries</link>
+      <description>&lt;p&gt;The &quot;batteries included&quot; extended library for the Lean programming language and theorem prover&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/298c77c101e30f5e56f7439603ec92aa24e7a833d053b3e190ae444d23f2c34e/leanprover-community/batteries" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover-community/plausible</title>
+      <link>https://github.com/leanprover-community/plausible</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8217d92f39d7f2da7c717050a9a6c346baf517d73c47dacc0463582f00d65345/leanprover-community/plausible" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover/lean4-cli</title>
+      <link>https://github.com/leanprover/lean4-cli</link>
+      <description>&lt;p&gt;A Lean 4 library for configuring Command Line Interfaces and parsing command line arguments.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/cc20063ae55bf4e6faf92de61bd1b331a1da4a30b2639471974c8ac52b0aefe4/leanprover/lean4-cli" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover-community/import-graph</title>
+      <link>https://github.com/leanprover-community/import-graph</link>
+      <description>&lt;p&gt;Tool to analyse the import structure of lean projects.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://reservoir.lean-lang.org/@leanprover-community/import-graph&quot;&gt;https://reservoir.lean-lang.org/@leanprover-community/import-graph&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d73b44b04d663ec6c186837ac119a289f7e321de043e7c15e375d56585ea237b/leanprover-community/import-graph" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>MathePhysics/4D_Wilson_Loop_RG</title>
+      <link>https://github.com/MathePhysics/4D_Wilson_Loop_RG</link>
+      <description>&lt;p&gt;Computing correlation functions of physical observables of 4D YM by extending Bałaban&#39;s method to the expectation of renormalised Wilson loops.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3497e9e25705b3bdbeeb4c756a220a5a13c792bcab45d974b9970afb12e282d3/MathePhysics/4D_Wilson_Loop_RG" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cslib-community/cslib-frontier</title>
+      <link>https://github.com/cslib-community/cslib-frontier</link>
+      <description>&lt;p&gt;A frontier formalization of all of theoretical computer science built atop CSLib.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.cslib.io/cslib-frontier/&quot;&gt;https://www.cslib.io/cslib-frontier/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c7335aa5c8931ad74855a7cef3b9e83dc6b4c6ea817b657905896b3aeb084e59/cslib-community/cslib-frontier" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

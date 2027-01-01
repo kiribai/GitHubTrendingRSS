@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub VBScript Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of VBScript on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:13:41 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>abbodi1406/BatUtil</title>
+      <link>https://github.com/abbodi1406/BatUtil</link>
+      <description>&lt;p&gt;Collection of batch scripts utilities for Windows&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/313825f72fc6e86b9c4d52ba2213c5a3d8a0e828534754ac7c19942dd70e500c/abbodi1406/BatUtil" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>abbodi1406/vcredist</title>
+      <link>https://github.com/abbodi1406/vcredist</link>
+      <description>&lt;p&gt;AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3eee0fec06643e1b25d868af36bce529795664755e3c45b936035644cd0f73a7/abbodi1406/vcredist" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

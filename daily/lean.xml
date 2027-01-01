@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Lean Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of Lean on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:04:58 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>leanprover/lean4</title>
+      <link>https://github.com/leanprover/lean4</link>
+      <description>&lt;p&gt;Lean 4 programming language and theorem prover&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://lean-lang.org&quot;&gt;https://lean-lang.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e3bfa7e58c713122a9615884e58376224e3575bfc007b8f1f7ff1e1e6f32349e/leanprover/lean4" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover-community/mathlib4</title>
+      <link>https://github.com/leanprover-community/mathlib4</link>
+      <description>&lt;p&gt;The math library of Lean 4&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://leanprover-community.github.io/mathlib4_docs&quot;&gt;https://leanprover-community.github.io/mathlib4_docs&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/50db88327ded0d670c3680c8f5bd764b471366796de38b99f5f3d6a2dea413d8/leanprover-community/mathlib4" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>google-deepmind/formal-conjectures</title>
+      <link>https://github.com/google-deepmind/formal-conjectures</link>
+      <description>&lt;p&gt;A collection of formalized statements of conjectures in Lean.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://google-deepmind.github.io/formal-conjectures/&quot;&gt;https://google-deepmind.github.io/formal-conjectures/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2efe26930e24d2dd62e2a1a808f677f814a27d99ce79301e909e6ea57e9acb89/google-deepmind/formal-conjectures" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

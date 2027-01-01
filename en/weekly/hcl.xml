@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub HCL Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of HCL on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:02:43 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>semgrep/semgrep-rules</title>
+      <link>https://github.com/semgrep/semgrep-rules</link>
+      <description>&lt;p&gt;Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://semgrep.dev/registry&quot;&gt;https://semgrep.dev/registry&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e66e2655788419d536538086efee7279a06e7c178be54f3dffffc21e6d151881/semgrep/semgrep-rules" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>walnuts1018/infra</title>
+      <link>https://github.com/walnuts1018/infra</link>
+      <description>&lt;p&gt;自宅サーバーの構成管理&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5d2d23dd9667c0252958403d55e29f2f0b75ad3867a05375e3c3fb7b4bd8bee3/walnuts1018/infra" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>terraform-aws-modules/terraform-aws-eks</title>
+      <link>https://github.com/terraform-aws-modules/terraform-aws-eks</link>
+      <description>&lt;p&gt;Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://registry.terraform.io/modules/terraform-aws-modules/eks/aws&quot;&gt;https://registry.terraform.io/modules/terraform-aws-modules/eks/aws&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/569b319a2008ef0650d82db2d08eb070d76b71d571b62029a875716daf90df21/terraform-aws-modules/terraform-aws-eks" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Mermaid Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of Mermaid on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:05:42 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>ChiefGyk3D/chiefgyk3d</title>
+      <link>https://github.com/ChiefGyk3D/chiefgyk3d</link>
+      <description>&lt;p&gt;My Bio&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/993333ed73655fb766d2557b400f65389eb287569f24fc981e8d86f72c9b79b2/ChiefGyk3D/chiefgyk3d" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

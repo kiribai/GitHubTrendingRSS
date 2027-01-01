@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub SCSS Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of SCSS on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:11:31 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>academicpages/academicpages.github.io</title>
+      <link>https://github.com/academicpages/academicpages.github.io</link>
+      <description>&lt;p&gt;Github Pages template based upon HTML and Markdown for personal, portfolio-based websites.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://academicpages.github.io&quot;&gt;https://academicpages.github.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/68287594/bce2bcb5-5e26-4440-912e-f984db7088a5" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>jonico/awesome-runners</title>
+      <link>https://github.com/jonico/awesome-runners</link>
+      <description>&lt;p&gt;A curated list of awesome self-hosted GitHub Action runners in a large comparison matrix&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://jonico.github.io/awesome-runners/&quot;&gt;https://jonico.github.io/awesome-runners/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/45ba872d44467353d36ef80dded4a365cc404512f4ad2f3261bacad71e46c14a/jonico/awesome-runners" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>material-components/material-web</title>
+      <link>https://github.com/material-components/material-web</link>
+      <description>&lt;p&gt;Material Design Web Components&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://material-web.dev&quot;&gt;https://material-web.dev&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/153047b2064325c503ebc171587319912f6198a716df66d98985337084f4e36c/material-components/material-web" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>just-the-docs/just-the-docs</title>
+      <link>https://github.com/just-the-docs/just-the-docs</link>
+      <description>&lt;p&gt;A modern, high customizable, responsive Jekyll theme for documentation with built-in search.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://just-the-docs.com&quot;&gt;https://just-the-docs.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a6c064f6126b847b629ad7b3dec1e32c283653e8913f27dc17f88a32daa810f4/just-the-docs/just-the-docs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>pidcodes/pidcodes.github.com</title>
+      <link>https://github.com/pidcodes/pidcodes.github.com</link>
+      <description>&lt;p&gt;Website for pid.codes&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://pid.codes/&quot;&gt;http://pid.codes/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/b988588e8f11a97e87914fb41425f92d8ebe5c944585330b42ac949a13b7f423/pidcodes/pidcodes.github.com" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>vinceliuice/MacTahoe-gtk-theme</title>
+      <link>https://github.com/vinceliuice/MacTahoe-gtk-theme</link>
+      <description>&lt;p&gt;MacOS Tahoe theme for gtk desktops&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/aaa38dd819e34599cba1f693eb9d9f9d9eaeef2ecb0d203fad38960060de3dea/vinceliuice/MacTahoe-gtk-theme" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

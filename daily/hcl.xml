@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub HCL Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of HCL on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:02:54 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>semgrep/semgrep-rules</title>
+      <link>https://github.com/semgrep/semgrep-rules</link>
+      <description>&lt;p&gt;Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://semgrep.dev/registry&quot;&gt;https://semgrep.dev/registry&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e66e2655788419d536538086efee7279a06e7c178be54f3dffffc21e6d151881/semgrep/semgrep-rules" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>terraform-aws-modules/terraform-aws-vpc</title>
+      <link>https://github.com/terraform-aws-modules/terraform-aws-vpc</link>
+      <description>&lt;p&gt;Terraform module to create AWS VPC resources 🇺🇦&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://registry.terraform.io/modules/terraform-aws-modules/vpc/aws&quot;&gt;https://registry.terraform.io/modules/terraform-aws-modules/vpc/aws&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/982220ebe0cad86114e10e27f8521cd9b801716cce76ee589d125bed5ef10d10/terraform-aws-modules/terraform-aws-vpc" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>terraform-aws-modules/terraform-aws-eks</title>
+      <link>https://github.com/terraform-aws-modules/terraform-aws-eks</link>
+      <description>&lt;p&gt;Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://registry.terraform.io/modules/terraform-aws-modules/eks/aws&quot;&gt;https://registry.terraform.io/modules/terraform-aws-modules/eks/aws&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/569b319a2008ef0650d82db2d08eb070d76b71d571b62029a875716daf90df21/terraform-aws-modules/terraform-aws-eks" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>terraform-aws-modules/terraform-aws-rds-aurora</title>
+      <link>https://github.com/terraform-aws-modules/terraform-aws-rds-aurora</link>
+      <description>&lt;p&gt;Terraform module to create AWS RDS Aurora resources 🇺🇦&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://registry.terraform.io/modules/terraform-aws-modules/rds-aurora/aws&quot;&gt;https://registry.terraform.io/modules/terraform-aws-modules/rds-aurora/aws&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/62cf0975d03cb1de414d2dbd1a97bf499483bd6285f1514d50116838ca30e985/terraform-aws-modules/terraform-aws-rds-aurora" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>terraform-aws-modules/terraform-aws-elasticache</title>
+      <link>https://github.com/terraform-aws-modules/terraform-aws-elasticache</link>
+      <description>&lt;p&gt;Terraform module to create AWS ElastiCache resources 🇺🇦&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://registry.terraform.io/modules/terraform-aws-modules/elasticache/aws&quot;&gt;https://registry.terraform.io/modules/terraform-aws-modules/elasticache/aws&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8ec18f0bb734c97d69d89af51bb7c4461afcd89476635cfe72f5f6d41fb0777b/terraform-aws-modules/terraform-aws-elasticache" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cloudposse/terraform-aws-ecs-container-definition</title>
+      <link>https://github.com/cloudposse/terraform-aws-ecs-container-definition</link>
+      <description>&lt;p&gt;Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://cloudposse.com/accelerate&quot;&gt;https://cloudposse.com/accelerate&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/16ba3d8e5510f82398d3e499ade56c90a1c111d4c920d012f57cea8b086f7199/cloudposse/terraform-aws-ecs-container-definition" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>GoogleCloudPlatform/cloud-foundation-fabric</title>
+      <link>https://github.com/GoogleCloudPlatform/cloud-foundation-fabric</link>
+      <description>&lt;p&gt;End-to-end modular samples and landing zones toolkit for Terraform on GCP.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/184825074/292e60ff-b50a-4caa-befe-5e72bfb5adfc" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>LinkedInLearning/learning-terraform-3087701</title>
+      <link>https://github.com/LinkedInLearning/learning-terraform-3087701</link>
+      <description>&lt;p&gt;This repo is for the Linkedin Learning course: Learning Terraform&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c1aa3d9ba67c2170a89edbebb5f1baaa8f16b8b60fd9650789a3849673dd93ad/LinkedInLearning/learning-terraform-3087701" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>terraform-google-modules/terraform-google-service-accounts</title>
+      <link>https://github.com/terraform-google-modules/terraform-google-service-accounts</link>
+      <description>&lt;p&gt;Creates one or more service accounts and grants them basic roles&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://registry.terraform.io/modules/terraform-google-modules/service-accounts/google&quot;&gt;https://registry.terraform.io/modules/terraform-google-modules/service-accounts/google&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2be27957616ea915d4591392eaa06577e7d1afae590f54390a8b5bc54ad0596f/terraform-google-modules/terraform-google-service-accounts" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

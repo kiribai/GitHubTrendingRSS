@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub AutoHotkey Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of AutoHotkey on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 07:56:30 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>umageddon/namDHC</title>
+      <link>https://github.com/umageddon/namDHC</link>
+      <description>&lt;p&gt;Windows frontend for CHDMAN - written in Autohotkey&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e866df094647cdf34992d8bb7f78629a9364ee70e2e6eb44a5ff113e0a74dbe7/umageddon/namDHC" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>NatroTeam/NatroMacro</title>
+      <link>https://github.com/NatroTeam/NatroMacro</link>
+      <description>&lt;p&gt;A Bee Swarm Simulator macro for Windows&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://discord.gg/natromacro&quot;&gt;https://discord.gg/natromacro&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1434b3ffd5311725a77252e76d4a5e94beafd54773a994574909eb630705f7c7/NatroTeam/NatroMacro" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

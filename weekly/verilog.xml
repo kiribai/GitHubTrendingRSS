@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Verilog Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of Verilog on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:14:09 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>The-OpenROAD-Project/OpenROAD</title>
+      <link>https://github.com/The-OpenROAD-Project/OpenROAD</link>
+      <description>&lt;p&gt;OpenROAD&#39;s unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/latest/&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://theopenroadproject.org/&quot;&gt;https://theopenroadproject.org/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/fb9ccc9dffd1fdf9db0b7bb51f7335205287e32a81b7b11dbdf6f506b7f3a765/The-OpenROAD-Project/OpenROAD" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>steveicarus/iverilog</title>
+      <link>https://github.com/steveicarus/iverilog</link>
+      <description>&lt;p&gt;Icarus Verilog&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://steveicarus.github.io/iverilog/&quot;&gt;https://steveicarus.github.io/iverilog/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/31a6e699f2b00ad3a1589c0a5dcc281c074b83b376bb4f17a84ec54c2e3387d6/steveicarus/iverilog" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>The-OpenROAD-Project/OpenROAD-flow-scripts</title>
+      <link>https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts</link>
+      <description>&lt;p&gt;OpenROAD&#39;s scripts implementing an RTL-to-GDS Flow. Documentation at https://openroad-flow-scripts.readthedocs.io/en/latest/&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://theopenroadproject.org/&quot;&gt;https://theopenroadproject.org/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8f8edbebd26b4d42e9af3db4ec059642db9c8cc31da3fd450b279c9f46b51526/The-OpenROAD-Project/OpenROAD-flow-scripts" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>The-OpenROAD-Project/OpenSTA</title>
+      <link>https://github.com/The-OpenROAD-Project/OpenSTA</link>
+      <description>&lt;p&gt;OpenSTA engine&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4a629be894cb444d603cec4f1b487cd60160531602e7d305937aa3010371e41c/The-OpenROAD-Project/OpenSTA" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>YosysHQ/picorv32</title>
+      <link>https://github.com/YosysHQ/picorv32</link>
+      <description>&lt;p&gt;PicoRV32 - A Size-Optimized RISC-V CPU&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e34a1556e7e3d80ad49b2fde702b80294ca9ea3a5253b27133645c90cbdcd38d/YosysHQ/picorv32" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

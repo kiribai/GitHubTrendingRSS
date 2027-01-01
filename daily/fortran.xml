@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Fortran Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of Fortran on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:01:32 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>fortran-lang/stdlib</title>
+      <link>https://github.com/fortran-lang/stdlib</link>
+      <description>&lt;p&gt;Fortran Standard Library&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://stdlib.fortran-lang.org&quot;&gt;https://stdlib.fortran-lang.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/98b99613dbdaead84a64d79e1ae0e44f560a0526099ef77fc901f34f7feecce5/fortran-lang/stdlib" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>OpenFAST/openfast</title>
+      <link>https://github.com/OpenFAST/openfast</link>
+      <description>&lt;p&gt;Main repository for the NLR-supported OpenFAST whole-turbine and FAST.Farm wind farm simulation codes.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://openfast.readthedocs.io&quot;&gt;http://openfast.readthedocs.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/b2420c2aef80882cffcde1335186cb953ddd3a48f16a8c2bca14a224265c03e2/OpenFAST/openfast" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

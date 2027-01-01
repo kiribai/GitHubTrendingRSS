@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Makefile Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of Makefile on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:06:00 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>open-telemetry/opentelemetry-proto</title>
+      <link>https://github.com/open-telemetry/opentelemetry-proto</link>
+      <description>&lt;p&gt;OpenTelemetry protocol (OTLP) specification and Protobuf definitions&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://opentelemetry.io/docs/specs/otlp/&quot;&gt;https://opentelemetry.io/docs/specs/otlp/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3e6c51a679732b4d658d8cfa1151ee41882d84244515a180054266605f60b761/open-telemetry/opentelemetry-proto" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>freebsd/freebsd-ports</title>
+      <link>https://github.com/freebsd/freebsd-ports</link>
+      <description>&lt;p&gt;FreeBSD ports tree (read-only mirror)&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.FreeBSD.org/ports&quot;&gt;https://www.FreeBSD.org/ports&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/06a94199c982162ea37e772722cb67803c3a701d9253daa29b548e47334a59c9/freebsd/freebsd-ports" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>deepseek-ai/DeepSeek-LLM</title>
+      <link>https://github.com/deepseek-ai/DeepSeek-LLM</link>
+      <description>&lt;p&gt;DeepSeek LLM: Let there be answers&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://chat.deepseek.com/&quot;&gt;https://chat.deepseek.com/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0f9a930392d3e4990e986b7c9500075fbe187b7e2f1736f6d58889a6d7172e5c/deepseek-ai/DeepSeek-LLM" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>PartialVolume/shredos.x86_64</title>
+      <link>https://github.com/PartialVolume/shredos.x86_64</link>
+      <description>&lt;p&gt;Shredos Disk Eraser 64 bit for all Intel 64 bit processors as well as processors from AMD and other vendors which make compatible 64 bit chips. ShredOS - Secure disk erasure/wipe.Official Website: https://shredos.com&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://shredos.com&quot;&gt;https://shredos.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/255172530/c8fe290e-86ee-491b-ada6-5b805115c9a0" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ROCKNIX/distribution</title>
+      <link>https://github.com/ROCKNIX/distribution</link>
+      <description>&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://rocknix.org&quot;&gt;https://rocknix.org&lt;/a&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3bc65c5612751da09d6dcd805c1bcb4d788bbaa5ce0d24909290fcafc247d579/ROCKNIX/distribution" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>golang-standards/project-layout</title>
+      <link>https://github.com/golang-standards/project-layout</link>
+      <description>&lt;p&gt;Standard Go Project Layout&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/03afae26edcce2dbd68396a0da1581f8721a6e41a362ab71ccdb2673390cbe69/golang-standards/project-layout" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>openwrt/packages</title>
+      <link>https://github.com/openwrt/packages</link>
+      <description>&lt;p&gt;Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/15fd78029f6c8d667adcc2a253b7e01370612bd871a7b6a75172c643482824fe/openwrt/packages" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>adriannovegil/awesome-observability</title>
+      <link>https://github.com/adriannovegil/awesome-observability</link>
+      <description>&lt;p&gt;Awesome observability page&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2c373ac3c869ba235ac9fb4dce2cfdbdb9a90eba9f00b81af82b334a44dd44e4/adriannovegil/awesome-observability" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>open-telemetry/opentelemetry-specification</title>
+      <link>https://github.com/open-telemetry/opentelemetry-specification</link>
+      <description>&lt;p&gt;Specifications for OpenTelemetry&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://opentelemetry.io&quot;&gt;https://opentelemetry.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/57fd23fa891adbc49b3e1bbc744f59779a87674333d97f53c222a7e297cd8033/open-telemetry/opentelemetry-specification" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>dbt-labs/dbt-utils</title>
+      <link>https://github.com/dbt-labs/dbt-utils</link>
+      <description>&lt;p&gt;Utility functions for dbt projects.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://hub.getdbt.com/dbt-labs/dbt_utils/latest/&quot;&gt;https://hub.getdbt.com/dbt-labs/dbt_utils/latest/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8f0a05f75b429ad8de5e5d6e47123a5d20936d676e7d031caa3327beab27cba5/dbt-labs/dbt-utils" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

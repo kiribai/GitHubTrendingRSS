@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub CartoCSS Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of CartoCSS on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 07:57:21 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>openstreetmap-carto/openstreetmap-carto</title>
+      <link>https://github.com/openstreetmap-carto/openstreetmap-carto</link>
+      <description>&lt;p&gt;A general-purpose OpenStreetMap mapnik style, in CartoCSS&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/32ca6e69fd474c5926b4a91b93a545709c3487d45ef291ca9a18160e2420e18a/openstreetmap-carto/openstreetmap-carto" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

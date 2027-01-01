@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub D Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of D on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 07:59:34 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>Dadoum/anisette-v3-server</title>
+      <link>https://github.com/Dadoum/anisette-v3-server</link>
+      <description>&lt;p&gt;sidestore&#39;s anisette-v3 compatible server&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ad41f799bd76821f0d145b71307be20bc00bb7a3bf9e782462f13317bf5b674f/Dadoum/anisette-v3-server" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>abraunegg/onedrive</title>
+      <link>https://github.com/abraunegg/onedrive</link>
+      <description>&lt;p&gt;OneDrive Client for Linux&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://abraunegg.github.io&quot;&gt;https://abraunegg.github.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8463de7f94d4795df3a29d23f83ed9f73855e0fff2f6ce138abf0a61242a6a45/abraunegg/onedrive" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>dlang/dmd</title>
+      <link>https://github.com/dlang/dmd</link>
+      <description>&lt;p&gt;dmd D Programming Language compiler&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://dlang.org&quot;&gt;https://dlang.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3acdd3099c5a7ff5131cd0c0dd853cd1b21d910ef3794afed8b47ca2a9012d67/dlang/dmd" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

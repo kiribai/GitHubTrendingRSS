@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub QML Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of QML on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:09:31 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>Sn3akyy1/lucid</title>
+      <link>https://github.com/Sn3akyy1/lucid</link>
+      <description>&lt;p&gt;A dynamic desktop shell for Hyprland&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://sn3akyy1.github.io/lucid/&quot;&gt;https://sn3akyy1.github.io/lucid/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/31775969d114443c3684ffbc9f3fff54012a473e6c603c0efa6c2fe67420016d/Sn3akyy1/lucid" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>bflycomputer/pond-interface</title>
+      <link>https://github.com/bflycomputer/pond-interface</link>
+      <description>&lt;p&gt;Interface for Pond&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://butterfly.so/pond&quot;&gt;https://butterfly.so/pond&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d2341e979afcffedb6f31105aa7f2ef4a830448ce65da60f5a3501c7676edbca/bflycomputer/pond-interface" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>caelestia-dots/shell</title>
+      <link>https://github.com/caelestia-dots/shell</link>
+      <description>&lt;p&gt;A fluid, morphing shell for your Linux desktop&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://caelestiashell.com&quot;&gt;https://caelestiashell.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/90e3c132d6397e48e25a496ae4e254793ffd098692941bbb8c41b30561056c9d/caelestia-dots/shell" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>status-im/status-app</title>
+      <link>https://github.com/status-im/status-app</link>
+      <description>&lt;p&gt;Status App client made in Nim &amp; QML&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://status.app&quot;&gt;https://status.app&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7cd690e74145d72f12b5194b5c2096d50e7b5091baef7a131038e7f0e080d75c/status-im/status-app" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Darkkal44/qylock</title>
+      <link>https://github.com/Darkkal44/qylock</link>
+      <description>&lt;p&gt;A cozy collection of sddm-themes &amp; quickshell lockscreen setups.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/1173234772/be27bd02-cc1f-4b65-b387-0e0fd0ad5514" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>barry-ran/QuickDesk</title>
+      <link>https://github.com/barry-ran/QuickDesk</link>
+      <description>&lt;p&gt;QuickDesk is the first AI-native remote desktop — an open-source, free application with a built-in MCP (Model Context Protocol) Server that lets any AI agent see and control remote computers.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4d51d2028a34dc49f04e79b1dbf0ce9cf120bc54f07ea889c07443fd653fbea3/barry-ran/QuickDesk" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Blapples/SekaiPop</title>
+      <link>https://github.com/Blapples/SekaiPop</link>
+      <description>&lt;p&gt;a project sekai inspired quickshell rice&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/13de9b261663e5e03ee983f001bda3303cb9d249a3fbcc344fa17d7a9992950d/Blapples/SekaiPop" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>end-4/dots-hyprland</title>
+      <link>https://github.com/end-4/dots-hyprland</link>
+      <description>&lt;p&gt;Usability-first dotfiles&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://ii.clsty.link&quot;&gt;https://ii.clsty.link&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/583820372/55988d08-a8db-421a-8761-f6e98ea89ce3" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Swordfish90/cool-retro-term</title>
+      <link>https://github.com/Swordfish90/cool-retro-term</link>
+      <description>&lt;p&gt;A good looking terminal emulator which mimics the old cathode display...&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1bfc26da3ee3bc6ae94cb6468dc476a97f070ee56dd28aed95617092e1b4efb3/Swordfish90/cool-retro-term" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>0-ss/MacShell</title>
+      <link>https://github.com/0-ss/MacShell</link>
+      <description>&lt;p&gt;MacOS Tahoe-like shell for Hyprland&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ff6ff06e3e7e33a842e3270fb0a9ad53d2c73775a6db3a45cf80e57b74f959cc/0-ss/MacShell" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ilyamiro/serpantinum</title>
+      <link>https://github.com/ilyamiro/serpantinum</link>
+      <description>&lt;p&gt;A shell for wayland compositors&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://serpantinum.dev/&quot;&gt;https://serpantinum.dev/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/099d5e1fba750bd1194d495feb0ccbbaa9cbec9fe113dc4df2c63a64f7891f5f/ilyamiro/serpantinum" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>pctrade/end4-pC</title>
+      <link>https://github.com/pctrade/end4-pC</link>
+      <description>&lt;p&gt;Custom end4&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/31e878b4e535aa144e9564542b1ffa4be0f7ae18165ddafd1a05d2b2db984d3b/pctrade/end4-pC" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

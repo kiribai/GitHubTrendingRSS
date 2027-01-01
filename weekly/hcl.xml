@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub HCL Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of HCL on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:02:31 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>semgrep/semgrep-rules</title>
+      <link>https://github.com/semgrep/semgrep-rules</link>
+      <description>&lt;p&gt;Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://semgrep.dev/registry&quot;&gt;https://semgrep.dev/registry&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e66e2655788419d536538086efee7279a06e7c178be54f3dffffc21e6d151881/semgrep/semgrep-rules" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>bridgecrewio/checkov-action</title>
+      <link>https://github.com/bridgecrewio/checkov-action</link>
+      <description>&lt;p&gt;This GitHub Action runs Checkov against infrastructure-as-code, open source packages, container images, and CI/CD configurations to identify misconfigurations, vulnerabilities, and license compliance issues.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://avatars.githubusercontent.com/u/48174253?s=400&amp;v=4" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>terraform-aws-modules/terraform-aws-vpc</title>
+      <link>https://github.com/terraform-aws-modules/terraform-aws-vpc</link>
+      <description>&lt;p&gt;Terraform module to create AWS VPC resources 🇺🇦&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://registry.terraform.io/modules/terraform-aws-modules/vpc/aws&quot;&gt;https://registry.terraform.io/modules/terraform-aws-modules/vpc/aws&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/982220ebe0cad86114e10e27f8521cd9b801716cce76ee589d125bed5ef10d10/terraform-aws-modules/terraform-aws-vpc" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>piyushsachdeva/Terraform-Full-Course-Aws</title>
+      <link>https://github.com/piyushsachdeva/Terraform-Full-Course-Aws</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d640852afd9a4578876c33f263f0a0889db1f6faaff2570524ac9805b7fe3c93/piyushsachdeva/Terraform-Full-Course-Aws" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>GoogleCloudPlatform/cloud-foundation-fabric</title>
+      <link>https://github.com/GoogleCloudPlatform/cloud-foundation-fabric</link>
+      <description>&lt;p&gt;End-to-end modular samples and landing zones toolkit for Terraform on GCP.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/184825074/292e60ff-b50a-4caa-befe-5e72bfb5adfc" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>terraform-google-modules/terraform-google-log-export</title>
+      <link>https://github.com/terraform-google-modules/terraform-google-log-export</link>
+      <description>&lt;p&gt;Creates log exports at the project, folder, or organization level&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://registry.terraform.io/modules/terraform-google-modules/log-export/google&quot;&gt;https://registry.terraform.io/modules/terraform-google-modules/log-export/google&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e482879fa1d318c3ef66c1108296928bc754074b67b2416915948fa2b3858809/terraform-google-modules/terraform-google-log-export" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>tree-sitter-grammars/tree-sitter-hcl</title>
+      <link>https://github.com/tree-sitter-grammars/tree-sitter-hcl</link>
+      <description>&lt;p&gt;HCL grammar for tree-sitter&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://tree-sitter-grammars.github.io/tree-sitter-hcl/&quot;&gt;https://tree-sitter-grammars.github.io/tree-sitter-hcl/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4775d136ce6432fd996d4987a8aca181034d854d7a1746d003580dacfb276e5e/tree-sitter-grammars/tree-sitter-hcl" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cloudposse/terraform-aws-elasticache-redis</title>
+      <link>https://github.com/cloudposse/terraform-aws-elasticache-redis</link>
+      <description>&lt;p&gt;Terraform module to provision an ElastiCache Redis Cluster&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://cloudposse.com/accelerate&quot;&gt;https://cloudposse.com/accelerate&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/368c3d9ef099205e2582f4df91bb32641a46997d37265546b9dbeb5905052b79/cloudposse/terraform-aws-elasticache-redis" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>langchain-ai/terraform</title>
+      <link>https://github.com/langchain-ai/terraform</link>
+      <description>&lt;p&gt;Repository containing langchain terraform modules&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3e4472772546c8b3bb47b49323eed2e79b682ea5b1923ed4311840ae058da3ab/langchain-ai/terraform" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>terraform-google-modules/terraform-google-kms</title>
+      <link>https://github.com/terraform-google-modules/terraform-google-kms</link>
+      <description>&lt;p&gt;Allows managing a keyring, zero or more keys in the keyring, and IAM role bindings on individual keys&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://registry.terraform.io/modules/terraform-google-modules/kms/google&quot;&gt;https://registry.terraform.io/modules/terraform-google-modules/kms/google&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/13f83961476616cab2679037de25e27438b673f61b08fde7753080afeef60537/terraform-google-modules/terraform-google-kms" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>sidpalas/devops-directive-terraform-course</title>
+      <link>https://github.com/sidpalas/devops-directive-terraform-course</link>
+      <description>&lt;p&gt;Companion repo for complete Terraform course&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/158dbb0848521afc71eb0858eefe4c4722f3f4fb267a0a264275ade0898c8077/sidpalas/devops-directive-terraform-course" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>terraform-google-modules/terraform-google-vm</title>
+      <link>https://github.com/terraform-google-modules/terraform-google-vm</link>
+      <description>&lt;p&gt;Provisions VMs in Google Cloud&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://registry.terraform.io/modules/terraform-google-modules/vm/google&quot;&gt;https://registry.terraform.io/modules/terraform-google-modules/vm/google&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/068277453f26a62102f721098eff0c57a251eb9e5c285bb24e0f6924f5c283f5/terraform-google-modules/terraform-google-vm" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>terraform-google-modules/terraform-google-org-policy</title>
+      <link>https://github.com/terraform-google-modules/terraform-google-org-policy</link>
+      <description>&lt;p&gt;Manages Google Cloud organization policies&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://registry.terraform.io/modules/terraform-google-modules/org-policy/google&quot;&gt;https://registry.terraform.io/modules/terraform-google-modules/org-policy/google&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2c53267d46e04b9d35dd36edbc39360a4c322c7801d4feb615259fe73f7b2e46/terraform-google-modules/terraform-google-org-policy" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>RaJiska/terraform-aws-fck-nat</title>
+      <link>https://github.com/RaJiska/terraform-aws-fck-nat</link>
+      <description>&lt;p&gt;Terraform module for fck-nat&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://registry.terraform.io/modules/RaJiska/fck-nat/aws/latest&quot;&gt;https://registry.terraform.io/modules/RaJiska/fck-nat/aws/latest&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3eacad69cd9f282f5e92ac5918dd2b229d166d591bec8c63a95fa03f0eb66295/RaJiska/terraform-aws-fck-nat" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

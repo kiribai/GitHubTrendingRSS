@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Makefile Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of Makefile on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:05:26 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>dbt-labs/dbt-utils</title>
+      <link>https://github.com/dbt-labs/dbt-utils</link>
+      <description>&lt;p&gt;Utility functions for dbt projects.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://hub.getdbt.com/dbt-labs/dbt_utils/latest/&quot;&gt;https://hub.getdbt.com/dbt-labs/dbt_utils/latest/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8f0a05f75b429ad8de5e5d6e47123a5d20936d676e7d031caa3327beab27cba5/dbt-labs/dbt-utils" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>duhow/xiaoai-patch</title>
+      <link>https://github.com/duhow/xiaoai-patch</link>
+      <description>&lt;p&gt;Patching for XiaoAi Speakers (小爱音箱), add custom binaries and open source software. Tested on LX06, LX01, LX05, L09A&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/73f8da7aafdd42506d834a51c3b14ef2c82befdbf989aba39c9e45d91bd86cce/duhow/xiaoai-patch" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cncf/people</title>
+      <link>https://github.com/cncf/people</link>
+      <description>&lt;p&gt;Stores the data that will populate the various people listings on cncf.io&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/505b19810e80bc587ea0e353a820d10ef725ffadcf36390dce7bfde079b5c18e/cncf/people" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>reportportal/reportportal</title>
+      <link>https://github.com/reportportal/reportportal</link>
+      <description>&lt;p&gt;Main Repository. ReportPortal starts here - see readme below.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://reportportal.io&quot;&gt;http://reportportal.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4f3f960785944efd1799a67396c6adab9aa9181d07d7baf6050a1d11e1731b9d/reportportal/reportportal" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

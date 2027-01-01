@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Makefile Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of Makefile on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:05:38 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>freebsd/freebsd-ports</title>
+      <link>https://github.com/freebsd/freebsd-ports</link>
+      <description>&lt;p&gt;FreeBSD ports tree (read-only mirror)&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.FreeBSD.org/ports&quot;&gt;https://www.FreeBSD.org/ports&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/06a94199c982162ea37e772722cb67803c3a701d9253daa29b548e47334a59c9/freebsd/freebsd-ports" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>openwrt/packages</title>
+      <link>https://github.com/openwrt/packages</link>
+      <description>&lt;p&gt;Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/15fd78029f6c8d667adcc2a253b7e01370612bd871a7b6a75172c643482824fe/openwrt/packages" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>SynoCommunity/spksrc</title>
+      <link>https://github.com/SynoCommunity/spksrc</link>
+      <description>&lt;p&gt;Cross compilation framework to create native packages for the Synology&#39;s NAS&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://synocommunity.com&quot;&gt;https://synocommunity.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/757e44d27766f86b1b8d0c2aa71a2a861b0d2d930ae18ed6e281e7895fbabbc4/SynoCommunity/spksrc" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>mozilla/addons</title>
+      <link>https://github.com/mozilla/addons</link>
+      <description>&lt;p&gt;☂ Umbrella repository for Mozilla Addons ✨&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3745fe4c2941ab0b0a4b0b876c82b0c9ffdcd1e8de60439a4d39f27f91dc3534/mozilla/addons" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>adriannovegil/awesome-observability</title>
+      <link>https://github.com/adriannovegil/awesome-observability</link>
+      <description>&lt;p&gt;Awesome observability page&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2c373ac3c869ba235ac9fb4dce2cfdbdb9a90eba9f00b81af82b334a44dd44e4/adriannovegil/awesome-observability" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>obophenotype/human-phenotype-ontology</title>
+      <link>https://github.com/obophenotype/human-phenotype-ontology</link>
+      <description>&lt;p&gt;Ontology for the description of human clinical features&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://obophenotype.github.io/human-phenotype-ontology/&quot;&gt;http://obophenotype.github.io/human-phenotype-ontology/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/41063438/5960dc80-c932-11eb-9404-b101dd3a852e" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>geneontology/go-ontology</title>
+      <link>https://github.com/geneontology/go-ontology</link>
+      <description>&lt;p&gt;Source ontology files for the Gene Ontology&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://geneontology.org/page/download-ontology&quot;&gt;http://geneontology.org/page/download-ontology&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/37750722/d90ca416-78f8-49c5-8480-ebb9f2c91dfb" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>mindsdb/mindshub</title>
+      <link>https://github.com/mindsdb/mindshub</link>
+      <description>&lt;p&gt;The unified workspace where open-source models get things done for you.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://mindshub.ai&quot;&gt;https://mindshub.ai&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/533f5c7c057fef27a1fefdcc7c5bbe39cfc2eb8eedb9344507361c1d222961ec/mindsdb/mindshub" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>theos/theos</title>
+      <link>https://github.com/theos/theos</link>
+      <description>&lt;p&gt;A cross-platform suite of tools for building and deploying software for iOS and other platforms.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://theos.dev&quot;&gt;https://theos.dev&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/501976/b8c31b80-d5c5-11eb-8f6c-f2fde72ac254" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>open-telemetry/opentelemetry-proto</title>
+      <link>https://github.com/open-telemetry/opentelemetry-proto</link>
+      <description>&lt;p&gt;OpenTelemetry protocol (OTLP) specification and Protobuf definitions&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://opentelemetry.io/docs/specs/otlp/&quot;&gt;https://opentelemetry.io/docs/specs/otlp/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3e6c51a679732b4d658d8cfa1151ee41882d84244515a180054266605f60b761/open-telemetry/opentelemetry-proto" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ashishb/android-security-awesome</title>
+      <link>https://github.com/ashishb/android-security-awesome</link>
+      <description>&lt;p&gt;A collection of android security related resources&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7ad93fe7540783267b98171ad28bf3c671785de782fb94b48bc1a7620e01107d/ashishb/android-security-awesome" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>duhow/xiaoai-patch</title>
+      <link>https://github.com/duhow/xiaoai-patch</link>
+      <description>&lt;p&gt;Patching for XiaoAi Speakers (小爱音箱), add custom binaries and open source software. Tested on LX06, LX01, LX05, L09A&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/73f8da7aafdd42506d834a51c3b14ef2c82befdbf989aba39c9e45d91bd86cce/duhow/xiaoai-patch" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>LibreELEC/LibreELEC.tv</title>
+      <link>https://github.com/LibreELEC/LibreELEC.tv</link>
+      <description>&lt;p&gt;Just enough OS for KODI&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://libreelec.tv&quot;&gt;http://libreelec.tv&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2f2de17a11c8de4f0c7e130d112c2d0bb4b9dcbb8e06ea1b0bec781454feacd2/LibreELEC/LibreELEC.tv" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>motioneye-project/motioneyeos</title>
+      <link>https://github.com/motioneye-project/motioneyeos</link>
+      <description>&lt;p&gt;A Video Surveillance OS For Single-board Computers&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/70729ef77dcfdd9dfd0eea9bb7bc32f0e4d5a664f678b48b34e31eb9945a812d/motioneye-project/motioneyeos" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>HaveAGitGat/Tdarr</title>
+      <link>https://github.com/HaveAGitGat/Tdarr</link>
+      <description>&lt;p&gt;Tdarr - Distributed transcode automation using FFmpeg/HandBrake + Audio/Video library analytics + video health checking (Windows, macOS, Linux &amp; Docker)&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/208294915/c94da600-a0eb-11eb-935a-cef889856b8d" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>deepseek-ai/DeepSeek-LLM</title>
+      <link>https://github.com/deepseek-ai/DeepSeek-LLM</link>
+      <description>&lt;p&gt;DeepSeek LLM: Let there be answers&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://chat.deepseek.com/&quot;&gt;https://chat.deepseek.com/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0f9a930392d3e4990e986b7c9500075fbe187b7e2f1736f6d58889a6d7172e5c/deepseek-ai/DeepSeek-LLM" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>awesome-selfhosted/awesome-selfhosted-data</title>
+      <link>https://github.com/awesome-selfhosted/awesome-selfhosted-data</link>
+      <description>&lt;p&gt;machine-readable data for https://awesome-selfhosted.net&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://awesome-selfhosted.net&quot;&gt;https://awesome-selfhosted.net&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5e6a246e4a3ad171bc29d3c003637ba0777170d3bfee62c793bd5d4216a2d3d9/awesome-selfhosted/awesome-selfhosted-data" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>open-telemetry/opentelemetry-specification</title>
+      <link>https://github.com/open-telemetry/opentelemetry-specification</link>
+      <description>&lt;p&gt;Specifications for OpenTelemetry&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://opentelemetry.io&quot;&gt;https://opentelemetry.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/57fd23fa891adbc49b3e1bbc744f59779a87674333d97f53c222a7e297cd8033/open-telemetry/opentelemetry-specification" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ROCKNIX/distribution</title>
+      <link>https://github.com/ROCKNIX/distribution</link>
+      <description>&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://rocknix.org&quot;&gt;https://rocknix.org&lt;/a&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3bc65c5612751da09d6dcd805c1bcb4d788bbaa5ce0d24909290fcafc247d579/ROCKNIX/distribution" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Ysurac/openmptcprouter</title>
+      <link>https://github.com/Ysurac/openmptcprouter</link>
+      <description>&lt;p&gt;OpenMPTCProuter is an open source solution to aggregate multiple internet connections using Multipath TCP (MPTCP) on OpenWrt&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.openmptcprouter.com/&quot;&gt;https://www.openmptcprouter.com/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d1282890acb18c0a148c5840c94456d8bcd150263f4d2a4de24e3ecdc5fb0ddd/Ysurac/openmptcprouter" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

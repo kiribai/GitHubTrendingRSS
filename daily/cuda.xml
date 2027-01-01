@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Cuda Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of Cuda on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 07:59:16 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>karpathy/llm.c</title>
+      <link>https://github.com/karpathy/llm.c</link>
+      <description>&lt;p&gt;LLM training in simple, raw C/CUDA&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c351b8a7110c3eb0bc546cc27b683e7e61494278680272a31dc4107c53531aac/karpathy/llm.c" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>flashinfer-ai/flashinfer</title>
+      <link>https://github.com/flashinfer-ai/flashinfer</link>
+      <description>&lt;p&gt;FlashInfer: Kernel Library for LLM Serving&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://flashinfer.ai&quot;&gt;https://flashinfer.ai&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/bd4453d20fbe3eb3400c79e1698bdda51e8817c284a311542bc43d6470dc9704/flashinfer-ai/flashinfer" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>deepseek-ai/DeepEP</title>
+      <link>https://github.com/deepseek-ai/DeepEP</link>
+      <description>&lt;p&gt;DeepEP: an efficient expert-parallel communication library&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d4cf9a6595722bdfbfea2bbe0775a8ebef42924fe148eae07da3c3390150af03/deepseek-ai/DeepEP" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>NVIDIA/cuopt</title>
+      <link>https://github.com/NVIDIA/cuopt</link>
+      <description>&lt;p&gt;GPU accelerated decision optimization&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://docs.nvidia.com/cuopt/user-guide/latest/introduction.html&quot;&gt;https://docs.nvidia.com/cuopt/user-guide/latest/introduction.html&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/638115d31a6122fc02ca7ba5bf5ad9e5c8076643ac80b0a17101bbf740897496/NVIDIA/cuopt" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>deepseek-ai/DeepGEMM</title>
+      <link>https://github.com/deepseek-ai/DeepGEMM</link>
+      <description>&lt;p&gt;DeepGEMM: clean and efficient BLAS kernel library on GPU&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e3a150bb845b503455df22ec64894c807c3d574ce75d48746c9a87106e887b22/deepseek-ai/DeepGEMM" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>NVIDIA/nccl-tests</title>
+      <link>https://github.com/NVIDIA/nccl-tests</link>
+      <description>&lt;p&gt;NCCL Tests&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2e1f6385bea97b53759da4e91a69872c662fd1ad291643c9e5b68d2c7aeadc48/NVIDIA/nccl-tests" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>wjsghk7664/VoltaXceed</title>
+      <link>https://github.com/wjsghk7664/VoltaXceed</link>
+      <description>&lt;p&gt;Standalone C++20/CUDA 3-tier (VRAM/RAM/SSD) LLM inference engine dedicated to NVIDIA Volta (sm_70: Tesla V100 &amp; Titan V)&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://wjsghk7664.github.io/CUDAXceed/&quot;&gt;https://wjsghk7664.github.io/CUDAXceed/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/24eabfcf8da93af71900a0d5746649086f5eed5547913e66854d2d51e410fc49/wjsghk7664/VoltaXceed" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

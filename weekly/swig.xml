@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub SWIG Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of SWIG on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:12:46 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>casadi/casadi</title>
+      <link>https://github.com/casadi/casadi</link>
+      <description>&lt;p&gt;CasADi is a symbolic framework for numeric optimization implementing automatic differentiation in forward and reverse modes on sparse matrix-valued computational graphs. It supports self-contained C-code generation and interfaces state-of-the-art codes such as SUNDIALS, IPOPT etc. It can be used from C++, Python, Matlab/Octave, Julia or Javascript&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://casadi.org&quot;&gt;http://casadi.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/10653735b144c304737e00e8792b7ab2f0e1885acf92f70c0f859ac6b7c664bf/casadi/casadi" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

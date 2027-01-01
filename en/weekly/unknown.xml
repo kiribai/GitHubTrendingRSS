@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Unknown languages Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of Unknown languages on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 07:55:36 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>nomi-sec/PoC-in-GitHub</title>
+      <link>https://github.com/nomi-sec/PoC-in-GitHub</link>
+      <description>&lt;p&gt;📡 PoC auto collect from GitHub. ⚠️ Be careful Malware.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://poc-in-github.motikan2010.net&quot;&gt;https://poc-in-github.motikan2010.net&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0a9ef152001fa96e92b79724b90214a031d219da7a1600be44e3726905145f04/nomi-sec/PoC-in-GitHub" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>public-api-lists/public-api-lists</title>
+      <link>https://github.com/public-api-lists/public-api-lists</link>
+      <description>&lt;p&gt;A curated list of free public APIs — searchable, community-maintained, with a free JSON API.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://public-api-lists.github.io/public-api-lists/&quot;&gt;https://public-api-lists.github.io/public-api-lists/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9aefd936bc047d7960686f7a52cb03e65bf9807494fd77493248ba3a811683c0/public-api-lists/public-api-lists" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>SimplifyJobs/New-Grad-Positions</title>
+      <link>https://github.com/SimplifyJobs/New-Grad-Positions</link>
+      <description>&lt;p&gt;A collection of full time roles in SWE, Quant, and PM for new grads.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://swelist.com/&quot;&gt;https://swelist.com/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8ddc12f03a66ad7a98e31e56c1b7075865c5e518c31d5e88e12819f1a58dceb7/SimplifyJobs/New-Grad-Positions" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>dkhamsing/open-source-ios-apps</title>
+      <link>https://github.com/dkhamsing/open-source-ios-apps</link>
+      <description>&lt;p&gt;📱 Collaborative List of Open-Source iOS Apps&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d7f5d14fab8cbd865dd13fc376e1a58e7eab0ff7d9738d1d13a5f56484eb83c4/dkhamsing/open-source-ios-apps" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Azure/azure-rest-api-specs-examples</title>
+      <link>https://github.com/Azure/azure-rest-api-specs-examples</link>
+      <description>&lt;p&gt;SDK examples for azure-rest-api-specs&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9d795c753dbd27ea9f6e70dc4c8bf23cf93f53f3f377d7f5f06dbf1123e8d136/Azure/azure-rest-api-specs-examples" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>smartcontractkit/full-blockchain-solidity-course-js</title>
+      <link>https://github.com/smartcontractkit/full-blockchain-solidity-course-js</link>
+      <description>&lt;p&gt;Learn Blockchain, Solidity, and Full Stack Web3 Development with Javascript&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8fa98d8266ec584a176835202faaace26a3271b1b8331c6b944c1b8eeec8af15/smartcontractkit/full-blockchain-solidity-course-js" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Rem0o/FanControl.Releases</title>
+      <link>https://github.com/Rem0o/FanControl.Releases</link>
+      <description>&lt;p&gt;This is the release repository for Fan Control, a highly customizable fan controlling software for Windows.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/04982a20b562302eea6421540c6ec36d03e9c9863321b845a45103b7d1dd34b1/Rem0o/FanControl.Releases" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>DovAmir/awesome-design-patterns</title>
+      <link>https://github.com/DovAmir/awesome-design-patterns</link>
+      <description>&lt;p&gt;A curated list of software and architecture related design patterns.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c04301eaa5d540531ed98503ea2415942e048bd646f439bebf598a096a2cd81d/DovAmir/awesome-design-patterns" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>sebaxakerhtc/rdpwrap.ini</title>
+      <link>https://github.com/sebaxakerhtc/rdpwrap.ini</link>
+      <description>&lt;p&gt;RDPWrap.ini for RDP Wrapper Library by Stas&#39;M&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/b2725954fa708dec23222718df1924222607d6b80a194a48e2cd38dfc8eb4ca0/sebaxakerhtc/rdpwrap.ini" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>kairichard/awesome-nocode-lowcode</title>
+      <link>https://github.com/kairichard/awesome-nocode-lowcode</link>
+      <description>&lt;p&gt;A curated list of awesome nocode / lowcode applications to build other applications&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/232300014/c4507980-7e3b-11ea-9c99-bd64e22452e3" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>timburgan/timburgan</title>
+      <link>https://github.com/timburgan/timburgan</link>
+      <description>&lt;p&gt;Play chess via GitHub&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/58f0283f415190b1395a0727fb60cc98de0d7bf8c1eb8dbc0ab4c9b142dc040d/timburgan/timburgan" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>maplibre/awesome-maplibre</title>
+      <link>https://github.com/maplibre/awesome-maplibre</link>
+      <description>&lt;p&gt;A collection of awesome things that use or support MapLibre!&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9981cd784ac2b2fe34f1dbb07205c51cd1ecaff1e19438f4b757eee5a831f32a/maplibre/awesome-maplibre" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>sindresorhus/awesome</title>
+      <link>https://github.com/sindresorhus/awesome</link>
+      <description>&lt;p&gt;😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/21737465/46445f80-a5ae-11ea-921f-c39aefbcdcac" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>emredurukn/awesome-job-boards</title>
+      <link>https://github.com/emredurukn/awesome-job-boards</link>
+      <description>&lt;p&gt;A curated list of awesome job boards&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/117804b93b29e1cd58a6dfbecd4b326cec05aa7988d5ff1fb546e2ca5efd4d91/emredurukn/awesome-job-boards" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>juancarlospaco/awesome-streaming-tools</title>
+      <link>https://github.com/juancarlospaco/awesome-streaming-tools</link>
+      <description>&lt;p&gt;Awesome Streaming Tools&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://gist.github.com/juancarlospaco/37da34ed13a609663f55f4466c4dbc3e&quot;&gt;https://gist.github.com/juancarlospaco/37da34ed13a609663f55f4466c4dbc3e&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4eea5a4ff09bcde707f11ab7294ec9b8a1819a326a38e24e3bcdb3784fa9425a/juancarlospaco/awesome-streaming-tools" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ror-community/ror-updates</title>
+      <link>https://github.com/ror-community/ror-updates</link>
+      <description>&lt;p&gt;Central tracking for updates to ROR&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/294532881/cb500680-be07-11eb-86db-3cc1e69f5ba6" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>unpluggedcoder/awesome-rust-tools</title>
+      <link>https://github.com/unpluggedcoder/awesome-rust-tools</link>
+      <description>&lt;p&gt;Harness the power of Rust. Those fast productivity tools based on Rust.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/396f66588aa9ecb56841a9c373a80dd6271ba9bbd8a1361fc0709d9421d7a118/unpluggedcoder/awesome-rust-tools" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>bekatom/awesome-ethereum</title>
+      <link>https://github.com/bekatom/awesome-ethereum</link>
+      <description>&lt;p&gt;⚡ Awesome Ethereum Resources&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7254c9c73bdb1a48acaa05b29149ec3cc89517bfdc1ab1b8df6b356f1a4abfe2/bekatom/awesome-ethereum" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>decalage2/awesome-security-hardening</title>
+      <link>https://github.com/decalage2/awesome-security-hardening</link>
+      <description>&lt;p&gt;A collection of awesome security hardening guides, tools and other resources&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f56f1a5b17a9399b29bd2331d67a977cd400dc1d24a5701eab886d1ecc48cf3b/decalage2/awesome-security-hardening" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

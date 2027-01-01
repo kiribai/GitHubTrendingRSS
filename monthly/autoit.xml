@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub AutoIt Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of AutoIt on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 07:55:46 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>TheMythologist/GenP</title>
+      <link>https://github.com/TheMythologist/GenP</link>
+      <description>&lt;p&gt;Automatically builds GenP executables from source&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2ec1af98e3f28e59a3e484246669063972eb66dfa75b97099212b09d60fd239b/TheMythologist/GenP" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Bioruebe/UniExtract2</title>
+      <link>https://github.com/Bioruebe/UniExtract2</link>
+      <description>&lt;p&gt;Universal Extractor 2 is a tool to extract files from any type of archive or installer.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/37fc6a62a84fe55249cdeed05563fa62a5c5a20bb4d1ce793f6eef6c873730ce/Bioruebe/UniExtract2" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

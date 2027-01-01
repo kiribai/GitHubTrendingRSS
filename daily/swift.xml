@@ -1,0 +1,1383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Swift Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of Swift on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:13:51 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>onehumanbeing/esp32-iphone-agent</title>
+      <link>https://github.com/onehumanbeing/esp32-iphone-agent</link>
+      <description>&lt;p&gt;Let Claude Code, Codex or any AI agent control a real iPhone or Android phone. No Mac, no jailbreak; Manina CLI on Windows or Mac needs no board, or use a $7 ESP32 board (AirPlay eyes, USB/Bluetooth HID hands).&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://manina.ai/llm?ref=github&quot;&gt;https://manina.ai/llm?ref=github&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;h1 align=&quot;center&quot;&gt;ESP32 iPhone Agent&lt;/h1&gt; 
+&lt;div align=&quot;center&quot;&gt; 
+ &lt;p&gt;ESP32 iPhone Agent by Henry Yuan · &lt;a href=&quot;https://github.com/onehumanbeing/esp32-iphone-agent&quot;&gt;Official repository&lt;/a&gt; · &lt;a href=&quot;https://manina.ai/&quot;&gt;Manina AI&lt;/a&gt;&lt;/p&gt; 
+&lt;/div&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;b&gt;English&lt;/b&gt; · &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/README.zh-CN.md&quot;&gt;中文&lt;/a&gt; · &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/README.ja.md&quot;&gt;日本語&lt;/a&gt; · &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/README.fr.md&quot;&gt;Français&lt;/a&gt; · &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/README.pt-BR.md&quot;&gt;Português&lt;/a&gt; · &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/README.es.md&quot;&gt;Español&lt;/a&gt;&lt;br /&gt; &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/README.de.md&quot;&gt;Deutsch&lt;/a&gt; · &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/README.ko.md&quot;&gt;한국어&lt;/a&gt; · &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/README.it.md&quot;&gt;Italiano&lt;/a&gt; · &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/README.tr.md&quot;&gt;Türkçe&lt;/a&gt; · &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/README.id.md&quot;&gt;Bahasa Indonesia&lt;/a&gt; · &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/README.ru.md&quot;&gt;Русский&lt;/a&gt; &lt;/p&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;b&gt;Let Claude Code, Codex or any AI agent control a real iPhone or Android phone.&lt;/b&gt;&lt;br /&gt; No Mac required, no jailbreak. On a Mac or Windows PC, &lt;a href=&quot;https://github.com/Manina-AI/manina&quot;&gt;Manina CLI&lt;/a&gt; needs no board. For a phone that runs tasks on its own with no computer, a $7 ESP32-S3 board is its eyes (AirPlay) and hands (USB or Bluetooth HID). Open source.&lt;br /&gt; &lt;b&gt;Works on every iPhone from iPhone 8 to the latest (iOS 16.4+) and on Android 6.0+.&lt;/b&gt;&lt;br /&gt; &lt;a href=&quot;https://manina.ai/llm?utm_source=github&amp;amp;utm_medium=readme&amp;amp;utm_content=esp32-iphone-agent-en-intro&quot;&gt;&lt;b&gt;Try Manina-4B in browser → manina.ai/llm&lt;/b&gt;&lt;/a&gt; &lt;/p&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;a href=&quot;https://github.com/onehumanbeing/esp32-iphone-agent/stargazers&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/stars/onehumanbeing/esp32-iphone-agent?style=flat-square&amp;amp;color=111111&amp;amp;logo=github&quot; alt=&quot;GitHub stars&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://apps.apple.com/app/manina-ai/id6822927873&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/App%20Store-Manina%20AI-111111?style=flat-square&amp;amp;logo=apple&amp;amp;logoColor=white&quot; alt=&quot;Download on the App Store&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://play.google.com/store/apps/details?id=ai.manina.agent&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Google%20Play-Manina%20AI-111111?style=flat-square&amp;amp;logo=googleplay&amp;amp;logoColor=white&quot; alt=&quot;Get it on Google Play&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://manina.ai/llm?utm_source=github&amp;amp;utm_medium=readme&amp;amp;utm_content=esp32-iphone-agent-en-badge&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Try%20in%20Browser-manina.ai%2Fllm-111111?style=flat-square&quot; alt=&quot;Try Manina-4B in Browser&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://huggingface.co/manina-ai/Manina-4B-HD-1.0?utm_source=github&amp;amp;utm_medium=readme_badge&amp;amp;utm_campaign=model-launch&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/%F0%9F%A4%97%20HF-Manina--4B--HD--1.0-111111?style=flat-square&quot; alt=&quot;Hugging Face Model: Manina-4B-HD-1.0&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://huggingface.co/spaces/henryht11111/Manina-4B-HD-1.0-Demo?utm_source=github&amp;amp;utm_medium=readme_badge&amp;amp;utm_campaign=model-launch&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/%F0%9F%A4%97%20Space-Live%20Demo-111111?style=flat-square&quot; alt=&quot;Hugging Face Demo Space&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://arxiv.org/abs/2612.00985&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/arXiv-2612.00985-111111?style=flat-square&quot; alt=&quot;arXiv: 2612.00985&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://paperswithcode.co/api/v1/papers/2612.00985/leaderboard-badge-link?eval=51962&quot;&gt;&lt;img src=&quot;https://paperswithcode.co/api/v1/papers/2612.00985/leaderboard-badge.svg?eval=51962&amp;amp;live=1&quot; alt=&quot;Papers with Code: #3 on iOSWorld (Vision-only)&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://paperswithcode.co/api/v1/papers/2612.00985/leaderboard-badge-link?eval=51835&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/ScreenSpot--v2%20mobile-96.81%25-111111?style=flat-square&quot; alt=&quot;ScreenSpot-v2 mobile: 96.81%&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/onehumanbeing/esp32-iphone-agent/actions/workflows/ci.yml&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/actions/workflow/status/onehumanbeing/esp32-iphone-agent/ci.yml?style=flat-square&amp;amp;label=CI&quot; alt=&quot;CI&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/LICENSE&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/license-MIT-111111?style=flat-square&quot; alt=&quot;License: MIT&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;https://img.shields.io/badge/iOS-16.4%2B-111111?style=flat-square&amp;amp;logo=apple&quot; alt=&quot;iOS 16.4+&quot; /&gt; &lt;img src=&quot;https://img.shields.io/badge/Android-6.0%2B-111111?style=flat-square&amp;amp;logo=android&quot; alt=&quot;Android 6.0+&quot; /&gt; &lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://github.com/Manina-AI/manina/raw/main/README.md#skydive&quot;&gt;Skydive for phones&lt;/a&gt;&lt;/strong&gt; — Run &lt;code&gt;manina skydive&lt;/code&gt; on your computer without an ESP32. Type or say “Open Settings” and watch your connected iPhone or Android phone. This independent Manina CLI experiment requires a ChatGPT account with Skydive access.&lt;/p&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;img src=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/docs/images/demo.gif&quot; alt=&quot;The agent doing a Duolingo lesson on a real iPhone&quot; width=&quot;300&quot; /&gt;&lt;br /&gt; &lt;sub&gt;A real iPhone completing a Duolingo lesson on its own (8× speed, zero human touch). &lt;a href=&quot;https://www.youtube.com/watch?v=Ly4im-P4jYg&quot;&gt;Full video&lt;/a&gt; · &lt;a href=&quot;https://github.com/onehumanbeing/esp32-iphone-agent/stargazers&quot;&gt;⭐ Star on GitHub&lt;/a&gt;&lt;/sub&gt; &lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;Developers can start without a board.&lt;/strong&gt; &lt;a href=&quot;https://manina.ai/llm?utm_source=github&amp;amp;utm_medium=readme&amp;amp;utm_content=esp32-iphone-agent-en-entry#playground&quot;&gt;Try Manina-4B with a screenshot&lt;/a&gt; or call &lt;a href=&quot;https://manina.ai/docs/api-locate&quot;&gt;Locate&lt;/a&gt; for tap coordinates and &lt;a href=&quot;https://manina.ai/docs/api-act&quot;&gt;Act&lt;/a&gt; for the next action.&lt;/p&gt; 
+&lt;p&gt;&lt;a id=&quot;not-a-developer-start-here&quot;&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;h3 align=&quot;center&quot;&gt;Start in three steps&lt;/h3&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;1. Get the board&lt;/th&gt; 
+   &lt;th&gt;2. Flash in one click&lt;/th&gt; 
+   &lt;th&gt;3. Install the app&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;A standard Seeed Studio XIAO ESP32S3 with external antenna (~$7, not Sense); flashes in one click. Plus also works, flashed &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/#build-from-source&quot;&gt;locally&lt;/a&gt;.&lt;br /&gt;&lt;strong&gt;&lt;a href=&quot;https://manina.ai/where-to-buy-esp32?from=github&quot;&gt;Which board to buy →&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Plug into Chrome or Edge and flash over USB. Nothing to install.&lt;br /&gt;&lt;strong&gt;&lt;a href=&quot;https://manina.ai/install?from=github&quot;&gt;Flash the board →&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Install &lt;strong&gt;Manina AI&lt;/strong&gt; and follow its guided steps.&lt;br /&gt;&lt;strong&gt;&lt;a href=&quot;https://apps.apple.com/app/manina-ai/id6822927873&quot;&gt;App Store →&lt;/a&gt;&lt;/strong&gt; · &lt;strong&gt;&lt;a href=&quot;https://play.google.com/store/apps/details?id=ai.manina.agent&quot;&gt;Google Play →&lt;/a&gt;&lt;/strong&gt; · &lt;a href=&quot;https://testflight.apple.com/join/1xQHgJcA&quot;&gt;TestFlight (beta)&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;sub&gt;Prefer plug-and-play? &lt;a href=&quot;https://manina.ai/hardware?from=github&quot;&gt;Manina AI hardware waitlist&lt;/a&gt; · &lt;a href=&quot;https://manina.ai/esp32-iphone-agent-setup?ref=github&quot;&gt;Setup guide&lt;/a&gt; · &lt;a href=&quot;https://manina.ai/docs?ref=github&quot;&gt;Docs&lt;/a&gt; · &lt;a href=&quot;https://manina.ai/docs/changelog?ref=github&quot;&gt;Changelog&lt;/a&gt; · &lt;a href=&quot;https://manina.ai/troubleshooting?ref=github&quot;&gt;Troubleshooting&lt;/a&gt;&lt;/sub&gt;&lt;br /&gt; &lt;sub&gt;From the terminal: &lt;a href=&quot;https://github.com/Manina-AI/manina&quot;&gt;Manina CLI&lt;/a&gt; lets Manina&#39;s model drive an iPhone from a Mac (AirPlay + Bluetooth) or an Android over adb · &lt;code&gt;npm i -g manina&lt;/code&gt;&lt;/sub&gt;&lt;br /&gt; &lt;sub&gt;&lt;b&gt;Featured on&lt;/b&gt; &lt;a href=&quot;https://hackaday.com/2026/10/14/ai-controls-iphone-via-esp32/&quot;&gt;Hackaday&lt;/a&gt; · &lt;a href=&quot;https://www.digitaltrends.com/phones/a-7-board-lets-an-ai-control-an-iphone-without-jailbreaking-it/&quot;&gt;Digital Trends&lt;/a&gt; · &lt;a href=&quot;https://github.com/ruanyf/weekly/raw/master/docs/issue-415.md&quot;&gt;Ruanyf Weekly #415&lt;/a&gt; · &lt;a href=&quot;https://x.com/seeedstudio/status/2112166890818986187&quot;&gt;Seeed Studio&lt;/a&gt; &amp;nbsp;|&amp;nbsp; &lt;a href=&quot;https://x.com/iamhenryyuan&quot;&gt;X @iamhenryyuan&lt;/a&gt; · &lt;a href=&quot;https://www.xiaohongshu.com/user/profile/5eb444030000000001000194&quot;&gt;Xiaohongshu&lt;/a&gt; · &lt;a href=&quot;https://manina.ai/?ref=github&quot;&gt;manina.ai&lt;/a&gt;&lt;/sub&gt;&lt;br /&gt; &lt;sub&gt;&lt;b&gt;Guides:&lt;/b&gt; &lt;a href=&quot;https://manina.ai/ai-control-iphone?ref=github&quot;&gt;Let an AI control an iPhone&lt;/a&gt; · &lt;a href=&quot;https://manina.ai/iphone-mcp?ref=github&quot;&gt;iPhone MCP server&lt;/a&gt; · &lt;a href=&quot;https://manina.ai/claude-code-iphone?ref=github&quot;&gt;Claude Code on iPhone&lt;/a&gt; · &lt;a href=&quot;https://manina.ai/iphone-automation-without-jailbreak?ref=github&quot;&gt;iPhone automation without jailbreak&lt;/a&gt;&lt;/sub&gt; &lt;/p&gt; 
+&lt;h2&gt;Quickstart: locate an element in 5 lines&lt;/h2&gt; 
+&lt;p&gt;Get an API key at &lt;a href=&quot;https://manina.ai/llm?utm_source=github&amp;amp;utm_medium=readme&amp;amp;utm_content=esp32-iphone-agent-en-quickstart&quot;&gt;manina.ai/llm&lt;/a&gt;, then send a screenshot and a plain-language target to &lt;code&gt;POST /v1/locate&lt;/code&gt;:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;import base64, requests
+img = base64.b64encode(open(&quot;screenshot.png&quot;, &quot;rb&quot;).read()).decode()
+r = requests.post(&quot;https://llm.manina.ai/v1/locate&quot;, json={&quot;image&quot;: img, &quot;text&quot;: &quot;blue Login button&quot;},
+                  headers={&quot;Authorization&quot;: &quot;Bearer hsk_live_...&quot;}).json()
+print(r[&quot;point&quot;] if r[&quot;on_screen&quot;] else &quot;not on screen&quot;)  # {&#39;x&#39;: 1203, &#39;y&#39;: 330}
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;&lt;code&gt;point&lt;/code&gt; is the tap point in the pixels of the screenshot you sent; don&#39;t tap when &lt;code&gt;on_screen&lt;/code&gt; is &lt;code&gt;false&lt;/code&gt;. $0.0003 per answered call, errors free, $0.10 signup credit. Full reference: &lt;a href=&quot;https://manina.ai/docs/api-locate&quot;&gt;Locate API&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;Official testing plugins · &lt;a href=&quot;https://github.com/Manina-AI/appium-manina-plugin&quot;&gt;Appium&lt;/a&gt; · &lt;a href=&quot;https://github.com/Manina-AI/uiautomator2-manina&quot;&gt;uiautomator2&lt;/a&gt; · &lt;a href=&quot;https://github.com/Manina-AI/wdio-manina-service&quot;&gt;WebdriverIO&lt;/a&gt; · &lt;a href=&quot;https://github.com/Manina-AI/robotframework-maninalibrary&quot;&gt;Robot Framework&lt;/a&gt;&lt;/p&gt; 
+&lt;h2&gt;Phone-Use Models &amp;amp; Recent Highlights&lt;/h2&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Model&lt;/th&gt; 
+   &lt;th&gt;Role &amp;amp; Highlights&lt;/th&gt; 
+   &lt;th&gt;License&lt;/th&gt; 
+   &lt;th&gt;Links&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;Manina‑4B‑HD‑1.0&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;strong&gt;Open-weight 4B grounding&lt;/strong&gt; (&lt;a href=&quot;https://huggingface.co/Qwen/Qwen3.5-4B&quot;&gt;&lt;code&gt;Qwen/Qwen3.5-4B&lt;/code&gt;&lt;/a&gt;, zero user data). Single pass (&lt;code&gt;&amp;lt;= 1,280&lt;/code&gt; visual tokens, no zoom): &lt;strong&gt;485 / 501 (96.81%)&lt;/strong&gt; on &lt;code&gt;ScreenSpot-v2 mobile&lt;/code&gt; (&lt;strong&gt;93.36%&lt;/strong&gt; on unlabeled icons; only two 72B models on the public leaderboard score higher) and &lt;strong&gt;1,198 / 1,272 (94.18%)&lt;/strong&gt; (&lt;code&gt;support_kl&lt;/code&gt;) / &lt;strong&gt;1,200 / 1,272 (94.34%)&lt;/strong&gt; (&lt;code&gt;support_kl_iou&lt;/code&gt;) overall.&lt;/td&gt; 
+   &lt;td&gt;Non-commercial research&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://huggingface.co/manina-ai/Manina-4B-HD-1.0?utm_source=github&amp;amp;utm_medium=readme&amp;amp;utm_campaign=model-launch&quot;&gt;🤗&amp;nbsp;Weights&lt;/a&gt;&lt;br /&gt;&lt;a href=&quot;https://huggingface.co/spaces/henryht11111/Manina-4B-HD-1.0-Demo?utm_source=github&amp;amp;utm_medium=readme&amp;amp;utm_campaign=model-launch&quot;&gt;🤗&amp;nbsp;Demo&lt;/a&gt;&lt;br /&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.00985&quot;&gt;📄&amp;nbsp;arXiv&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;Manina‑4B‑Lite‑1.0&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;strong&gt;Live Locate &amp;amp; Act engine&lt;/strong&gt; (640 tokens): &lt;strong&gt;&lt;code&gt;84 ms /v1/locate · 113 ms /v1/act&lt;/code&gt;&lt;/strong&gt; (server P50, A100), handling 50%+ of live steps across 2,250+ TestFlight users. Drive Android over USB in the Web Playground or iPhone via ESP32-S3 (&lt;code&gt;npm i -g esp32agent&lt;/code&gt;; from the terminal: &lt;a href=&quot;https://github.com/Manina-AI/manina&quot;&gt;&lt;strong&gt;Manina CLI&lt;/strong&gt;&lt;/a&gt;, &lt;code&gt;npm i -g manina&lt;/code&gt;).&lt;/td&gt; 
+   &lt;td&gt;Commercial hosted API&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://manina.ai/?utm_source=github&amp;amp;utm_medium=readme&amp;amp;utm_campaign=model-launch&quot;&gt;⚡&amp;nbsp;Playground&lt;/a&gt;&lt;br /&gt;&lt;a href=&quot;https://manina.ai/docs?ref=github&quot;&gt;📖&amp;nbsp;API&amp;nbsp;Docs&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;p&gt;For commercial use, use the hosted Manina API or any OpenAI-compatible vision model.&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Android app (&lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/android/&quot;&gt;&lt;code&gt;android/&lt;/code&gt;&lt;/a&gt;).&lt;/strong&gt; Same agent on Android 6.0+ (Android 7.0+ on &lt;a href=&quot;https://play.google.com/store/apps/details?id=ai.manina.agent&quot;&gt;Google Play&lt;/a&gt; with built-in free AI, no account needed): the board pairs over Bluetooth while the app captures the screen natively.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;USB or Bluetooth HID (App 1.0.8+, fw v0.2.7+).&lt;/strong&gt; Switch between wired USB and cable-free Bluetooth in the app—Lightning iPhones work without a camera adapter when the board is powered externally (built on &lt;a href=&quot;https://github.com/cy41&quot;&gt;@cy41&lt;/a&gt;&#39;s work in &lt;a href=&quot;https://github.com/onehumanbeing/esp32-iphone-agent/pull/94&quot;&gt;#94&lt;/a&gt;).&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Audio &amp;amp; long runs.&lt;/strong&gt; On-device AirPlay audio transcription for listening/voice prompts (&lt;a href=&quot;https://manina.ai/docs/listen?ref=github&quot;&gt;how it works&lt;/a&gt;), built-in free AI line (or bring any OpenAI-compatible vision key), unlimited steps with pause/resume, and step-by-step replay (&lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/docs/run-data-export.md&quot;&gt;export traces&lt;/a&gt;).&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Why a Board&lt;/h2&gt; 
+&lt;p&gt;Most iPhone agents tether your phone to a Mac running Xcode, Developer Mode, and WebDriverAgent. Here the $7 ESP32-S3 board replaces the computer—once flashed, &lt;strong&gt;the iPhone runs tasks completely on its own&lt;/strong&gt;.&lt;/p&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;&lt;/th&gt; 
+   &lt;th&gt;&lt;strong&gt;ESP32 iPhone Agent&lt;/strong&gt;&lt;/th&gt; 
+   &lt;th&gt;Computer-tethered agents&lt;br /&gt;&lt;sub&gt;WebDriverAgent, CoreDevice, idevice&lt;/sub&gt;&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;What you need&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;strong&gt;An iPhone and a $7 board&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;A Mac, Xcode, developer tools&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;Setup&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;strong&gt;Browser flash + App Store / Google Play + guided setup&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Clone, build, install dependencies, sign helper app&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;iPhone changes&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;strong&gt;AssistiveTouch on (guided in-app)&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Developer Mode, USB trust and pairing&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;While it runs&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;strong&gt;Just the phone—take it anywhere&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Computer stays awake and connected&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;Apps &amp;amp; audio&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;strong&gt;Every app on screen + AirPlay audio&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Limited to debug/accessibility interfaces&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;p&gt;&lt;em&gt;Tradeoffs:&lt;/em&gt; you buy a $7 board, each step takes a few seconds, and hotspot mode uses cellular data (or join a 2.4 GHz home Wi-Fi in Settings › Board to use LAN instead).&lt;/p&gt; 
+&lt;div class=&quot;markdown-alert markdown-alert-note&quot;&gt;
+ &lt;p class=&quot;markdown-alert-title&quot;&gt;
+  &lt;svg class=&quot;octicon octicon-info mr-2&quot; viewbox=&quot;0 0 16 16&quot; version=&quot;1.1&quot; width=&quot;16&quot; height=&quot;16&quot; aria-hidden=&quot;true&quot;&gt;
+   &lt;path d=&quot;M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z&quot;&gt;&lt;/path&gt;
+  &lt;/svg&gt;Note&lt;/p&gt;
+ &lt;p&gt;&lt;strong&gt;Shared free line busy (&lt;code&gt;HTTP 503&lt;/code&gt;)?&lt;/strong&gt; Switch to your own OpenAI-compatible or Manina API key in &lt;strong&gt;Settings › Model&lt;/strong&gt;, or ping &lt;a href=&quot;https://x.com/iamhenryyuan&quot;&gt;@iamhenryyuan&lt;/a&gt;.&lt;/p&gt; 
+&lt;/div&gt; 
+&lt;h2&gt;How It Works&lt;/h2&gt; 
+&lt;p&gt;New here? Read &lt;a href=&quot;https://manina.ai/ai-control-iphone?ref=github&quot;&gt;AI control for iPhone&lt;/a&gt; and &lt;a href=&quot;https://manina.ai/how-it-works?ref=github&quot;&gt;how Manina AI works&lt;/a&gt;.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;iPhone ──Screen Mirroring (Wi-Fi)──▶ ESP32-S3 (AirPlay, H.264 TCP :7201)
+  ▲                                                  │
+  └── USB / Bluetooth HID ◀── BLE commands ◀── ESP32 Agent app (same iPhone)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Eyes (AirPlay).&lt;/strong&gt; The board runs a Wi-Fi hotspot (&lt;em&gt;ESP32 Agent&lt;/em&gt; in Screen Mirroring) or joins your 2.4 GHz Wi-Fi, forwarding raw H.264 frames over TCP &lt;code&gt;:7201&lt;/code&gt; without decoding on the MCU.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Hands (USB or Bluetooth HID).&lt;/strong&gt; Standard mouse + keyboard; AssistiveTouch turns pointer clicks and drags into taps and swipes.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Closed-loop brain (the app).&lt;/strong&gt; Decodes frames in the background (with Dynamic Island status), runs planner + actor models, homes and visually recalibrates the relative pointer before fine taps, verifies screen changes, and records every run for replay.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;img src=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/docs/images/app-screens.png&quot; alt=&quot;ESP32 Agent app: real phone vs. AirPlay mirror and pointer calibration&quot; width=&quot;62%&quot; /&gt;&lt;br /&gt; &lt;sub&gt;Left: real iPhone vs. AirPlay mirror seen by the agent. Right: automatic pointer calibration. (Legacy Mac/Python v0.1.0: &lt;a href=&quot;https://github.com/onehumanbeing/esp32-iphone-agent/tree/v0.1.0&quot;&gt;&lt;code&gt;v0.1.0&lt;/code&gt;&lt;/a&gt; / &lt;a href=&quot;https://github.com/onehumanbeing/esp32-iphone-agent/tree/legacy&quot;&gt;&lt;code&gt;legacy&lt;/code&gt;&lt;/a&gt; · &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/docs/legacy.md&quot;&gt;docs/legacy.md&lt;/a&gt;)&lt;/sub&gt; &lt;/p&gt; 
+&lt;h2&gt;Hardware &amp;amp; Quick Start&lt;/h2&gt; 
+&lt;div class=&quot;markdown-alert markdown-alert-warning&quot;&gt;
+ &lt;p class=&quot;markdown-alert-title&quot;&gt;
+  &lt;svg class=&quot;octicon octicon-alert mr-2&quot; viewbox=&quot;0 0 16 16&quot; version=&quot;1.1&quot; width=&quot;16&quot; height=&quot;16&quot; aria-hidden=&quot;true&quot;&gt;
+   &lt;path d=&quot;M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z&quot;&gt;&lt;/path&gt;
+  &lt;/svg&gt;Warning&lt;/p&gt;
+ &lt;p&gt;Only follow install instructions in this repository or on &lt;code&gt;manina.ai&lt;/code&gt;. Never run &quot;quick install&quot; one-liners (&lt;code&gt;iex(irm ...)&lt;/code&gt;, etc.) posted in issues or comments.&lt;/p&gt; 
+&lt;/div&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Part&lt;/th&gt; 
+   &lt;th&gt;Notes&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;ESP32-S3 board&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Recommended: standard &lt;a href=&quot;https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/&quot;&gt;Seeed Studio XIAO ESP32S3&lt;/a&gt; with external antenna (8 MB PSRAM; &lt;strong&gt;not&lt;/strong&gt; Sense), one-click web flash, ~$7 (&lt;a href=&quot;https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html?sensecap_affiliate=MYRJTXl&amp;amp;referring_service=link&quot;&gt;Seeed Studio&lt;/a&gt;*; in China: &lt;a href=&quot;https://s.click.taobao.com/t?e=m%3D2%26s%3D5GNQUbBw0b9w4vFB6t2Z2ueEDrYVVa647vlx7%2B4h29HRnNAdhLhtk7V42TnPCm2teEE6pIlNigjjdxLr1K0AimO31T8ypyDEYm2mHQYTzQQwMl7hyk9h08yus5Zh%2FD8E8kftjCRdkjxgDdna%2Bd4UzOubit7e5I6oQnPvXdJbe0BoYRlKZTeZhAR%2FZ83zIfaBwrhMSItsiOuwnXkFs%2BymU52Pvj%2B8HiGW1DSrQ7rHBAf3WZV7yuN%2BuQTVKADrMFDIIYULNg46oBA%3D&quot;&gt;Taobao&lt;/a&gt;*, pick the ESP32S3 standard version · &lt;a href=&quot;https://manina.ai/docs/hardware?ref=github&quot;&gt;where to buy&lt;/a&gt;). &lt;strong&gt;Plus&lt;/strong&gt; also works, but the web flasher doesn&#39;t support it yet: &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/#build-from-source&quot;&gt;flash it locally&lt;/a&gt;.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;USB-C cable&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Short USB-C data cable, e.g. &lt;a href=&quot;https://amzn.to/4yvNyvi&quot;&gt;Anker 60W 1 ft&lt;/a&gt;* (or external USB power in Bluetooth mode).&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;iPhone&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;iOS 16.4+ (&lt;a href=&quot;https://apps.apple.com/app/manina-ai/id6822927873&quot;&gt;App Store&lt;/a&gt;, incl. iPhone 8 / X; &lt;a href=&quot;https://testflight.apple.com/join/1xQHgJcA&quot;&gt;TestFlight&lt;/a&gt; for early beta builds). USB-C plugs in directly; Lightning uses Bluetooth mode or a Camera Adapter.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;Vision model&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Built-in free line, &lt;a href=&quot;https://manina.ai/?ref=github&quot;&gt;Manina API&lt;/a&gt;, or any OpenAI-compatible vision endpoint.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;3D-printed case (optional)&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;Screwless snap-fit black &amp;amp; white case for XIAO ESP32S3 / Plus (0 supports, Bambu AMS &lt;code&gt;.3mf&lt;/code&gt;): &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/hardware/case/manina-xiao-esp32s3-case.3mf&quot;&gt;&lt;code&gt;hardware/case/manina-xiao-esp32s3-case.3mf&lt;/code&gt;&lt;/a&gt; · &lt;a href=&quot;https://makerworld.com/en/models/3780514-manina-ai-case-for-xiao-esp32s3-plus&quot;&gt;MakerWorld&lt;/a&gt;.&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;p&gt;&lt;sub&gt;* Affiliate links (Seeed Studio, Taobao, Amazon Associate): we may earn a commission at no extra cost to you. Full hardware &amp;amp; adapter notes: &lt;a href=&quot;https://manina.ai/docs/hardware?ref=github&quot;&gt;hardware guide&lt;/a&gt; · &lt;a href=&quot;https://manina.ai/esp32-iphone-agent-setup?ref=github&quot;&gt;setup guide&lt;/a&gt;.&lt;/sub&gt;&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;&lt;strong&gt;Flash the board&lt;/strong&gt; in Chrome/Edge at &lt;strong&gt;&lt;a href=&quot;https://manina.ai/install?ref=github&quot;&gt;manina.ai/install&lt;/a&gt;&lt;/strong&gt; over USB (~30 seconds).&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Install Manina AI&lt;/strong&gt; from the &lt;strong&gt;&lt;a href=&quot;https://apps.apple.com/app/manina-ai/id6822927873&quot;&gt;App Store&lt;/a&gt;&lt;/strong&gt; (iOS) or &lt;strong&gt;&lt;a href=&quot;https://play.google.com/store/apps/details?id=ai.manina.agent&quot;&gt;Google Play&lt;/a&gt;&lt;/strong&gt; (Android) — or join &lt;strong&gt;&lt;a href=&quot;https://testflight.apple.com/join/1xQHgJcA&quot;&gt;TestFlight&lt;/a&gt;&lt;/strong&gt; for beta builds.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Complete the 4 guided steps in-app:&lt;/strong&gt; pair BLE → Screen Mirroring to &lt;em&gt;ESP32 Agent&lt;/em&gt; → enable AssistiveTouch (auto-calibrated) → pick the free AI line or add an API key.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Run a task:&lt;/strong&gt; type a goal (&lt;em&gt;&quot;Open Settings and go to Wi-Fi&quot;&lt;/em&gt;) and tap &lt;strong&gt;Start&lt;/strong&gt; (also triggerable via Siri, Shortcuts, widgets, or Control Center).&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;p&gt;&lt;a id=&quot;build-from-source&quot;&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;&lt;b&gt;Experimental boards &amp;amp; building firmware / iOS app from source (Xcode &amp;amp; arduino-cli)&lt;/b&gt;&lt;/summary&gt; 
+ &lt;ul&gt; 
+  &lt;li&gt;&lt;strong&gt;Experimental boards:&lt;/strong&gt; &lt;strong&gt;M5Stack StopWatch&lt;/strong&gt; (round-screen ESP32-S3 with battery, Bluetooth-only; flash at &lt;a href=&quot;https://manina.ai/install?board=m5stopwatch&amp;amp;ref=github&quot;&gt;manina.ai/install?board=m5stopwatch&lt;/a&gt;, TestFlight 1.0.9+). Custom Bluetooth HID &amp;amp; Zectrix Note 4 docs: &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/docs/bluetooth-hid.md&quot;&gt;docs/bluetooth-hid.md&lt;/a&gt; · &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/docs/note4-bluetooth.md&quot;&gt;docs/note4-bluetooth.md&lt;/a&gt;.&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Build &amp;amp; flash firmware from source&lt;/strong&gt; (&lt;a href=&quot;https://arduino.github.io/arduino-cli/&quot;&gt;arduino-cli&lt;/a&gt; + ESP32 core 3.3.x + &lt;code&gt;NimBLE-Arduino@2.5.1&lt;/code&gt;; always use &lt;code&gt;flash.sh&lt;/code&gt; so &lt;code&gt;nimble_cfg.h&lt;/code&gt; BLE buffer sizes apply):&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;arduino-cli lib install &quot;NimBLE-Arduino@2.5.1&quot;
+hardware/flash.sh   # default 8 MB board; optional: [serial port] [--debug]
+# 16 MB flash / 8 MB OPI PSRAM boards (e.g. generic ESP32-S3-WROOM N16R8):
+hardware/flash.sh --flash-16m [serial port]
+android/firmware/build.sh --flash-16m &amp;lt;serial port&amp;gt;
+# StopWatch also needs: M5Unified@0.2.29 and M5GFX@0.2.36
+&lt;/code&gt;&lt;/pre&gt; For dual-USB-C ESP32-S3 dev boards (like generic N16R8 modules), plug into the native &lt;code&gt;USB&lt;/code&gt; (OTG) port rather than &lt;code&gt;UART&lt;/code&gt; so TinyUSB HID and the 1200-baud reset work; if automatic bootloader entry fails, hold &lt;code&gt;BOOT&lt;/code&gt; and tap &lt;code&gt;RST&lt;/code&gt; before flashing.&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Build the iOS app from source&lt;/strong&gt; (generated via &lt;a href=&quot;https://github.com/yonaskolb/XcodeGen&quot;&gt;XcodeGen&lt;/a&gt; from &lt;code&gt;ios/project.yml&lt;/code&gt;; works with a free Apple ID, manual Wi-Fi password fallback without paid Hotspot Configuration):&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;cp ios/Config/Local.xcconfig.example ios/Config/Local.xcconfig
+# Set DEVELOPMENT_TEAM &amp;amp; IA_BUNDLE_ID, then run IPhoneAgent:
+open ios/IPhoneAgent.xcodeproj
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;/ul&gt; 
+&lt;/details&gt; 
+&lt;h2&gt;Use from a Coding Agent (MCP &amp;amp; CLI)&lt;/h2&gt; 
+&lt;p&gt;Drive a real iPhone from your computer over Bluetooth or Wi-Fi (&lt;code&gt;esp32agent net join&lt;/code&gt;) via &lt;a href=&quot;https://manina.ai/docs/cli?ref=github&quot;&gt;&lt;code&gt;esp32agent&lt;/code&gt;&lt;/a&gt; (board fw v0.2.2+, MCP Registry &lt;code&gt;io.github.onehumanbeing/esp32agent&lt;/code&gt;, no iOS app required). Guides: &lt;a href=&quot;https://manina.ai/iphone-mcp?ref=github&quot;&gt;iPhone MCP server&lt;/a&gt; · &lt;a href=&quot;https://manina.ai/claude-code-iphone?ref=github&quot;&gt;Claude Code walkthrough&lt;/a&gt; · &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/cli/README.md&quot;&gt;CLI docs&lt;/a&gt; · &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/skills/manina/SKILL.md&quot;&gt;Agent skill&lt;/a&gt; · &lt;a href=&quot;https://manina.ai/llms.txt&quot;&gt;llms.txt&lt;/a&gt; (&lt;a href=&quot;https://manina.ai/llms-full.txt&quot;&gt;full&lt;/a&gt;) · &lt;a href=&quot;https://glama.ai/mcp/servers/onehumanbeing/esp32-iphone-agent&quot;&gt;&lt;img src=&quot;https://glama.ai/mcp/servers/onehumanbeing/esp32-iphone-agent/badges/score.svg?sanitize=true&quot; alt=&quot;esp32-iphone-agent MCP server on Glama&quot; height=&quot;18&quot; align=&quot;absmiddle&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;Also from us: &lt;a href=&quot;https://github.com/Manina-AI/manina&quot;&gt;Manina CLI&lt;/a&gt; drives an iPhone (AirPlay + Bluetooth from a Mac) or an Android (adb) from your terminal with Manina&#39;s own model; &lt;code&gt;manina skill install&lt;/code&gt; adds it to Claude Code and Codex.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;# Claude Code plugin (MCP server + skill)
+/plugin marketplace add onehumanbeing/esp32-iphone-agent
+/plugin install esp32agent@manina
+
+# Or register the MCP server directly
+claude mcp add esp32agent -- npx -y esp32agent mcp
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;&lt;b&gt;MCP setup for Cursor, Cline, DeepSeek Harness (dsh), and Hermes Agent&lt;/b&gt;&lt;/summary&gt; 
+ &lt;p&gt;&lt;strong&gt;Cursor, Cline &amp;amp; standard MCP clients (&lt;code&gt;mcpServers&lt;/code&gt; JSON):&lt;/strong&gt;&lt;/p&gt; 
+ &lt;pre&gt;&lt;code class=&quot;language-json&quot;&gt;{
+  &quot;mcpServers&quot;: {
+    &quot;esp32agent&quot;: { &quot;command&quot;: &quot;npx&quot;, &quot;args&quot;: [&quot;-y&quot;, &quot;esp32agent&quot;, &quot;mcp&quot;] }
+  }
+}
+&lt;/code&gt;&lt;/pre&gt; 
+ &lt;p&gt;&lt;strong&gt;DeepSeek Harness (&lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/integrations/dsh/README.md&quot;&gt;integrations/dsh&lt;/a&gt; · &lt;a href=&quot;https://www.youtube.com/watch?v=DzYv0QVk_No&quot;&gt;demo video&lt;/a&gt;) &amp;amp; Hermes Agent (&lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/integrations/hermes/README.md&quot;&gt;integrations/hermes&lt;/a&gt;):&lt;/strong&gt;&lt;/p&gt; 
+ &lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;dsh plugin --profile web add dsh-esp32agent
+hermes plugins install \
+  onehumanbeing/esp32-iphone-agent/integrations/hermes --enable
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;/details&gt; 
+&lt;h3&gt;Showcase: natural-language E2E tests with Midscene&lt;/h3&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/web-infra-dev/midscene&quot;&gt;Midscene&lt;/a&gt; runs &lt;code&gt;aiAct&lt;/code&gt; / &lt;code&gt;aiAssert&lt;/code&gt; / &lt;code&gt;aiQuery&lt;/code&gt; tests with step-by-step replay reports on a stock iPhone through this board, via &lt;a href=&quot;https://github.com/web-infra-dev/midscene-test-everything/tree/main/packages/ios-esp32&quot;&gt;&lt;code&gt;@midscene/ios-esp32&lt;/code&gt;&lt;/a&gt; (a Midscene Connect adapter over &lt;code&gt;esp32agent&lt;/code&gt;). No Developer Mode, Xcode signing, or WebDriverAgent. Built by &lt;a href=&quot;https://github.com/await-ovo&quot;&gt;@await-ovo&lt;/a&gt; (&lt;a href=&quot;https://github.com/onehumanbeing/esp32-iphone-agent/issues/227&quot;&gt;#227&lt;/a&gt;). &lt;a href=&quot;https://manina.ai/docs/midscene?ref=github&quot;&gt;Full guide&lt;/a&gt;.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;npx @midscene/ios-esp32   # start Midscene Connect at http://127.0.0.1:5820
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-ts&quot;&gt;import { agentOverConnectProtocol } from &#39;@midscene/connect&#39;;
+
+const agent = await agentOverConnectProtocol({ url: &#39;http://127.0.0.1:5820&#39; });
+await agent.aiAct(&#39;Open Settings and tap General&#39;);
+await agent.aiAssert(&#39;The General settings page is visible&#39;);
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;Architecture, Limitations &amp;amp; Reference&lt;/h2&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;ios/        SwiftUI iOS app: BLE, H.264 decode, agent loop, replay, widgets
+android/    Kotlin/Compose Android app + BLE pen firmware (android/firmware/)
+hardware/   ESP32-S3 firmware: BLE GATT, hotspot, AirPlay, USB/BLE HID
+prompts/    Plain-text planner &amp;amp; actor prompts bundled into the app
+harness/    Wireless devicectl loop (Mac → iPhone app → board OTA → logs)
+docs/       BLE protocol (ble-protocol.md), trace export, board notes
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Key limitations:&lt;/strong&gt; AirPlay source must be an &lt;strong&gt;iPhone/iPad&lt;/strong&gt; (macOS Screen Mirroring is unsupported); mirrored stream is &lt;code&gt;480×1040&lt;/code&gt; up to 5 fps; iOS hides passcode, Apple Pay, and DRM video over AirPlay; keep the phone unlocked in portrait (iPad supports both orientations full-screen); Chinese input types pinyin via &lt;code&gt;Ctrl+Space&lt;/code&gt; (no emoji). Stuck? See &lt;a href=&quot;https://manina.ai/troubleshooting?ref=github&quot;&gt;troubleshooting&lt;/a&gt;.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;&lt;b&gt;Custom models, prompts, wireless dev harness &amp;amp; roadmap&lt;/b&gt;&lt;/summary&gt; 
+ &lt;ul&gt; 
+  &lt;li&gt;&lt;strong&gt;Models &amp;amp; prompts:&lt;/strong&gt; Any OpenAI-compatible vision API works (&lt;code&gt;vLLM&lt;/code&gt;, &lt;code&gt;SGLang&lt;/code&gt;, &lt;code&gt;llama.cpp&lt;/code&gt;, &lt;code&gt;Ollama&lt;/code&gt;, cloud APIs) with separate planner/actor selection and &lt;code&gt;Settings → Model → Advanced → Extra body JSON&lt;/code&gt; (for &lt;code&gt;api.deepseek.com&lt;/code&gt;, &lt;code&gt;{&quot;thinking&quot;:{&quot;type&quot;:&quot;disabled&quot;}}&lt;/code&gt; is sent by default unless overridden). Prompts live in &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/prompts/&quot;&gt;&lt;code&gt;prompts/&lt;/code&gt;&lt;/a&gt;. Developed with &lt;a href=&quot;https://huggingface.co/nvidia/Qwen3.8-Flash-Next-NVFP4&quot;&gt;&lt;code&gt;nvidia/Qwen3.8-Flash-Next-NVFP4&lt;/code&gt;&lt;/a&gt; on dual DGX Sparks (&lt;a href=&quot;https://github.com/MiaAI-Lab/Qwen3.8-Flash-Dual-DGX-Sparks-TensorFold&quot;&gt;TensorFold&lt;/a&gt;).&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Wireless harness &amp;amp; protocol:&lt;/strong&gt; &lt;code&gt;harness/app.sh&lt;/code&gt;, &lt;code&gt;harness/fw.sh&lt;/code&gt;, &lt;code&gt;harness/run.sh&lt;/code&gt;, and &lt;code&gt;harness/logs.sh&lt;/code&gt; automate wireless builds and tests over &lt;code&gt;devicectl&lt;/code&gt; (&lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/harness/README.md&quot;&gt;harness/README.md&lt;/a&gt;). Host BLE simulator: &lt;code&gt;hardware/tools/board_test.py&lt;/code&gt; (&lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/hardware/tools/README.md&quot;&gt;hardware/tools/README.md&lt;/a&gt;). Protocol &amp;amp; remote logs: &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/docs/ble-protocol.md&quot;&gt;docs/ble-protocol.md&lt;/a&gt; · &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/docs/remote-debug-log.md&quot;&gt;docs/remote-debug-log.md&lt;/a&gt;.&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Roadmap:&lt;/strong&gt; Shipped standalone board+app loop, iPad portrait/landscape, Android port, Bluetooth HID, and pinyin input. Next: iPhone landscape apps, multi-action steps, and in-app model recommendations (&lt;a href=&quot;https://x.com/asharthinks/status/2110740775030125019&quot;&gt;suggested by @asharthinks&lt;/a&gt;).&lt;/li&gt; 
+ &lt;/ul&gt; 
+&lt;/details&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;&lt;b&gt;Related projects &amp;amp; comparison&lt;/b&gt;&lt;/summary&gt; 
+ &lt;table&gt; 
+  &lt;thead&gt; 
+   &lt;tr&gt; 
+    &lt;th&gt;Project&lt;/th&gt; 
+    &lt;th&gt;Approach&lt;/th&gt; 
+    &lt;th&gt;Difference from this project&lt;/th&gt; 
+   &lt;/tr&gt; 
+  &lt;/thead&gt; 
+  &lt;tbody&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/zhaodashuaibi/VersaiOS&quot;&gt;VersaiOS&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;UxPlay mirroring + ESP32-S3 BLE mouse + vision model&lt;/td&gt; 
+    &lt;td&gt;Needs a computer; single-tap instructions&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/ja1chen/actell&quot;&gt;ja1chen/actell&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;iPhone agent app via Apple CoreDevice debug channel&lt;/td&gt; 
+    &lt;td&gt;Needs Developer Mode and Developer Disk Image&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/AidenAI-IO/aiden-firmware&quot;&gt;AidenAI-IO/aiden-firmware&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;HDMI capture + USB HID + multimodal model&lt;/td&gt; 
+    &lt;td&gt;External capture hardware; mainly Android&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/yoyicue/glassbox&quot;&gt;yoyicue/glassbox&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;PicoKVM HDMI capture + USB HID&lt;/td&gt; 
+    &lt;td&gt;Requires macOS controller + PicoKVM&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/boboabw/phone-agent&quot;&gt;boboabw/phone-agent&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;ESP32-S3 BLE HID + AssistiveTouch iPhone app&lt;/td&gt; 
+    &lt;td&gt;Closest approach; this project adds on-board AirPlay eyes&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/VKCOM/devicehub&quot;&gt;VKCOM/devicehub&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;ESP32 Bluetooth mouse for iOS device farms&lt;/td&gt; 
+    &lt;td&gt;Device-farm hardware only, no AI agent&lt;/td&gt; 
+   &lt;/tr&gt; 
+  &lt;/tbody&gt; 
+ &lt;/table&gt; 
+ &lt;p&gt;WebDriverAgent/XCUITest tools such as &lt;a href=&quot;https://github.com/mobile-next/mobile-mcp&quot;&gt;mobile-mcp&lt;/a&gt; and &lt;a href=&quot;https://github.com/web-infra-dev/midscene&quot;&gt;Midscene&lt;/a&gt; require a Mac and code signing.&lt;/p&gt; 
+&lt;/details&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;&lt;b&gt;FAQ (iPhone AI agent, MCP, models &amp;amp; compatibility)&lt;/b&gt;&lt;/summary&gt; 
+ &lt;ul&gt; 
+  &lt;li&gt;&lt;strong&gt;How can an AI agent control a real iPhone without jailbreak or Xcode?&lt;/strong&gt; A $7 Seeed Studio XIAO ESP32S3 board receives the iPhone screen over AirPlay Screen Mirroring and acts as a standard USB or Bluetooth HID mouse/keyboard with AssistiveTouch—stock iOS stays unmodified and no computer is needed at runtime.&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;How do I connect Claude Code, Codex, or Cursor to a real iPhone?&lt;/strong&gt; Install the MCP server with &lt;code&gt;claude mcp add esp32agent -- npx -y esp32agent mcp&lt;/code&gt; (or Codex &lt;code&gt;codex mcp add esp32agent -- npx -y esp32agent mcp&lt;/code&gt;), pair over Bluetooth (&lt;code&gt;esp32agent pair&lt;/code&gt;), and feed &lt;a href=&quot;https://manina.ai/llms.txt&quot;&gt;&lt;code&gt;manina.ai/llms.txt&lt;/code&gt;&lt;/a&gt; to your agent.&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;What is the difference between &lt;code&gt;Manina-4B-HD-1.0&lt;/code&gt; and &lt;code&gt;Manina-4B-Lite-1.0&lt;/code&gt;?&lt;/strong&gt; &lt;code&gt;Manina-4B-HD-1.0&lt;/code&gt; (&lt;code&gt;arXiv:2612.00985&lt;/code&gt;) is our open-weight 1,280-token single-pass grounding model (&lt;code&gt;96.81%&lt;/code&gt; on &lt;code&gt;ScreenSpot-v2 mobile&lt;/code&gt;, non-commercial research license); &lt;code&gt;Manina-4B-Lite-1.0&lt;/code&gt; is our hosted commercial Locate &amp;amp; Act API (&lt;code&gt;84 ms /v1/locate · 113 ms /v1/act&lt;/code&gt; P50 on A100). The app also supports any OpenAI-compatible vision endpoint.&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Does it work with Lightning iPhones and Android phones?&lt;/strong&gt; Yes—Lightning iPhones (&lt;code&gt;iOS 16.4+&lt;/code&gt; on TestFlight, &lt;code&gt;iOS 18+&lt;/code&gt; on App Store) work wirelessly in Bluetooth HID mode or wired with a Camera Adapter; Android &lt;code&gt;6.0+&lt;/code&gt; works via the &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/android/&quot;&gt;&lt;code&gt;android/&lt;/code&gt;&lt;/a&gt; app or directly over USB in the &lt;a href=&quot;https://manina.ai/llm?ref=github&amp;amp;utm_source=github&amp;amp;utm_medium=readme&amp;amp;utm_content=esp32-iphone-agent-en-faq&quot;&gt;Web Playground&lt;/a&gt;.&lt;/li&gt; 
+ &lt;/ul&gt; 
+&lt;/details&gt; 
+&lt;h2&gt;Citation, License &amp;amp; Community&lt;/h2&gt; 
+&lt;p&gt;If you use &lt;code&gt;Manina-4B-HD-1.0&lt;/code&gt; in your research, please cite our &lt;a href=&quot;https://arxiv.org/abs/2612.00985&quot;&gt;technical report (&lt;code&gt;arXiv:2612.00985&lt;/code&gt;)&lt;/a&gt;:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bibtex&quot;&gt;@misc{yuan2026manina4bhd,
+  title         = {Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding
+                   at a 1,280-Token Visual Budget},
+  author        = {Henry Yuan},
+  year          = {2026},
+  eprint        = {2612.00985},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.00985}
+}
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Responsible use:&lt;/strong&gt; Only automate devices and accounts you own or have permission to operate, and keep the stop control within reach.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Contributing &amp;amp; contact:&lt;/strong&gt; PRs target &lt;code&gt;main&lt;/code&gt; (&lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/CONTRIBUTING.md&quot;&gt;CONTRIBUTING.md&lt;/a&gt; · &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/SECURITY.md&quot;&gt;SECURITY.md&lt;/a&gt;; &lt;a href=&quot;https://github.com/onehumanbeing/esp32-iphone-agent/tree/release-1.0&quot;&gt;&lt;code&gt;release-1.0&lt;/code&gt;&lt;/a&gt; is archived for review). Contact: &lt;a href=&quot;mailto:support@manina.ai&quot;&gt;support@manina.ai&lt;/a&gt; · &lt;a href=&quot;https://manina.ai/?ref=github&quot;&gt;manina.ai&lt;/a&gt;.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Acknowledgements:&lt;/strong&gt; &lt;a href=&quot;https://github.com/FDH2/UxPlay&quot;&gt;UxPlay&lt;/a&gt; · &lt;a href=&quot;https://github.com/h2zero/NimBLE-Arduino&quot;&gt;NimBLE-Arduino&lt;/a&gt; · &lt;a href=&quot;https://github.com/m5stack/M5Unified&quot;&gt;M5Unified&lt;/a&gt; &amp;amp; &lt;a href=&quot;https://github.com/m5stack/M5GFX&quot;&gt;M5GFX&lt;/a&gt; · &lt;a href=&quot;https://github.com/espressif/arduino-esp32&quot;&gt;Arduino ESP32&lt;/a&gt; &amp;amp; &lt;a href=&quot;https://github.com/hathach/tinyusb&quot;&gt;TinyUSB&lt;/a&gt; · &lt;a href=&quot;https://github.com/cy41&quot;&gt;@cy41&lt;/a&gt; (&lt;a href=&quot;https://github.com/onehumanbeing/esp32-iphone-agent/pull/94&quot;&gt;#94&lt;/a&gt;).&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;License:&lt;/strong&gt; &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/LICENSE&quot;&gt;MIT&lt;/a&gt;, except &lt;code&gt;hardware/hid_bridge/src/airplay/&lt;/code&gt; (&lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/hardware/hid_bridge/src/airplay/LICENSE-GPL.md&quot;&gt;GPL-3.0&lt;/a&gt;, so linked firmware binaries distribute under GPL-3.0) and &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/skills/&quot;&gt;&lt;code&gt;skills/&lt;/code&gt;&lt;/a&gt; (&lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/skills/LICENSE&quot;&gt;MIT-0&lt;/a&gt;).&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;License and attribution&lt;/h3&gt; 
+&lt;p&gt;For copies or substantial portions of the software, retain the copyright and permission notices in &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/LICENSE&quot;&gt;LICENSE&lt;/a&gt;. See &lt;a href=&quot;https://raw.githubusercontent.com/onehumanbeing/esp32-iphone-agent/main/NOTICE&quot;&gt;NOTICE&lt;/a&gt; for attribution and third-party credits.&lt;/p&gt; 
+&lt;p&gt;If you build on this project, please credit the original in your README, demo or article. You can copy this line.&lt;/p&gt; 
+&lt;blockquote&gt; 
+ &lt;p&gt;Based on &lt;a href=&quot;https://github.com/onehumanbeing/esp32-iphone-agent&quot;&gt;ESP32 iPhone Agent&lt;/a&gt; by Henry Yuan.&lt;/p&gt; 
+&lt;/blockquote&gt; 
+&lt;p&gt;Please identify your own changes and make it clear who maintains your version.&lt;/p&gt; 
+&lt;h3&gt;Contributors &amp;amp; Star History&lt;/h3&gt; 
+&lt;p&gt;Thanks to &lt;a href=&quot;https://github.com/cy41&quot;&gt;@cy41&lt;/a&gt; · &lt;a href=&quot;https://github.com/shinjiyu&quot;&gt;@shinjiyu&lt;/a&gt; · &lt;a href=&quot;https://github.com/Yi-111-a&quot;&gt;@Yi-111-a&lt;/a&gt; · &lt;a href=&quot;https://github.com/buddyh&quot;&gt;@buddyh&lt;/a&gt; · &lt;a href=&quot;https://github.com/djs-91&quot;&gt;@djs-91&lt;/a&gt; · &lt;a href=&quot;https://github.com/EliotAndres&quot;&gt;@EliotAndres&lt;/a&gt; · &lt;a href=&quot;https://github.com/lukas-1997&quot;&gt;@lukas-1997&lt;/a&gt; · &lt;a href=&quot;https://github.com/mvanhorn&quot;&gt;@mvanhorn&lt;/a&gt;.&lt;/p&gt; 
+&lt;a href=&quot;https://github.com/onehumanbeing/esp32-iphone-agent/graphs/contributors&quot;&gt; &lt;img alt=&quot;Contributors&quot; src=&quot;https://contrib.rocks/image?repo=onehumanbeing/esp32-iphone-agent&quot; /&gt; &lt;/a&gt; 
+&lt;a href=&quot;https://www.star-history.com/#onehumanbeing/esp32-iphone-agent&amp;amp;Date&quot;&gt; 
+ &lt;picture&gt; 
+  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://api.star-history.com/svg?repos=onehumanbeing/esp32-iphone-agent&amp;amp;type=Date&amp;amp;theme=dark&quot; /&gt; 
+  &lt;img alt=&quot;Star History chart&quot; src=&quot;https://api.star-history.com/svg?repos=onehumanbeing/esp32-iphone-agent&amp;amp;type=Date&quot; /&gt; 
+ &lt;/picture&gt; &lt;/a&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e8ef44355255de46ae3b156c768c91d3d1e573c7d0effd0d3b034f6d71e60890/onehumanbeing/esp32-iphone-agent" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>altstoreio/AltStore</title>
+      <link>https://github.com/altstoreio/AltStore</link>
+      <description>&lt;p&gt;AltStore is an alternative app store for non-jailbroken iOS devices.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://altstore.io&quot;&gt;https://altstore.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;AltStore&lt;/h1&gt; 
+&lt;blockquote&gt; 
+ &lt;p&gt;AltStore is an alternative app store for non-jailbroken iOS devices.&lt;/p&gt; 
+&lt;/blockquote&gt; 
+&lt;p&gt;&lt;a href=&quot;https://swift.org/&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/swift-5.0-orange.svg?sanitize=true&quot; alt=&quot;Swift Version&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://www.gnu.org/licenses/agpl-3.0&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/License-AGPL%20v3-blue.svg?sanitize=true&quot; alt=&quot;License: AGPL v3&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;http://makeapullrequest.com&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square&quot; alt=&quot;PRs Welcome&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;AltStore is an iOS application that allows you to sideload other apps (.ipa files) onto your iOS device with just your Apple ID. AltStore resigns apps with your personal development certificate and sends them to a desktop app, AltServer, which installs the resigned apps back to your device using iTunes WiFi sync. To prevent apps from expiring, AltStore will also periodically refresh your apps in the background when on the same WiFi as AltServer.&lt;/p&gt; 
+&lt;p&gt;For the initial release, I focused on building a solid foundation for distributing my own apps — primarily Delta, &lt;a href=&quot;https://github.com/rileytestut/Delta&quot;&gt;my all-in-one emulator for iOS&lt;/a&gt;. Now that Delta has been released, however, I&#39;m beginning work on adding support for &lt;em&gt;anyone&lt;/em&gt; to list and distribute their apps through AltStore (contributions welcome! 🙂).&lt;/p&gt; 
+&lt;h2&gt;Features&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Installs apps over WiFi using AltServer&lt;/li&gt; 
+ &lt;li&gt;Resigns and installs any app with your Apple ID&lt;/li&gt; 
+ &lt;li&gt;Refreshes apps periodically in the background to prevent them from expiring (when on same WiFi as AltServer)&lt;/li&gt; 
+ &lt;li&gt;Handles app updates directly through AltStore&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Minimum Project Requirements&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Xcode 15&lt;/li&gt; 
+ &lt;li&gt;Swift 5.9&lt;/li&gt; 
+ &lt;li&gt;iOS 14.0 (AltStore)&lt;/li&gt; 
+ &lt;li&gt;macOS 11.0 (AltServer)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Project Overview&lt;/h2&gt; 
+&lt;h3&gt;AltStore&lt;/h3&gt; 
+&lt;p&gt;AltStore is a just regular, sandboxed iOS application. The AltStore app target contains the vast majority of AltStore&#39;s functionality, including all the logic for downloading and updating apps through AltStore. AltStore makes heavy use of standard iOS frameworks and technologies most iOS developers are familiar with, such as:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Core Data&lt;/li&gt; 
+ &lt;li&gt;Storyboards/Nibs&lt;/li&gt; 
+ &lt;li&gt;Auto Layout&lt;/li&gt; 
+ &lt;li&gt;Background App Refresh&lt;/li&gt; 
+ &lt;li&gt;Network.framework (new in iOS 12)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;AltServer&lt;/h3&gt; 
+&lt;p&gt;AltServer is also just a regular, sandboxed macOS application. AltServer is significantly less complex than AltStore though, and for that reason consists of only a handful of files.&lt;/p&gt; 
+&lt;h3&gt;AltKit&lt;/h3&gt; 
+&lt;p&gt;AltKit is a shared framework that includes common code between AltStore and AltServer.&lt;/p&gt; 
+&lt;h3&gt;AltSign&lt;/h3&gt; 
+&lt;p&gt;AltSign is my internal framework used by both AltStore and AltServer to communicate with Apple&#39;s servers and resign apps. For more info, check the &lt;a href=&quot;https://github.com/rileytestut/altsign&quot;&gt;AltSign repo&lt;/a&gt;.&lt;/p&gt; 
+&lt;h3&gt;Roxas&lt;/h3&gt; 
+&lt;p&gt;Roxas is my internal framework used across all my iOS projects, developed to simplify a variety of common tasks used in iOS development. For more info, check the &lt;a href=&quot;https://github.com/rileytestut/roxas&quot;&gt;Roxas repo&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Compilation Instructions&lt;/h2&gt; 
+&lt;p&gt;AltStore and AltServer are both fairly straightforward to compile and run if you&#39;re already an iOS or macOS developer. To compile AltStore and/or AltServer:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Clone the repository&lt;pre&gt;&lt;code&gt;git clone https://github.com/rileytestut/AltStore.git
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt;Update submodules:&lt;pre&gt;&lt;code&gt;cd AltStore 
+git submodule update --init --recursive
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt;Open &lt;code&gt;AltStore.xcworkspace&lt;/code&gt; and select the AltStore project in the project navigator. On the &lt;code&gt;Signing &amp;amp; Capabilities&lt;/code&gt; tab, change the team from &lt;code&gt;Yvette Testut&lt;/code&gt; to your own account.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;(AltStore only)&lt;/strong&gt; Change the value for &lt;code&gt;ALTDeviceID&lt;/code&gt; in the Info.plist to your device&#39;s UDID. Normally, AltServer embeds the device&#39;s UDID in AltStore&#39;s Info.plist during installation. When running through Xcode you&#39;ll need to set the value yourself or else AltStore won&#39;t resign (or even install) apps for the proper device.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;(AltStore only)&lt;/strong&gt; Change the value for &lt;code&gt;ALTServerID&lt;/code&gt; in the Info.plist to your AltServer&#39;s serverID. This is embedded by AltServer during installation to help AltStore distinguish between multiple AltServers on the same network, and you can find this by using a Bonjour browsing application and noting the serverID advertised by AltServer. This isn&#39;t strictly necessary, because if AltStore can&#39;t find the AltServer with the embedded serverID it still falls back to trying another AltServer. However, this will help in cases where there are multiple AltServers running (plus the error messages are more helpful).&lt;/li&gt; 
+ &lt;li&gt;Build + run app! 🎉&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h2&gt;Licensing&lt;/h2&gt; 
+&lt;p&gt;Due to the licensing of some dependencies used by AltStore, I have no choice but to distribute AltStore under the &lt;strong&gt;AGPLv3 license&lt;/strong&gt;. That being said, my goal for AltStore is for it to be an open source project &lt;em&gt;anyone&lt;/em&gt; can use without restrictions, so I explicitly give permission for anyone to use, modify, and distribute all &lt;em&gt;my&lt;/em&gt; original code for this project in any form, with or without attribution, without fear of legal consequences (dependencies remain under their original licenses, however).&lt;/p&gt; 
+&lt;h2&gt;Contact Me&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Email: &lt;a href=&quot;mailto:riley@altstore.io&quot;&gt;riley@altstore.io&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Mastodon (Preferred): &lt;a href=&quot;https://mastodon.social/@rileytestut&quot;&gt;@rileytestut@mastodon.social&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Twitter (Less active nowadays): &lt;a href=&quot;https://twitter.com/rileytestut&quot;&gt;@rileytestut&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Questions about AltStore in general? Make sure to read the FAQ at &lt;a href=&quot;https://altstore.io/faq/&quot;&gt;https://altstore.io/faq/&lt;/a&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/fde3ffcbf6b28ce270d0eb72384ed80e3042eb9061109642346a9fedf65f83a7/altstoreio/AltStore" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ChrisMack32/Locus</title>
+      <link>https://github.com/ChrisMack32/Locus</link>
+      <description>&lt;p&gt;Free open-source iPhone location teleport (MIT)&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;Locus&lt;/h1&gt; 
+&lt;p&gt;Free and open-source iPhone location teleport. Tap the map, search a place, or drive a route — Locus injects coordinates through Apple’s &lt;strong&gt;developer location service&lt;/strong&gt; into &lt;code&gt;locationd&lt;/code&gt;, so Maps and other apps see the spoofed GPS (not just a Wi‑Fi lookup that outdoor GPS will overwrite).&lt;/p&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;img src=&quot;https://raw.githubusercontent.com/ChrisMack32/Locus/main/docs/screenshots/map.png&quot; alt=&quot;Locus map with spoof pin&quot; width=&quot;180&quot; /&gt; &lt;img src=&quot;https://raw.githubusercontent.com/ChrisMack32/Locus/main/docs/screenshots/spoofing.png&quot; alt=&quot;Locus spoofing in 3D&quot; width=&quot;180&quot; /&gt; &lt;img src=&quot;https://raw.githubusercontent.com/ChrisMack32/Locus/main/docs/screenshots/joystick.png&quot; alt=&quot;Locus joystick controls&quot; width=&quot;180&quot; /&gt; &lt;img src=&quot;https://raw.githubusercontent.com/ChrisMack32/Locus/main/docs/screenshots/route.png&quot; alt=&quot;Locus route on map&quot; width=&quot;180&quot; /&gt; &lt;/p&gt; 
+&lt;h2&gt;Features&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;One-tap teleport (map pin or place search)&lt;/li&gt; 
+ &lt;li&gt;Live joystick — walk / run / cycle / drive with light speed variation&lt;/li&gt; 
+ &lt;li&gt;Walk/Drive routing on real roads &amp;amp; footpaths (MapKit)&lt;/li&gt; 
+ &lt;li&gt;Draw a path or import / export GPX&lt;/li&gt; 
+ &lt;li&gt;Background keep-alive + live status bar + drop alerts&lt;/li&gt; 
+ &lt;li&gt;Favorites &amp;amp; recents&lt;/li&gt; 
+ &lt;li&gt;First-run setup walkthrough&lt;/li&gt; 
+ &lt;li&gt;Fully on-device — no analytics, nothing uploaded&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Install&lt;/h2&gt; 
+&lt;p&gt;See &lt;a href=&quot;https://raw.githubusercontent.com/ChrisMack32/Locus/main/SETUP.md&quot;&gt;SETUP.md&lt;/a&gt; for full steps. Grab a prebuilt IPA from &lt;a href=&quot;https://github.com/ChrisMack32/Locus/releases&quot;&gt;Releases&lt;/a&gt;, or build from source below.&lt;/p&gt; 
+&lt;p&gt;Bundle ID: &lt;code&gt;com.chrismack.locus&lt;/code&gt;&lt;/p&gt; 
+&lt;h3&gt;LiveContainer&lt;/h3&gt; 
+&lt;p&gt;File pickers often don’t work inside LiveContainer. Use one of these:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Long-press &lt;strong&gt;Locus&lt;/strong&gt; → &lt;strong&gt;Settings&lt;/strong&gt; → enable &lt;strong&gt;Fix File Picker&lt;/strong&gt;, then try Import again.&lt;/li&gt; 
+ &lt;li&gt;Share the pairing file &lt;strong&gt;into LiveContainer → Locus&lt;/strong&gt;.&lt;/li&gt; 
+ &lt;li&gt;Copy the RPPairing plist contents → in Locus use &lt;strong&gt;Paste RPPairing from clipboard&lt;/strong&gt; (setup or Settings).&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h2&gt;How it works&lt;/h2&gt; 
+&lt;p&gt;Locus uses the MIT-licensed &lt;a href=&quot;https://github.com/jkcoxson/idevice&quot;&gt;idevice&lt;/a&gt; FFI to talk to Apple’s DVT location simulation over an on-device developer tunnel (the same class of mechanism Xcode uses).&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;iOS 27:&lt;/strong&gt; Settings → &lt;strong&gt;Pair on this iPhone&lt;/strong&gt; advertises &lt;code&gt;_remotepairing-pairable-host._tcp&lt;/code&gt;. Confirm the 6-digit code under Settings › Privacy &amp;amp; Security › Developer Mode › Pair with Host — no computer.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;iOS 18–26:&lt;/strong&gt; import an &lt;strong&gt;RPPairing&lt;/strong&gt; file once from &lt;a href=&quot;https://github.com/jkcoxson/idevice_pair/releases&quot;&gt;idevice_pair&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;Also install &lt;strong&gt;&lt;a href=&quot;https://apps.apple.com/us/app/localdevvpn/id6755608044&quot;&gt;LocalDevVPN&lt;/a&gt;&lt;/strong&gt; (loopback tunnel, default &lt;code&gt;10.7.0.1&lt;/code&gt;), then sideload Locus.&lt;/p&gt; 
+&lt;p&gt;Start a teleport on Wi‑Fi first; the session can keep working on cellular afterward.&lt;/p&gt; 
+&lt;h3&gt;Pokémon GO &amp;amp; similar games&lt;/h3&gt; 
+&lt;p&gt;Locus spoofs location the same way Xcode’s developer tools do: it tells iOS “you’re here,” and other apps read that from the system. Apps that just trust GPS (Apple Maps, etc.) will follow it.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;Pokémon GO is different.&lt;/strong&gt; It runs its own location checks and often rejects developer / simulated GPS (e.g. “Failed to detect location”). That’s expected with this method, not a Locus bug, and there’s no supported fix for it in this app.&lt;/p&gt; 
+&lt;p&gt;Tools like &lt;strong&gt;iPogo&lt;/strong&gt; (and similar modified clients such as SpooferPro) work differently: they’re a &lt;strong&gt;modified Pokémon GO app&lt;/strong&gt;, not a system-wide location spoof. Features live &lt;em&gt;inside&lt;/em&gt; that altered game client, instead of feeding coordinates through iOS for every app. Locus never patches or replaces Pokémon GO; it only changes what the system reports. So those tools can appear to “work in Pokémon GO” while Locus correctly drives Maps but still gets blocked by Pokémon GO’s checks.&lt;/p&gt; 
+&lt;p&gt;Locus is for system-level teleporting. It isn’t a Pokémon GO client or an anti-cheat bypass.&lt;/p&gt; 
+&lt;h2&gt;Build&lt;/h2&gt; 
+&lt;p&gt;Building from source needs an Apple Developer account (free or paid) for code signing. The published IPA does &lt;strong&gt;not&lt;/strong&gt; — just sideload it.&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Install &lt;a href=&quot;https://github.com/yonaskolb/XcodeGen&quot;&gt;XcodeGen&lt;/a&gt; if needed: &lt;code&gt;brew install xcodegen&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;Set your &lt;strong&gt;Team ID&lt;/strong&gt; in &lt;code&gt;project.yml&lt;/code&gt; (&lt;code&gt;DEVELOPMENT_TEAM&lt;/code&gt;), &lt;em&gt;or&lt;/em&gt; pick your team under Xcode → Signing &amp;amp; Capabilities after generating the project.&lt;/li&gt; 
+ &lt;li&gt;Generate and open:&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;xcodegen generate
+open Locus.xcodeproj
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Or build from the CLI (replace with your Team ID from &lt;a href=&quot;https://developer.apple.com/account&quot;&gt;developer.apple.com/account&lt;/a&gt; → Membership):&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;xcodegen generate
+xcodebuild -project Locus.xcodeproj -scheme Locus -configuration Release \
+  -destination &#39;generic/platform=iOS&#39; DEVELOPMENT_TEAM=YOUR_TEAM_ID build
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;License&lt;/h2&gt; 
+&lt;p&gt;MIT. &lt;code&gt;Vendor/idevice&lt;/code&gt; contains the idevice FFI (MIT). Locus is an independent open-source project and is not affiliated with Mirage / Wapixel.&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c84f412b2c42d6da35d11a2a0aad99b6583640e833811667f190d4604bfba025/ChrisMack32/Locus" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>sw33tLie/macshot</title>
+      <link>https://github.com/sw33tLie/macshot</link>
+      <description>&lt;p&gt;Feature-packed native macOS screenshot &amp; recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://macshot.io&quot;&gt;https://macshot.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;macshot&lt;/h1&gt; 
+&lt;div class=&quot;markdown-alert markdown-alert-important&quot;&gt;
+ &lt;p class=&quot;markdown-alert-title&quot;&gt;
+  &lt;svg class=&quot;octicon octicon-report mr-2&quot; viewbox=&quot;0 0 16 16&quot; version=&quot;1.1&quot; width=&quot;16&quot; height=&quot;16&quot; aria-hidden=&quot;true&quot;&gt;
+   &lt;path d=&quot;M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v9.5A1.75 1.75 0 0 1 14.25 13H8.06l-2.573 2.573A1.458 1.458 0 0 1 3 14.543V13H1.75A1.75 1.75 0 0 1 0 11.25Zm1.75-.25a.25.25 0 0 0-.25.25v9.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h6.5a.25.25 0 0 0 .25-.25v-9.5a.25.25 0 0 0-.25-.25Zm7 2.25v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 9a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z&quot;&gt;&lt;/path&gt;
+  &lt;/svg&gt;Important&lt;/p&gt;
+ &lt;p&gt;&lt;strong&gt;Updating to 4.4.0 from 4.3.x or earlier?&lt;/strong&gt; macshot&#39;s developer signature changed in 4.4.0, so macOS may require you to grant permissions again. If Screen Recording looks enabled but capture fails, remove macshot with the minus button (−) in System Settings, then add it back from Applications with the plus button (+). Re-enable Accessibility or Input Monitoring if prompted. Your settings, history and recordings are preserved. If you already restored permissions on a 4.4.0 beta (beta.3 or later), you don&#39;t need to do this again.&lt;/p&gt; 
+ &lt;p&gt;If adding macshot back does not fix it, run the following command in Terminal, then relaunch macshot and grant the permissions again. This fully resets macOS permissions for macshot and will resolve the issue:&lt;/p&gt; 
+ &lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;tccutil reset All com.sw33tlie.macshot.macshot
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;/div&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;img src=&quot;https://raw.githubusercontent.com/sw33tLie/macshot/main/assets/logo.svg?sanitize=true&quot; alt=&quot;macshot logo&quot; width=&quot;200&quot; /&gt; &lt;/p&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;b&gt;The most feature-rich open-source screenshot tool on macOS.&lt;/b&gt;&lt;br /&gt; &lt;br /&gt; 19+ annotation tools, screen recording with a full video editor, OCR + translation,&lt;br /&gt; auto-redact PII, scroll capture, beautify — all native, all free. &lt;/p&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;a href=&quot;https://github.com/sw33tLie/macshot/releases/latest&quot;&gt;Download&lt;/a&gt; · &lt;a href=&quot;https://github.com/sw33tLie/macshot/raw/main/CHANGELOG.md&quot;&gt;Changelog&lt;/a&gt; · &lt;a href=&quot;https://github.com/sw33tLie/macshot/raw/main/PRIVACY.md&quot;&gt;Privacy&lt;/a&gt; · &lt;a href=&quot;https://github.com/sw33tLie/macshot/raw/main/SECURITY.md&quot;&gt;Security&lt;/a&gt; &lt;/p&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;img src=&quot;https://raw.githubusercontent.com/sw33tLie/macshot/main/assets/preview.png&quot; alt=&quot;macshot demo&quot; width=&quot;700&quot; /&gt; &lt;/p&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;img src=&quot;https://raw.githubusercontent.com/sw33tLie/macshot/main/assets/preview-studio.png&quot; alt=&quot;macshot Studio video editor — background, pointer, zoom, keystrokes, camera and captions, with a timeline for zooms, cuts and titles&quot; width=&quot;700&quot; /&gt; &lt;/p&gt; 
+&lt;hr /&gt; 
+&lt;h3&gt;Why macshot?&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Capture &amp;amp; annotate in one flow&lt;/strong&gt; — select a region, draw arrows/text/shapes/blur, copy to clipboard. One hotkey, zero friction.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Screen recording with built-in editor&lt;/strong&gt; — record any area or full screen as MP4/GIF with system audio + microphone. Audio merge dialog with per-track volume control. Trim and export without leaving the app.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Scroll capture&lt;/strong&gt; — select a region and scroll. macshot stitches it into one seamless tall (or wide) image automatically.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Upload anywhere&lt;/strong&gt; — one-click upload to Google Drive, imgbb, or any S3-compatible service (Cloudflare R2, AWS S3, MinIO, etc.). Link copied to clipboard instantly.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Lightweight &amp;amp; native&lt;/strong&gt; — lives in your menu bar. Built with Swift and AppKit, not a web browser in disguise.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;40 languages&lt;/strong&gt; — English, 中文, 日本語, 한국어, Deutsch, Français, Español, Italiano, Português, العربية, हिन्दी, and 29 more. Auto-detects your system language.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;hr /&gt; 
+&lt;h2&gt;Install&lt;/h2&gt; 
+&lt;p&gt;&lt;strong&gt;Homebrew:&lt;/strong&gt;&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;brew install --cask macshot
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;For &lt;a href=&quot;https://formulae.brew.sh/cask/macshot-offline&quot;&gt;macshot Offline&lt;/a&gt;, which omits upload and cloud storage integrations, use the following command instead. Offline has its own update feed.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;brew install --cask macshot-offline
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;&lt;strong&gt;Manual:&lt;/strong&gt; Download the latest &lt;code&gt;.dmg&lt;/code&gt; from &lt;a href=&quot;https://github.com/sw33tLie/macshot/releases&quot;&gt;Releases&lt;/a&gt;, open it, drag to &lt;code&gt;/Applications&lt;/code&gt;.&lt;/p&gt; 
+&lt;hr /&gt; 
+&lt;h2&gt;Quick Start&lt;/h2&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Launch macshot — it appears in your menu bar&lt;/li&gt; 
+ &lt;li&gt;Press &lt;code&gt;Cmd+Shift+X&lt;/code&gt; to capture&lt;/li&gt; 
+ &lt;li&gt;Drag to select, annotate with the toolbar, press &lt;code&gt;Cmd+C&lt;/code&gt; to copy&lt;/li&gt; 
+ &lt;li&gt;Press &lt;code&gt;Esc&lt;/code&gt; to cancel&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;hr /&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;&lt;b&gt;All Features&lt;/b&gt;&lt;/summary&gt; 
+ &lt;h3&gt;Capture&lt;/h3&gt; 
+ &lt;ul&gt; 
+  &lt;li&gt;&lt;strong&gt;Instant capture&lt;/strong&gt; — global hotkey freezes your screen, select any region&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Window snap&lt;/strong&gt; — hover over a window and click to capture it exactly; &lt;code&gt;Tab&lt;/code&gt; toggles snap, &lt;code&gt;F&lt;/code&gt; for full screen&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Resolution &amp;amp; aspect presets&lt;/strong&gt; — set an exact pixel size or lock an aspect ratio (1:1, 4:3, 16:9, 9:16, …) before or after selecting; editable width/height fields&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Boundary snap&lt;/strong&gt; — selection edges snap to strong color edges (UI lines, window borders) while dragging or resizing; hold &lt;code&gt;Option&lt;/code&gt; to bypass&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Scroll capture&lt;/strong&gt; — start scrolling vertically or horizontally to choose the direction. Auto Scroll moves down by default. Scroll sideways first to have it move right. A live preview appears beside the capture region.&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Capture delay&lt;/strong&gt; — 3/5/10/30 second countdown before capture, set via menu bar. Escape to cancel.&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Multi-monitor&lt;/strong&gt; — captures all screens simultaneously; drag a selection across screens for a stitched image&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Quick save&lt;/strong&gt; — &lt;code&gt;Cmd+Shift+S&lt;/code&gt; to select and save/copy instantly without annotation. Enter key also saves/copies based on preference.&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Quick OCR&lt;/strong&gt; — &lt;code&gt;Cmd+Shift+T&lt;/code&gt; to select and extract text instantly&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Move mode (optional)&lt;/strong&gt; — turn on &lt;strong&gt;Settings → General → Start captures in move mode&lt;/strong&gt; and dragging inside a new selection repositions it until you pick an annotation tool; Space and the Move Selection button move the area at any time&lt;/li&gt; 
+ &lt;/ul&gt; 
+ &lt;h3&gt;Annotation Tools&lt;/h3&gt; 
+ &lt;ul&gt; 
+  &lt;li&gt;&lt;strong&gt;Arrow&lt;/strong&gt; — 5 styles: single, thick/banner, double, open, tail; flip direction toggle; right-click to add anchor points for complex curves&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Shapes&lt;/strong&gt; — rectangle and ellipse with 3 fill modes (stroke, stroke+fill, fill), corner radius slider&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Text&lt;/strong&gt; — rich formatting (bold/italic/underline/strikethrough), resizable text box, left/center/right alignment, background fill &amp;amp; outline colors, click to re-edit&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Pencil &amp;amp; Marker&lt;/strong&gt; — freeform drawing with optional smoothing; smart marker mode snaps to text lines via OCR&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Numbered markers&lt;/strong&gt; — auto-incrementing (1/I/A/a formats), with optional pointer cone&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Stamp / Emoji&lt;/strong&gt; — 21 quick emojis, 100+ in categorized picker, or load any image&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Censor (Pixelate / Blur / Solid / Erase)&lt;/strong&gt; — unified redaction tool with 4 modes: pixelate, Gaussian blur, solid color fill, or smart erase that samples surrounding colors for invisible content removal. Auto-redact PII (emails, phones, credit cards, SSNs, API keys), auto-detect faces and people, or draw in &quot;Text Only&quot; mode to censor just the text in a region&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Measure&lt;/strong&gt; — pixel ruler with px/pt toggle; hold &lt;code&gt;1&lt;/code&gt; or &lt;code&gt;2&lt;/code&gt; for auto-measure&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Loupe&lt;/strong&gt; — 2x magnifier&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Highlight (spotlight)&lt;/strong&gt; — drag a region to keep it bright while dimming the rest; adjustable dim strength and solid/dashed border&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Color sampler&lt;/strong&gt; — eyedropper to pick any color; right-click to copy hex; auto-saves to custom palette slots&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Space to reposition&lt;/strong&gt; — hold Space while drawing to move the shape without changing its size&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Rotation&lt;/strong&gt; — rotate shapes via handle, Shift for 90° snaps&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Click-to-select&lt;/strong&gt; — click any annotation to select it, then edit properties (stroke, style, fill), drag to move, resize via handles, rotate, or delete — all without switching tools&lt;/li&gt; 
+ &lt;/ul&gt; 
+ &lt;h3&gt;Screen Recording&lt;/h3&gt; 
+ &lt;ul&gt; 
+  &lt;li&gt;&lt;strong&gt;MP4 (H.264)&lt;/strong&gt; up to 120fps or &lt;strong&gt;GIF&lt;/strong&gt; (5/10/15fps)&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;System audio capture&lt;/strong&gt; — toggle on/off, excludes macshot&#39;s own sounds&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Microphone recording&lt;/strong&gt; — record voice narration alongside screen capture (permission requested on first use)&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Mouse click highlights&lt;/strong&gt; — visual ripple on clicks during recording&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Selection border&lt;/strong&gt; — visible capture region outline during recording&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Menu bar stop button&lt;/strong&gt; — stop recording from the menu bar icon (appears even if icon is hidden)&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Quick settings popover&lt;/strong&gt; — change format, FPS, and post-recording action on the fly without opening Preferences&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Video editor&lt;/strong&gt; — trim timeline, mute/strip audio, play/pause, save (with Save As), upload, reveal in Finder&lt;/li&gt; 
+ &lt;/ul&gt; 
+ &lt;h3&gt;Output &amp;amp; Upload&lt;/h3&gt; 
+ &lt;ul&gt; 
+  &lt;li&gt;&lt;strong&gt;Formats&lt;/strong&gt; — PNG, JPEG, HEIC, WebP, AVIF with quality slider&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Google Drive&lt;/strong&gt; — sign in once, uploads to a private folder (defaults to &quot;macshot&quot;, configurable in Settings)&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;imgbb&lt;/strong&gt; — anonymous image hosting with shareable links&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;S3-compatible&lt;/strong&gt; — upload to Cloudflare R2, AWS S3, MinIO, DigitalOcean Spaces, Backblaze B2, etc.&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Retina downscale&lt;/strong&gt; — optional 1x export for smaller files&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;sRGB color profile&lt;/strong&gt; — optional embedding for cross-display consistency&lt;/li&gt; 
+ &lt;/ul&gt; 
+ &lt;h3&gt;Editor Window&lt;/h3&gt; 
+ &lt;ul&gt; 
+  &lt;li&gt;Standalone resizable window with full annotation tools, beautify preview&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Add Capture&lt;/strong&gt; — capture additional screen regions and compose them into a single image, drag to reposition&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Paste image&lt;/strong&gt; — &lt;code&gt;Cmd+V&lt;/code&gt; drops a clipboard image into the canvas as a draggable layer&lt;/li&gt; 
+  &lt;li&gt;Crop (with rule-of-thirds grid), flip H/V, zoom 0.1x–8x&lt;/li&gt; 
+  &lt;li&gt;Top bar with pixel dimensions, zoom dropdown (presets, fit canvas, zoom in/out)&lt;/li&gt; 
+ &lt;/ul&gt; 
+ &lt;h3&gt;Beautify&lt;/h3&gt; 
+ &lt;ul&gt; 
+  &lt;li&gt;macOS window frame with traffic lights, shadow, and gradient background&lt;/li&gt; 
+  &lt;li&gt;30 gradient styles including 7 mesh gradients (macOS 15+), adjustable padding/corner radius/shadow&lt;/li&gt; 
+ &lt;/ul&gt; 
+ &lt;h3&gt;Image Effects (Adjust)&lt;/h3&gt; 
+ &lt;ul&gt; 
+  &lt;li&gt;Non-destructive CIFilter adjustments: Brightness, Contrast, Saturation, Sharpness&lt;/li&gt; 
+  &lt;li&gt;8 presets: Noir, Mono, Sepia, Chrome, Fade, Instant, Vivid&lt;/li&gt; 
+  &lt;li&gt;Works independently or combined with Beautify&lt;/li&gt; 
+  &lt;li&gt;Live preview in the overlay&lt;/li&gt; 
+ &lt;/ul&gt; 
+ &lt;h3&gt;Other&lt;/h3&gt; 
+ &lt;ul&gt; 
+  &lt;li&gt;&lt;strong&gt;OCR &amp;amp; QR&lt;/strong&gt; — extract text with Apple Vision (auto-detects all languages on macOS 13+), auto-copy to clipboard, translate to 30+ languages, Google AI Search; also reads QR codes with open/copy/scan actions&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Invert colors&lt;/strong&gt; — one-click color inversion, apply twice to revert&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Background removal&lt;/strong&gt; — Apple Vision foreground mask (macOS 14+)&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Pin to screen&lt;/strong&gt; — floating always-on-top window&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Floating thumbnail&lt;/strong&gt; — auto-dismiss preview with Copy/Save/Pin/Edit/Upload&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Screenshot history with editable annotations&lt;/strong&gt; — menu bar submenu + drop-down history panel (&lt;code&gt;Cmd+Shift+H&lt;/code&gt;). Re-open any capture in the editor with live annotations preserved — edit, then press Done to save back. Drag-and-drop, Quick Look, and right-click actions&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;QR &amp;amp; barcode detection&lt;/strong&gt; — inline Open/Copy actions&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Snap alignment guides&lt;/strong&gt; — annotations snap to midlines and edges&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Liquid Glass theme&lt;/strong&gt; (macOS 26 Tahoe) — render toolbars, popovers, and HUDs as Apple&#39;s translucent Liquid Glass material&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Custom menu bar icon&lt;/strong&gt; — use the default, a built-in preset, or any SF Symbol&lt;/li&gt; 
+  &lt;li&gt;&lt;strong&gt;Auto-updates&lt;/strong&gt; via Sparkle&lt;/li&gt; 
+ &lt;/ul&gt; 
+&lt;/details&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;&lt;b&gt;Keyboard Shortcuts&lt;/b&gt;&lt;/summary&gt; 
+ &lt;p&gt;&lt;strong&gt;Global hotkeys&lt;/strong&gt; (configurable in Preferences)&lt;/p&gt; 
+ &lt;table&gt; 
+  &lt;thead&gt; 
+   &lt;tr&gt; 
+    &lt;th&gt;Shortcut&lt;/th&gt; 
+    &lt;th&gt;Action&lt;/th&gt; 
+   &lt;/tr&gt; 
+  &lt;/thead&gt; 
+  &lt;tbody&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;Cmd+Shift+X&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Capture Area&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;Cmd+Shift+F&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Capture Full Screen&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;Cmd+Shift+S&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Quick Capture (instant save)&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;Cmd+Shift+T&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Capture OCR (instant text extraction)&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;Cmd+Shift+R&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Record Area&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;Cmd+Shift+H&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Show History Panel&lt;/td&gt; 
+   &lt;/tr&gt; 
+  &lt;/tbody&gt; 
+ &lt;/table&gt; 
+ &lt;p&gt;&lt;strong&gt;General&lt;/strong&gt; (during capture)&lt;/p&gt; 
+ &lt;table&gt; 
+  &lt;thead&gt; 
+   &lt;tr&gt; 
+    &lt;th&gt;Shortcut&lt;/th&gt; 
+    &lt;th&gt;Action&lt;/th&gt; 
+   &lt;/tr&gt; 
+  &lt;/thead&gt; 
+  &lt;tbody&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;Enter&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Confirm (save or copy based on preference)&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;Cmd+C&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Copy to clipboard&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;Cmd+S&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Save to file&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;Cmd+Z&lt;/code&gt; / &lt;code&gt;Cmd+Shift+Z&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Undo / Redo&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;Cmd+0&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Reset zoom to 1x&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;Esc&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Cancel / close popover&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;Delete&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Remove selected annotation&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;Tab&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Toggle window snap mode&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;F&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Capture full screen (snap mode)&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;Shift&lt;/code&gt; (while drawing)&lt;/td&gt; 
+    &lt;td&gt;Constrain to straight lines / perfect shapes&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;Space&lt;/code&gt; (while drawing)&lt;/td&gt; 
+    &lt;td&gt;Reposition shape without changing size&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;Right-click&lt;/code&gt; on line/arrow&lt;/td&gt; 
+    &lt;td&gt;Add anchor point for multi-point curves&lt;/td&gt; 
+   &lt;/tr&gt; 
+  &lt;/tbody&gt; 
+ &lt;/table&gt; 
+ &lt;p&gt;&lt;strong&gt;Tool shortcuts&lt;/strong&gt; (active after selecting a region — customizable in Preferences &amp;gt; Shortcuts)&lt;/p&gt; 
+ &lt;table&gt; 
+  &lt;thead&gt; 
+   &lt;tr&gt; 
+    &lt;th&gt;Key&lt;/th&gt; 
+    &lt;th&gt;Tool&lt;/th&gt; 
+   &lt;/tr&gt; 
+  &lt;/thead&gt; 
+  &lt;tbody&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;A&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Arrow&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;L&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Line&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;P&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Pencil&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;M&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Marker&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;R&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Rectangle&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;O&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Ellipse&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;T&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Text&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;N&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Number&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;B&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Censor (Pixelate/Blur)&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;H&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Highlight (spotlight)&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;I&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Color Sampler&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;G&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Stamp / Emoji&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;S&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Select &amp;amp; Edit&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;code&gt;E&lt;/code&gt;&lt;/td&gt; 
+    &lt;td&gt;Open in Editor&lt;/td&gt; 
+   &lt;/tr&gt; 
+  &lt;/tbody&gt; 
+ &lt;/table&gt; 
+&lt;/details&gt; 
+&lt;hr /&gt; 
+&lt;h2&gt;Permissions&lt;/h2&gt; 
+&lt;p&gt;macshot requires &lt;strong&gt;Screen Recording&lt;/strong&gt; permission. On first launch, click &lt;strong&gt;Open Screen Recording Settings&lt;/strong&gt; in macshot and enable it in System Settings. If macOS asks, choose &lt;strong&gt;Quit &amp;amp; Reopen&lt;/strong&gt; before trying to capture again.&lt;/p&gt; 
+&lt;p&gt;If captures stop working after an update even though macshot is switched on, macshot shows a &lt;strong&gt;Turn Screen Recording back on&lt;/strong&gt; window: remove macshot from the list and add it again. If that doesn&#39;t help, run the Terminal command shown in that window, which resets macshot&#39;s privacy entries, and restart macshot.&lt;/p&gt; 
+&lt;hr /&gt; 
+&lt;h2&gt;Donations&lt;/h2&gt; 
+&lt;p&gt;Thanks for thinking about it, but macshot doesn&#39;t take donations. I make this in my free time and I&#39;m happy to keep it that way, so there&#39;s no &quot;buy me a coffee&quot; or sponsorship link.&lt;/p&gt; 
+&lt;p&gt;If you&#39;d like to help out, starring the repo, reporting bugs, or contributing is more than enough. Thank you! 🙏&lt;/p&gt; 
+&lt;hr /&gt; 
+&lt;h2&gt;Requirements&lt;/h2&gt; 
+&lt;p&gt;macOS 12.3 (Monterey) or later.&lt;/p&gt; 
+&lt;h2&gt;License&lt;/h2&gt; 
+&lt;p&gt;&lt;a href=&quot;https://raw.githubusercontent.com/sw33tLie/macshot/main/LICENSE&quot;&gt;GPLv3&lt;/a&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2640081c1d77c1d11d304e27786f23cc2b883f784d4e83b267a439266b359b81/sw33tLie/macshot" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>p0deje/Maccy</title>
+      <link>https://github.com/p0deje/Maccy</link>
+      <description>&lt;p&gt;Lightweight clipboard manager for macOS&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://maccy.app&quot;&gt;https://maccy.app&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;div class=&quot;markdown-alert markdown-alert-warning&quot;&gt;
+ &lt;p class=&quot;markdown-alert-title&quot;&gt;
+  &lt;svg class=&quot;octicon octicon-alert mr-2&quot; viewbox=&quot;0 0 16 16&quot; version=&quot;1.1&quot; width=&quot;16&quot; height=&quot;16&quot; aria-hidden=&quot;true&quot;&gt;
+   &lt;path d=&quot;M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z&quot;&gt;&lt;/path&gt;
+  &lt;/svg&gt;Warning&lt;/p&gt;
+ &lt;p&gt;&lt;strong&gt;Beware of fake websites impersonating Maccy.&lt;/strong&gt; Malicious sites (such as &lt;code&gt;maccyapp.net&lt;/code&gt; and &lt;code&gt;maccyapp.com&lt;/code&gt;) distribute malware disguised as Maccy. &lt;a href=&quot;https://maccy.app&quot;&gt;&lt;strong&gt;maccy.app&lt;/strong&gt;&lt;/a&gt; is the &lt;strong&gt;only&lt;/strong&gt; official website.&lt;/p&gt; 
+&lt;/div&gt; 
+&lt;img width=&quot;128px&quot; src=&quot;https://maccy.app/img/maccy/Logo.png&quot; alt=&quot;Logo&quot; /&gt; 
+&lt;h1&gt;&lt;a href=&quot;https://maccy.app&quot;&gt;Maccy&lt;/a&gt;&lt;/h1&gt; 
+&lt;p&gt;English | &lt;a href=&quot;https://raw.githubusercontent.com/p0deje/Maccy/master/README.zh-CN.md&quot;&gt;简体中文&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/p0deje/Maccy/releases/latest&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/downloads/p0deje/Maccy/total.svg?sanitize=true&quot; alt=&quot;Downloads&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://app.bitrise.io/app/716921b669780314&quot;&gt;&lt;img src=&quot;https://img.shields.io/bitrise/716921b669780314/master?token=3pMiCb5dpFzlO-7jTYtO3Q&quot; alt=&quot;Build Status&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;Maccy is a lightweight clipboard manager for macOS. It keeps the history of what you copy and lets you quickly navigate, search, and use previous clipboard contents.&lt;/p&gt; 
+&lt;p&gt;Maccy works on macOS Sonoma 14 or higher.&lt;/p&gt; 
+&lt;p&gt;Looking for a Linux version? Try &lt;a href=&quot;https://github.com/mlkonrad/laccy&quot;&gt;Laccy&lt;/a&gt;, a clipboard manager for GNOME, Sway, Hyprland and Niri.&lt;/p&gt; 
+&lt;!-- vim-markdown-toc GFM --&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/p0deje/Maccy/master/#features&quot;&gt;Features&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/p0deje/Maccy/master/#install&quot;&gt;Install&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/p0deje/Maccy/master/#usage&quot;&gt;Usage&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/p0deje/Maccy/master/#advanced&quot;&gt;Advanced&lt;/a&gt; 
+  &lt;ul&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/p0deje/Maccy/master/#ignore-copied-items&quot;&gt;Ignore Copied Items&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/p0deje/Maccy/master/#ignore-custom-copy-types&quot;&gt;Ignore Custom Copy Types&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/p0deje/Maccy/master/#speed-up-clipboard-check-interval&quot;&gt;Speed up Clipboard Check Interval&lt;/a&gt;&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/p0deje/Maccy/master/#faq&quot;&gt;FAQ&lt;/a&gt; 
+  &lt;ul&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/p0deje/Maccy/master/#why-doesnt-it-paste-when-i-select-an-item-in-history&quot;&gt;Why doesn&#39;t it paste when I select an item in history?&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/p0deje/Maccy/master/#when-assigning-a-hotkey-to-open-maccy-it-says-that-this-hotkey-is-already-used-in-some-system-setting&quot;&gt;When assigning a hotkey to open Maccy, it says that this hotkey is already used in some system setting.&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/p0deje/Maccy/master/#how-to-restore-hidden-footer&quot;&gt;How to restore hidden footer?&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/p0deje/Maccy/master/#how-to-ignore-copies-from-universal-clipboard&quot;&gt;How to ignore copies from Universal Clipboard?&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/p0deje/Maccy/master/#my-keyboard-shortcut-stopped-working-in-password-fields-how-do-i-fix-this&quot;&gt;My keyboard shortcut stopped working in password fields. How do I fix this?&lt;/a&gt;&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/p0deje/Maccy/master/#translations&quot;&gt;Translations&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/p0deje/Maccy/master/#motivation&quot;&gt;Motivation&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/p0deje/Maccy/master/#license&quot;&gt;License&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;!-- vim-markdown-toc --&gt; 
+&lt;h2&gt;Features&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Lightweight and fast&lt;/li&gt; 
+ &lt;li&gt;Keyboard-first&lt;/li&gt; 
+ &lt;li&gt;Secure and private&lt;/li&gt; 
+ &lt;li&gt;Native UI&lt;/li&gt; 
+ &lt;li&gt;Open source and free&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Install&lt;/h2&gt; 
+&lt;p&gt;Download the latest version from the &lt;a href=&quot;https://github.com/p0deje/Maccy/releases/latest&quot;&gt;releases&lt;/a&gt; page, or use &lt;a href=&quot;https://brew.sh/&quot;&gt;Homebrew&lt;/a&gt;:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;brew install maccy
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;Usage&lt;/h2&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;&lt;kbd&gt;SHIFT (⇧)&lt;/kbd&gt; + &lt;kbd&gt;COMMAND (⌘)&lt;/kbd&gt; + &lt;kbd&gt;C&lt;/kbd&gt; to popup Maccy or click on its icon in the menu bar.&lt;/li&gt; 
+ &lt;li&gt;Type what you want to find.&lt;/li&gt; 
+ &lt;li&gt;To select the history item you wish to copy, press &lt;kbd&gt;ENTER&lt;/kbd&gt;, or click the item, or use &lt;kbd&gt;COMMAND (⌘)&lt;/kbd&gt; + &lt;code&gt;n&lt;/code&gt; shortcut.&lt;/li&gt; 
+ &lt;li&gt;To choose the history item and paste, press &lt;kbd&gt;OPTION (⌥)&lt;/kbd&gt; + &lt;kbd&gt;ENTER&lt;/kbd&gt;, or &lt;kbd&gt;OPTION (⌥)&lt;/kbd&gt; + &lt;kbd&gt;CLICK&lt;/kbd&gt; the item, or use &lt;kbd&gt;OPTION (⌥)&lt;/kbd&gt; + &lt;code&gt;n&lt;/code&gt; shortcut.&lt;/li&gt; 
+ &lt;li&gt;To choose the history item and paste without formatting, press &lt;kbd&gt;OPTION (⌥)&lt;/kbd&gt; + &lt;kbd&gt;SHIFT (⇧)&lt;/kbd&gt; + &lt;kbd&gt;ENTER&lt;/kbd&gt;, or &lt;kbd&gt;OPTION (⌥)&lt;/kbd&gt; + &lt;kbd&gt;SHIFT (⇧)&lt;/kbd&gt; + &lt;kbd&gt;CLICK&lt;/kbd&gt; the item, or use &lt;kbd&gt;OPTION (⌥)&lt;/kbd&gt; + &lt;kbd&gt;SHIFT (⇧)&lt;/kbd&gt; + &lt;code&gt;n&lt;/code&gt; shortcut.&lt;/li&gt; 
+ &lt;li&gt;To delete the history item, press &lt;kbd&gt;OPTION (⌥)&lt;/kbd&gt; + &lt;kbd&gt;DELETE (⌫)&lt;/kbd&gt;.&lt;/li&gt; 
+ &lt;li&gt;To see the full text of the history item, wait a couple of seconds for tooltip.&lt;/li&gt; 
+ &lt;li&gt;To pin the history item so that it remains on top of the list, press &lt;kbd&gt;OPTION (⌥)&lt;/kbd&gt; + &lt;kbd&gt;P&lt;/kbd&gt;. The item will be moved to the top with a random but permanent keyboard shortcut. To unpin it, press &lt;kbd&gt;OPTION (⌥)&lt;/kbd&gt; + &lt;kbd&gt;P&lt;/kbd&gt; again.&lt;/li&gt; 
+ &lt;li&gt;To clear all unpinned items, select &lt;em&gt;Clear&lt;/em&gt; in the menu, or press &lt;kbd&gt;OPTION (⌥)&lt;/kbd&gt; + &lt;kbd&gt;COMMAND (⌘)&lt;/kbd&gt; + &lt;kbd&gt;DELETE (⌫)&lt;/kbd&gt;. To clear all items including pinned, select &lt;em&gt;Clear&lt;/em&gt; in the menu with &lt;kbd&gt;OPTION (⌥)&lt;/kbd&gt; pressed, or press &lt;kbd&gt;SHIFT (⇧)&lt;/kbd&gt; + &lt;kbd&gt;OPTION (⌥)&lt;/kbd&gt; + &lt;kbd&gt;COMMAND (⌘)&lt;/kbd&gt; + &lt;kbd&gt;DELETE (⌫)&lt;/kbd&gt;.&lt;/li&gt; 
+ &lt;li&gt;To disable Maccy and ignore new copies, click on the menu icon with &lt;kbd&gt;OPTION (⌥)&lt;/kbd&gt; pressed.&lt;/li&gt; 
+ &lt;li&gt;To ignore only the next copy, click on the menu icon with &lt;kbd&gt;OPTION (⌥)&lt;/kbd&gt; + &lt;kbd&gt;SHIFT (⇧)&lt;/kbd&gt; pressed.&lt;/li&gt; 
+ &lt;li&gt;To customize the behavior, check &quot;Preferences…&quot; window, or press &lt;kbd&gt;COMMAND (⌘)&lt;/kbd&gt; + &lt;kbd&gt;,&lt;/kbd&gt;.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h2&gt;Advanced&lt;/h2&gt; 
+&lt;h3&gt;Ignore Copied Items&lt;/h3&gt; 
+&lt;p&gt;You can tell Maccy to ignore all copied items:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;defaults write org.p0deje.Maccy ignoreEvents true # default is false
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;This is useful if you have some workflow for copying sensitive data. You can set &lt;code&gt;ignoreEvents&lt;/code&gt; to true, copy the data and set &lt;code&gt;ignoreEvents&lt;/code&gt; back to false.&lt;/p&gt; 
+&lt;p&gt;You can also click the menu icon with &lt;kbd&gt;OPTION (⌥)&lt;/kbd&gt; pressed. To ignore only the next copy, click with &lt;kbd&gt;OPTION (⌥)&lt;/kbd&gt; + &lt;kbd&gt;SHIFT (⇧)&lt;/kbd&gt; pressed.&lt;/p&gt; 
+&lt;h3&gt;Ignore Custom Copy Types&lt;/h3&gt; 
+&lt;p&gt;By default Maccy will ignore certain copy types that are considered to be confidential or temporary. The default list always include the following types:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;code&gt;org.nspasteboard.TransientType&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;org.nspasteboard.ConcealedType&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;org.nspasteboard.AutoGeneratedType&lt;/code&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Also, default configuration includes the following types but they can be removed or overwritten:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;code&gt;com.agilebits.onepassword&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;com.typeit4me.clipping&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;de.petermaurer.TransientPasteboardType&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;Pasteboard generator type&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;net.antelle.keeweb&lt;/code&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;You can add additional custom types using settings. To find what custom types are used by an application, you can use free application &lt;a href=&quot;https://github.com/sindresorhus/Pasteboard-Viewer&quot;&gt;Pasteboard-Viewer&lt;/a&gt;. Simply download the application, open it, copy something from the application you want to ignore and look for any custom types in the left sidebar. &lt;a href=&quot;https://github.com/p0deje/Maccy/issues/125&quot;&gt;Here is an example of using this approach to ignore Adobe InDesign&lt;/a&gt;.&lt;/p&gt; 
+&lt;h3&gt;Speed up Clipboard Check Interval&lt;/h3&gt; 
+&lt;p&gt;By default, Maccy checks clipboard every 500 ms, which should be enough for most users. If you want to speed it up, you can change it with &lt;code&gt;defaults&lt;/code&gt;:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;defaults write org.p0deje.Maccy clipboardCheckInterval 0.1 # 100 ms
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;FAQ&lt;/h2&gt; 
+&lt;h3&gt;Why doesn&#39;t it paste when I select an item in history?&lt;/h3&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Make sure you have &quot;Paste automatically&quot; enabled in Preferences.&lt;/li&gt; 
+ &lt;li&gt;Make sure &quot;Maccy&quot; is added to System Settings -&amp;gt; Privacy &amp;amp; Security -&amp;gt; Accessibility.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h3&gt;When assigning a hotkey to open Maccy, it says that this hotkey is already used in some system setting.&lt;/h3&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Open System settings -&amp;gt; Keyboard -&amp;gt; Keyboard Shortcuts.&lt;/li&gt; 
+ &lt;li&gt;Find where that hotkey is used. For example, &quot;Convert text to simplified Chinese&quot; is under Services -&amp;gt; Text.&lt;/li&gt; 
+ &lt;li&gt;Disable that hotkey or remove assigned combination (&lt;a href=&quot;https://github.com/p0deje/Maccy/assets/576152/446719e6-c3e5-4eb0-95fb-5a811066487f&quot;&gt;screenshot&lt;/a&gt;).&lt;/li&gt; 
+ &lt;li&gt;Restart Maccy.&lt;/li&gt; 
+ &lt;li&gt;Assign hotkey in Maccy settings.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h3&gt;How to restore hidden footer?&lt;/h3&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Open Maccy window.&lt;/li&gt; 
+ &lt;li&gt;Press &lt;kbd&gt;COMMAND (⌘)&lt;/kbd&gt; + &lt;kbd&gt;,&lt;/kbd&gt; to open preferences.&lt;/li&gt; 
+ &lt;li&gt;Enable footer in Appearance section.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;p&gt;If for some reason it doesn&#39;t work, run the following command in Terminal.app:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;defaults write org.p0deje.Maccy showFooter 1
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h3&gt;How to ignore copies from &lt;a href=&quot;https://support.apple.com/en-us/102430&quot;&gt;Universal Clipboard&lt;/a&gt;?&lt;/h3&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Open Preferences -&amp;gt; Ignore -&amp;gt; Pasteboard Types.&lt;/li&gt; 
+ &lt;li&gt;Add &lt;code&gt;com.apple.is-remote-clipboard&lt;/code&gt;.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h3&gt;My keyboard shortcut stopped working in password fields. How do I fix this?&lt;/h3&gt; 
+&lt;p&gt;If your shortcut produces a character (like &lt;code&gt;Option+C&lt;/code&gt; → &quot;ç&quot;), macOS security may block it in password fields. Use &lt;a href=&quot;https://karabiner-elements.pqrs.org/&quot;&gt;Karabiner-Elements&lt;/a&gt; to remap your shortcut to a different combination like &lt;code&gt;Cmd+Shift+C&lt;/code&gt;. &lt;a href=&quot;https://raw.githubusercontent.com/p0deje/Maccy/master/docs/keyboard-shortcut-password-fields.md&quot;&gt;See detailed solution&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Translations&lt;/h2&gt; 
+&lt;p&gt;The translations are hosted in &lt;a href=&quot;https://hosted.weblate.org/engage/maccy/&quot;&gt;Weblate&lt;/a&gt;. You can use it to suggest changes in translations and localize the application to a new language.&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://hosted.weblate.org/engage/maccy/&quot;&gt;&lt;img src=&quot;https://hosted.weblate.org/widget/maccy/multi-auto.svg?sanitize=true&quot; alt=&quot;Translation status&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;h2&gt;Motivation&lt;/h2&gt; 
+&lt;p&gt;There are dozens of similar applications out there, so why build another? Over the past years since I moved from Linux to macOS, I struggled to find a clipboard manager that is as free and simple as &lt;a href=&quot;http://parcellite.sourceforge.net&quot;&gt;Parcellite&lt;/a&gt;, but I couldn&#39;t. So I&#39;ve decided to build one.&lt;/p&gt; 
+&lt;p&gt;Also, I wanted to learn Swift and get acquainted with macOS application development.&lt;/p&gt; 
+&lt;h2&gt;License&lt;/h2&gt; 
+&lt;p&gt;&lt;a href=&quot;https://raw.githubusercontent.com/p0deje/Maccy/master/LICENSE&quot;&gt;MIT&lt;/a&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2ca7ccfeb77b657c26e074771375b35390431fbe4524a3063337aa74f400c303/p0deje/Maccy" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>tisfeng/Easydict</title>
+      <link>https://github.com/tisfeng/Easydict</link>
+      <description>&lt;p&gt;一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20+ 服务。A free and open-source dictionary and translator for macOS with OCR, AI translation and local LLM support.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://easydict.app&quot;&gt;https://easydict.app&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;p align=&quot;center&quot;&gt; &lt;img src=&quot;https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/icon_512x512@2x.png&quot; height=&quot;256&quot; /&gt; &lt;/p&gt;
+&lt;h1 align=&quot;center&quot;&gt;Easydict&lt;/h1&gt; 
+&lt;h4 align=&quot;center&quot;&gt; Easy to look up words or translate text&lt;/h4&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;a href=&quot;https://github.com/tisfeng/easydict/raw/main/LICENSE&quot;&gt; &lt;img src=&quot;https://img.shields.io/github/license/tisfeng/easydict&quot; alt=&quot;License&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/tisfeng/Easydict/releases&quot;&gt; &lt;img src=&quot;https://img.shields.io/github/downloads/tisfeng/easydict/total.svg?sanitize=true&quot; alt=&quot;Downloads&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://img.shields.io/badge/-macOS-black?&amp;amp;logo=apple&amp;amp;logoColor=white&quot;&gt; &lt;img src=&quot;https://img.shields.io/badge/-macOS-black?&amp;amp;logo=apple&amp;amp;logoColor=white&quot; alt=&quot;macOS&quot; /&gt;&lt;/a&gt; &lt;/p&gt; 
+&lt;div align=&quot;center&quot;&gt; 
+ &lt;a href=&quot;https://raw.githubusercontent.com/tisfeng/Easydict/dev/README_ZH.md&quot;&gt;中文&lt;/a&gt; &amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp; 
+ &lt;a href=&quot;https://raw.githubusercontent.com/tisfeng/Easydict/dev/README.md&quot;&gt;English&lt;/a&gt; &amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp; 
+ &lt;a href=&quot;https://easydict.app/&quot;&gt;Website&lt;/a&gt; 
+&lt;/div&gt; 
+&lt;h2&gt;Easydict&lt;/h2&gt; 
+&lt;p&gt;Easydict is a free, open-source dictionary and translator for macOS.&lt;/p&gt; 
+&lt;p&gt;It works out of the box and detects the language automatically. Type a word, select a passage, or use OCR to capture text on screen to compare definitions, translations, and AI explanations in one window.&lt;/p&gt; 
+&lt;p&gt;Choose from &lt;strong&gt;over 20 services&lt;/strong&gt;, including Apple Dictionary, MDict, Youdao Dictionary, Apple Translate, DeepL, Google, Bing, OpenAI, Gemini, Claude, and DeepSeek. You can also run local models with Ollama or connect command-line tools such as Codex and Claude Code.&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://raw.githubusercontent.com/tisfeng/Easydict/dev/docs/user-docs/en/SERVICES.md&quot;&gt;Explore all services&lt;/a&gt; · &lt;a href=&quot;https://raw.githubusercontent.com/tisfeng/Easydict/dev/docs/user-docs/en/GUIDE.md&quot;&gt;User guide&lt;/a&gt; · &lt;a href=&quot;https://easydict.app/&quot;&gt;Official website&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/Log-1688378715.png&quot; alt=&quot;Log&quot; /&gt;&lt;/p&gt; 
+&lt;div class=&quot;markdown-alert markdown-alert-note&quot;&gt;
+ &lt;p class=&quot;markdown-alert-title&quot;&gt;
+  &lt;svg class=&quot;octicon octicon-info mr-2&quot; viewbox=&quot;0 0 16 16&quot; version=&quot;1.1&quot; width=&quot;16&quot; height=&quot;16&quot; aria-hidden=&quot;true&quot;&gt;
+   &lt;path d=&quot;M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z&quot;&gt;&lt;/path&gt;
+  &lt;/svg&gt;Note&lt;/p&gt;
+ &lt;p&gt;&lt;strong&gt;🙋 Looking for Contributors&lt;/strong&gt;&lt;/p&gt; 
+ &lt;p&gt;As Easydict grows, we&#39;re getting more issues and pull requests. We&#39;d love your help answering questions, reproducing bugs, discussing feature requests, reviewing PRs, and testing changes.&lt;/p&gt; 
+ &lt;p&gt;You don&#39;t need to write code to contribute. Developers, product managers, UI/UX designers, and enthusiastic users are all welcome.&lt;/p&gt; 
+ &lt;p&gt;&lt;a href=&quot;https://github.com/tisfeng/Easydict/issues/1475&quot;&gt;Learn how to get involved&lt;/a&gt;&lt;/p&gt; 
+&lt;/div&gt; 
+&lt;table&gt; 
+ &lt;tbody&gt;
+  &lt;tr&gt;
+   &lt;td&gt; &lt;img src=&quot;https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/iShot_2023-05-28_16.32.18-1685262784.png&quot; /&gt; &lt;/td&gt;
+   &lt;td&gt; &lt;img src=&quot;https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/iShot_2023-05-28_16.32.26-1685262803.png&quot; /&gt; &lt;/td&gt;
+  &lt;/tr&gt;
+ &lt;/tbody&gt;
+&lt;/table&gt; 
+&lt;h2&gt;Features&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;🚀 Automatic language detection and 52 translation languages&lt;/li&gt; 
+ &lt;li&gt;🖱️ Translate selected text by hovering over the lookup icon or pressing a shortcut&lt;/li&gt; 
+ &lt;li&gt;📸 Translate a screenshot or copy the recognized text straight to the clipboard&lt;/li&gt; 
+ &lt;li&gt;🔊 Listen to text with a choice of text-to-speech services&lt;/li&gt; 
+ &lt;li&gt;🌐 Choose from over 20 services, including system dictionaries, online translation, and local AI models&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;&lt;strong&gt;If you like this app, please consider giving it a &lt;a href=&quot;https://github.com/tisfeng/Easydict&quot;&gt;Star&lt;/a&gt; ⭐️, thanks! (^-^)&lt;/strong&gt;&lt;/p&gt; 
+&lt;h2&gt;Installation&lt;/h2&gt; 
+&lt;p&gt;Requires macOS 14 or later. Download &lt;a href=&quot;https://github.com/tisfeng/Easydict/releases/tag/2.31.0&quot;&gt;2.31.0&lt;/a&gt; for macOS 13 or &lt;a href=&quot;https://github.com/tisfeng/Easydict/releases/tag/2.7.2&quot;&gt;2.7.2&lt;/a&gt; for macOS 11 and 12.&lt;/p&gt; 
+&lt;h3&gt;Homebrew Installation (Recommended)&lt;/h3&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;brew install --cask easydict
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h3&gt;Manual Installation&lt;/h3&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/tisfeng/Easydict/releases&quot;&gt;Download&lt;/a&gt; the latest release.&lt;/p&gt; 
+&lt;hr /&gt; 
+&lt;h2&gt;Usage&lt;/h2&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Action&lt;/th&gt; 
+   &lt;th&gt;How to use it&lt;/th&gt; 
+   &lt;th&gt;Preview&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Typed text&lt;/td&gt; 
+   &lt;td&gt;Press &lt;code&gt;⌥ + A&lt;/code&gt;, type your text, then press Return.&lt;/td&gt; 
+   &lt;td&gt;&lt;img src=&quot;https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/iShot_2023-01-20_11.28.46-1674185354.gif&quot; alt=&quot;Typed text&quot; /&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Mouse selection&lt;/td&gt; 
+   &lt;td&gt;Select text and hover over the lookup icon.&lt;/td&gt; 
+   &lt;td&gt;&lt;img src=&quot;https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/iShot_2023-01-20_11.01.35-1674183779.gif&quot; alt=&quot;Mouse selection&quot; /&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Selection shortcut&lt;/td&gt; 
+   &lt;td&gt;Select text and press &lt;code&gt;⌥ + D&lt;/code&gt;.&lt;/td&gt; 
+   &lt;td&gt;&lt;img src=&quot;https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/iShot_2023-01-20_11.24.37-1674185125.gif&quot; alt=&quot;Selection shortcut&quot; /&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Screenshot translation&lt;/td&gt; 
+   &lt;td&gt;Press &lt;code&gt;⌥ + S&lt;/code&gt; and select an area to translate.&lt;/td&gt; 
+   &lt;td&gt;&lt;img src=&quot;https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/iShot_2023-01-20_11.26.25-1674185209.gif&quot; alt=&quot;Screenshot translation&quot; /&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Silent OCR&lt;/td&gt; 
+   &lt;td&gt;Press &lt;code&gt;⌥ + ⇧ + S&lt;/code&gt; and select an area to copy its text to the clipboard.&lt;/td&gt; 
+   &lt;td&gt;&lt;img src=&quot;https://github.com/Jerry23011/Easydict/assets/89069957/c16f3c20-1748-411e-be04-11d8fe0e61af&quot; alt=&quot;Silent OCR&quot; /&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;hr /&gt; 
+&lt;h2&gt;Documentation&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;📖 &lt;a href=&quot;https://raw.githubusercontent.com/tisfeng/Easydict/dev/docs/user-docs/en/GUIDE.md&quot;&gt;Complete Usage Guide&lt;/a&gt; - Detailed features, configuration and tips&lt;/li&gt; 
+ &lt;li&gt;💻 &lt;a href=&quot;https://raw.githubusercontent.com/tisfeng/Easydict/dev/docs/user-docs/en/CLI.md&quot;&gt;Command Line Tool (CLI)&lt;/a&gt; - Terminal translation, polishing, OCR, TTS, favorites, and Anki&lt;/li&gt; 
+ &lt;li&gt;🌐 &lt;a href=&quot;https://raw.githubusercontent.com/tisfeng/Easydict/dev/docs/user-docs/en/SERVICES.md&quot;&gt;Services Overview&lt;/a&gt; - Complete service list and access requirements&lt;/li&gt; 
+ &lt;li&gt;🍎 &lt;a href=&quot;https://raw.githubusercontent.com/tisfeng/Easydict/dev/docs/user-docs/en/How-to-use-macOS-system-dictionary-in-Easydict.md&quot;&gt;How to use Apple Dictionary&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;📚 &lt;a href=&quot;https://raw.githubusercontent.com/tisfeng/Easydict/dev/docs/user-docs/en/How-to-use-MDict-in-Easydict.md&quot;&gt;How to use MDict&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;🍎 &lt;a href=&quot;https://raw.githubusercontent.com/tisfeng/Easydict/dev/docs/user-docs/en/How-to-use-macOS-system-translation-in-Easydict.md&quot;&gt;How to use Apple Translate&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Feedback and contributions&lt;/h2&gt; 
+&lt;p&gt;&lt;strong&gt;External pull requests are temporarily by invitation only.&lt;/strong&gt; Before writing code, discuss your idea in an &lt;a href=&quot;https://github.com/tisfeng/Easydict/issues&quot;&gt;issue&lt;/a&gt; and wait for a maintainer’s invitation and confirmation from the bot. Link that issue in your PR. The bot closes uninvited PRs, including drafts. See the &lt;a href=&quot;https://raw.githubusercontent.com/tisfeng/Easydict/dev/website/src/docs-content/en/contributing.md#pr-invitations&quot;&gt;contribution guide&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;Issues, discussion, and reviews remain open to everyone in any language. Our translation bot helps us understand each other.&lt;/p&gt; 
+&lt;p&gt;Search &lt;a href=&quot;https://github.com/tisfeng/Easydict/issues&quot;&gt;existing issues&lt;/a&gt; first. For bugs, include steps to reproduce the problem and remove private information from logs before sharing them. For suggestions, describe your use case and the outcome you want.&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://easydict.app/docs/contributing/&quot;&gt;Contributing&lt;/a&gt; · &lt;a href=&quot;https://raw.githubusercontent.com/tisfeng/Easydict/dev/docs/agents/build-and-test.md#build-from-source&quot;&gt;Build from source&lt;/a&gt; · &lt;a href=&quot;https://raw.githubusercontent.com/tisfeng/Easydict/dev/docs/user-docs/en/How-to-translate-Easydict.md&quot;&gt;Help translate Easydict&lt;/a&gt;&lt;/p&gt; 
+&lt;hr /&gt; 
+&lt;h2&gt;Acknowledgements&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;This project was inspired by &lt;a href=&quot;https://github.com/crimx/ext-saladict&quot;&gt;saladict&lt;/a&gt; and &lt;a href=&quot;https://github.com/ripperhe/Bob&quot;&gt;Bob&lt;/a&gt;, and the initial version was made based on &lt;a href=&quot;https://github.com/1xiaocainiao/Bob&quot;&gt;Bob (GPL-3.0)&lt;/a&gt;. Easydict has made many improvements and optimizations on the original project, and many features and UI are referenced from Bob.&lt;/li&gt; 
+ &lt;li&gt;Screenshot feature is based on &lt;a href=&quot;https://github.com/isee15&quot;&gt;isee15&lt;/a&gt;&#39;s &lt;a href=&quot;https://github.com/isee15/Capture-Screen-For-Multi-Screens-On-Mac&quot;&gt;Capture-Screen-For-Multi-Screens-On-Mac&lt;/a&gt;, and optimized on this project.&lt;/li&gt; 
+ &lt;li&gt;Select text feature is referenced from &lt;a href=&quot;https://pilotmoon.com/popclip/&quot;&gt;PopClip&lt;/a&gt;.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Statement&lt;/h2&gt; 
+&lt;p&gt;Easydict is licensed under the &lt;a href=&quot;https://github.com/tisfeng/Easydict/raw/main/LICENSE&quot;&gt;GPL-3.0&lt;/a&gt; open source license, which is for learning and communication only. Anyone can get this product and source code for free. If you believe that your legal rights have been violated, please contact the &lt;a href=&quot;https://github.com/tisfeng&quot;&gt;author&lt;/a&gt; immediately. You can use the source code freely, but you must attach the corresponding license and copyright.&lt;/p&gt; 
+&lt;h2&gt;Sponsor&lt;/h2&gt; 
+&lt;p&gt;Easydict is a free and open source project. If you like this project and find it helpful, you can consider sponsoring this project to support it, so that it can go further.&lt;/p&gt; 
+&lt;p&gt;Thanks to &lt;a href=&quot;https://github.com/CanglongCl&quot;&gt;@CanglongCl&lt;/a&gt; for providing the Apple Developer account, which solved the app &lt;a href=&quot;https://github.com/tisfeng/Easydict/issues/2&quot;&gt;signature issue&lt;/a&gt;, allowing more people to use Easydict conveniently.&lt;/p&gt; 
+&lt;div&gt; 
+ &lt;img src=&quot;https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/IMG_4739-1684680971.JPG&quot; width=&quot;30%&quot; /&gt; 
+&lt;/div&gt; 
+&lt;p&gt;Thanks to all sponsors for their generous support. For details, please see the &lt;a href=&quot;https://raw.githubusercontent.com/tisfeng/Easydict/dev/docs/user-docs/en/SPONSOR_LIST.md&quot;&gt;Sponsor List&lt;/a&gt;.&lt;/p&gt; 
+&lt;hr /&gt; 
+&lt;h2&gt;Star History&lt;/h2&gt; 
+&lt;a href=&quot;https://www.star-history.com/?repos=tisfeng%2Feasydict&amp;amp;type=date&amp;amp;legend=top-left&quot;&gt; 
+ &lt;picture&gt; 
+  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://api.star-history.com/svg?repos=tisfeng%2Feasydict&amp;amp;type=Date&amp;amp;theme=dark&quot; /&gt; 
+  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;https://api.star-history.com/svg?repos=tisfeng%2Feasydict&amp;amp;type=Date&quot; /&gt; 
+  &lt;img alt=&quot;Star History Chart&quot; src=&quot;https://api.star-history.com/svg?repos=tisfeng%2Feasydict&amp;amp;type=Date&quot; /&gt; 
+ &lt;/picture&gt; &lt;/a&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/566323731/152b6398-967d-4ec6-a450-e15bc5a7de29" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>swiftlang/swift</title>
+      <link>https://github.com/swiftlang/swift</link>
+      <description>&lt;p&gt;The Swift Programming Language&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://swift.org&quot;&gt;https://swift.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;picture&gt; 
+ &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://www.swift.org/assets/images/swift~dark.svg&quot; /&gt; 
+ &lt;img src=&quot;https://www.swift.org/assets/images/swift.svg?sanitize=true&quot; alt=&quot;Swift logo&quot; height=&quot;70&quot; /&gt; 
+&lt;/picture&gt; 
+&lt;h1&gt;Swift Programming Language&lt;/h1&gt; 
+&lt;h2&gt;Welcome to Swift&lt;/h2&gt; 
+&lt;p&gt;Swift is a high-performance system programming language. It has a clean and modern syntax, offers seamless access to existing C and Objective-C code and frameworks, and is memory-safe by default.&lt;/p&gt; 
+&lt;p&gt;Although inspired by Objective-C and many other languages, Swift is not itself a C-derived language. As a complete and independent language, Swift packages core features like flow control, data structures, and functions, with high-level constructs like objects, protocols, closures, and generics. Swift embraces modules, eliminating the need for headers and the code duplication they entail.&lt;/p&gt; 
+&lt;p&gt;To learn more about using the language, visit &lt;a href=&quot;https://swift.org/documentation/&quot;&gt;swift.org&lt;/a&gt;. To learn more about the compiler&#39;s internal design, see the &lt;a href=&quot;https://raw.githubusercontent.com/swiftlang/swift/main/docs/README.md&quot;&gt;documentation index&lt;/a&gt;.&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/swiftlang/swift/main/#contributing-to-swift&quot;&gt;Contributing to Swift&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/swiftlang/swift/main/#getting-started&quot;&gt;Getting Started&lt;/a&gt; 
+  &lt;ul&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/swiftlang/swift/main/#swift-toolchains&quot;&gt;Swift Toolchains&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/swiftlang/swift/main/#build-failures&quot;&gt;Build Failures&lt;/a&gt;&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/swiftlang/swift/main/#learning-more&quot;&gt;Learning More&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Contributing to Swift&lt;/h2&gt; 
+&lt;p&gt;Contributions to Swift are welcomed and encouraged! Please see the &lt;a href=&quot;https://swift.org/contributing/&quot;&gt;Contributing to Swift guide&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;Before submitting the pull request, please make sure you have &lt;a href=&quot;https://github.com/apple/swift/raw/main/docs/ContinuousIntegration.md&quot;&gt;tested your changes&lt;/a&gt; and that they follow the Swift project &lt;a href=&quot;https://swift.org/contributing/#contributing-code&quot;&gt;guidelines for contributing code&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;To be a truly great community, &lt;a href=&quot;https://swift.org/&quot;&gt;Swift.org&lt;/a&gt; needs to welcome developers from all walks of life, with different backgrounds, and with a wide range of experience. A diverse and friendly community will have more great ideas, more unique perspectives, and produce more great code. We will work diligently to make the Swift community welcoming to everyone.&lt;/p&gt; 
+&lt;p&gt;To give clarity of what is expected of our members, Swift has adopted the code of conduct defined by the Contributor Covenant. This document is used across many open source communities, and we think it articulates our values well. For more, see the &lt;a href=&quot;https://swift.org/code-of-conduct/&quot;&gt;Code of Conduct&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Getting Started&lt;/h2&gt; 
+&lt;p&gt;If you are interested in:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Contributing fixes and features to the compiler: See our &lt;a href=&quot;https://raw.githubusercontent.com/swiftlang/swift/main/docs/HowToGuides/FirstPullRequest.md&quot;&gt;How to Submit Your First Pull Request guide&lt;/a&gt;.&lt;/li&gt; 
+ &lt;li&gt;Building the compiler as a one-off: See our &lt;a href=&quot;https://raw.githubusercontent.com/swiftlang/swift/main/docs/HowToGuides/GettingStarted.md&quot;&gt;Getting Started guide&lt;/a&gt;.&lt;/li&gt; 
+ &lt;li&gt;Building a toolchain as a one-off: Follow the &lt;a href=&quot;https://raw.githubusercontent.com/swiftlang/swift/main/docs/HowToGuides/GettingStarted.md&quot;&gt;Getting Started guide&lt;/a&gt; up until the &quot;Building the project&quot; section. After that, follow the instructions in the &lt;a href=&quot;https://raw.githubusercontent.com/swiftlang/swift/main/#swift-toolchains&quot;&gt;Swift Toolchains&lt;/a&gt; section below.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;We also have an &lt;a href=&quot;https://raw.githubusercontent.com/swiftlang/swift/main/docs/HowToGuides/FAQ.md&quot;&gt;FAQ&lt;/a&gt; that answers common questions.&lt;/p&gt; 
+&lt;h3&gt;Swift Toolchains&lt;/h3&gt; 
+&lt;h4&gt;Building&lt;/h4&gt; 
+&lt;p&gt;Swift toolchains are created using the script &lt;a href=&quot;https://github.com/apple/swift/raw/main/utils/build-toolchain&quot;&gt;build-toolchain&lt;/a&gt;. This script is used by &lt;a href=&quot;http://swift.org&quot;&gt;swift.org&lt;/a&gt;&#39;s CI to produce snapshots and can allow for one to locally reproduce such builds for development or distribution purposes. A typical invocation looks like the following:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;  $ ./swift/utils/build-toolchain $BUNDLE_PREFIX
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;where &lt;code&gt;$BUNDLE_PREFIX&lt;/code&gt; is a string that will be prepended to the build date to give the bundle identifier of the toolchain&#39;s &lt;code&gt;Info.plist&lt;/code&gt;. For instance, if &lt;code&gt;$BUNDLE_PREFIX&lt;/code&gt; was &lt;code&gt;com.example&lt;/code&gt;, the toolchain produced will have the bundle identifier &lt;code&gt;com.example.YYYYMMDD&lt;/code&gt;. It will be created in the directory you run the script with a filename of the form: &lt;code&gt;swift-LOCAL-YYYY-MM-DD-a-osx.tar.gz&lt;/code&gt;.&lt;/p&gt; 
+&lt;p&gt;Beyond building the toolchain, &lt;code&gt;build-toolchain&lt;/code&gt; also supports the following (non-exhaustive) set of useful options:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;code&gt;--dry-run&lt;/code&gt;: Perform a dry run build. This is off by default.&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;--test&lt;/code&gt;: Test the toolchain after it has been compiled. This is off by default.&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;--distcc&lt;/code&gt;: Use distcc to speed up the build by distributing the C++ part of the swift build. This is off by default.&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;--sccache&lt;/code&gt;: Use sccache to speed up subsequent builds of the compiler by caching more C++ build artifacts. This is off by default.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;More options may be added over time. Please pass &lt;code&gt;--help&lt;/code&gt; to &lt;code&gt;build-toolchain&lt;/code&gt; to see the full set of options.&lt;/p&gt; 
+&lt;h4&gt;Installing into Xcode&lt;/h4&gt; 
+&lt;p&gt;On macOS if one wants to install such a toolchain into Xcode:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Untar and copy the toolchain to one of &lt;code&gt;/Library/Developer/Toolchains/&lt;/code&gt; or &lt;code&gt;~/Library/Developer/Toolchains/&lt;/code&gt;. E.g.:&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;  $ sudo tar -xzf swift-LOCAL-YYYY-MM-DD-a-osx.tar.gz -C /
+  $ tar -xzf swift-LOCAL-YYYY-MM-DD-a-osx.tar.gz -C ~/
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;The script also generates an archive containing debug symbols which can be installed over the main archive allowing symbolication of any compiler crashes.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;  $ sudo tar -xzf swift-LOCAL-YYYY-MM-DD-a-osx-symbols.tar.gz -C /
+  $ tar -xzf swift-LOCAL-YYYY-MM-DD-a-osx-symbols.tar.gz -C ~/
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;ol start=&quot;2&quot;&gt; 
+ &lt;li&gt;Specify the local toolchain for Xcode&#39;s use via &lt;code&gt;Xcode-&amp;gt;Toolchains&lt;/code&gt;.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h3&gt;Build Failures&lt;/h3&gt; 
+&lt;p&gt;Try the suggestions in &lt;a href=&quot;https://raw.githubusercontent.com/swiftlang/swift/main/docs/HowToGuides/GettingStarted.md#troubleshooting-build-issues&quot;&gt;Troubleshooting build issues&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;Make sure you are using the &lt;a href=&quot;https://raw.githubusercontent.com/swiftlang/swift/main/docs/HowToGuides/GettingStarted.md#installing-dependencies&quot;&gt;correct release&lt;/a&gt; of Xcode.&lt;/p&gt; 
+&lt;p&gt;If you have changed Xcode versions but still encounter errors that appear to be related to the Xcode version, try passing &lt;code&gt;--clean&lt;/code&gt; to &lt;code&gt;build-script&lt;/code&gt;.&lt;/p&gt; 
+&lt;p&gt;When a new version of Xcode is released, you can update your build without recompiling the entire project by passing &lt;code&gt;--reconfigure&lt;/code&gt; to &lt;code&gt;build-script&lt;/code&gt;.&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/87a57beb2e49a25cb997e0e661848b10c6020cd3ae7c3adfc064ce5bc84b90ba/swiftlang/swift" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>laogou717/dogsc</title>
+      <link>https://github.com/laogou717/dogsc</link>
+      <description>&lt;p&gt;DogSC — Smooth screen capture and lightweight editing for macOS.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://laogou717.github.io/dogsc/&quot;&gt;https://laogou717.github.io/dogsc/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;p align=&quot;center&quot;&gt; &lt;img src=&quot;https://laogou717.github.io/dogsc/assets/dogsc.webp&quot; width=&quot;112&quot; alt=&quot;DogSC 图标&quot; /&gt; &lt;/p&gt; 
+&lt;h1 align=&quot;center&quot;&gt;DogSC&lt;/h1&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;strong&gt;为 Mac 打造的开源录屏与剪辑工具&lt;/strong&gt;&lt;br /&gt; 跟随点击自动运镜，录完还能微调取景、剪掉口误、配上双语字幕。 &lt;/p&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;a href=&quot;https://laogou717.github.io/dogsc/&quot;&gt;官网与样片&lt;/a&gt; &amp;nbsp; · &amp;nbsp; &lt;a href=&quot;https://github.com/laogou717/dogsc/releases/latest&quot;&gt;&lt;strong&gt;下载 macOS 版&lt;/strong&gt;&lt;/a&gt; &amp;nbsp; · &amp;nbsp; &lt;a href=&quot;https://laogou717.github.io/dogsc/guide.html&quot;&gt;使用指南&lt;/a&gt; &amp;nbsp; · &amp;nbsp; &lt;a href=&quot;https://raw.githubusercontent.com/laogou717/dogsc/main/#%E5%89%AA%E8%BE%91%E5%8F%B0%E7%94%A8%E6%B3%95&quot;&gt;剪辑台用法&lt;/a&gt; &amp;nbsp; · &amp;nbsp; &lt;a href=&quot;https://github.com/laogou717/dogsc/releases&quot;&gt;更新记录&lt;/a&gt; &amp;nbsp; · &amp;nbsp; &lt;a href=&quot;https://github.com/laogou717/dogsc/issues&quot;&gt;反馈问题&lt;/a&gt; &lt;/p&gt; 
+&lt;p align=&quot;center&quot;&gt;macOS 14 及以上 · Apple Silicon · 简体中文 / English · MIT&lt;/p&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;img src=&quot;https://raw.githubusercontent.com/laogou717/dogsc/main/docs/images/editor.png&quot; alt=&quot;新版 DogSC 剪辑台。左栏逐句校对，中间预览双语字幕，右栏调样式，下方蓝色片段对应当前一句。&quot; /&gt; &lt;br /&gt; &lt;sub&gt;选中一句字幕，拖动蓝色片段两端调整起止时间。&lt;/sub&gt; &lt;/p&gt; 
+&lt;h2&gt;开始使用&lt;/h2&gt; 
+&lt;p&gt;第一次打开时遇到「无法验证开发者」？先看&lt;a href=&quot;https://laogou717.github.io/dogsc/guide.html#first-launch&quot;&gt;首次打开图解&lt;/a&gt;。进入录制条后，可以对照&lt;a href=&quot;https://laogou717.github.io/dogsc/guide.html#range&quot;&gt;五种录制模式&lt;/a&gt;选择录制范围。&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;直接剪已有素材&lt;/strong&gt;　从欢迎页或录制条打开「项目库」，点「新建项目」或按 &lt;kbd&gt;⌘N&lt;/kbd&gt;。选好画面比例和帧率，把视频或图片拖进剪辑台。DogSC 会将素材复制进项目，按顺序放到主轨。空项目也可以关掉后再继续。&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;整理项目&lt;/strong&gt;　在项目库中创建文件夹，选择贴纸、角标或自己的图片。单击选中项目，双击或按回车打开。从项目之间的空白处拖动可以框选，按住 &lt;kbd&gt;⌘&lt;/kbd&gt; 点选可增减项目，&lt;kbd&gt;⇧&lt;/kbd&gt; 点选可连续选择，&lt;kbd&gt;⌘A&lt;/kbd&gt; 全选当前结果。拖动任一选中项到首页或侧栏的文件夹，看到蓝框后松手即可一起归类。也可右键选择「移到文件夹」。归类后仍能从「最近打开」继续剪辑，磁盘上的工程文件保持原位。点击项目轨迹可以展开查看切点和标记。鼠标侧键、触控板横扫和标题栏箭头都能后退或前进。&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;稍后更新&lt;/strong&gt;　点「稍后」可以继续剪辑。准备好时，点击剪辑台左侧的下载按钮。下载期间可右键取消，之后还能从原处重试。&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;&lt;strong&gt;安装&lt;/strong&gt;　从 &lt;a href=&quot;https://github.com/laogou717/dogsc/releases/latest&quot;&gt;GitHub Releases&lt;/a&gt; 下载以 &lt;code&gt;.dmg&lt;/code&gt; 结尾的文件，打开后将 DogSC 拖入「应用程序」。&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;授权&lt;/strong&gt;　按引导开启「屏幕录制」和「辅助功能」。前者用于采集画面，后者用于识别点击、生成运镜。需要录人声或出镜时，再允许麦克风或摄像头。&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;录一段操作&lt;/strong&gt;　在录制条选择窗口、区域或整个屏幕。讲解选 30 帧，想看清快速移动的细节可以选 60 帧。说错了就按 &lt;kbd&gt;⌃⌥M&lt;/kbd&gt; 留下标记，重说这句，继续往下讲。&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;剪掉口误&lt;/strong&gt;　录完进入剪辑台。选中主画面，把播放头分别移到口误的开头和结尾，各按一次 &lt;kbd&gt;S&lt;/kbd&gt;。选中切出的中间一段，按 &lt;kbd&gt;D&lt;/kbd&gt; 删除，后面的画面会自动接上。&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;导出&lt;/strong&gt;　按 &lt;kbd&gt;⌘E&lt;/kbd&gt; 导出整片。只想发一小段给别人看，可以选中连续的主画面片段，按 &lt;kbd&gt;⌥X&lt;/kbd&gt; 单独导出。保留工程，之后还能继续剪辑。&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;div class=&quot;markdown-alert markdown-alert-note&quot;&gt;
+ &lt;p class=&quot;markdown-alert-title&quot;&gt;
+  &lt;svg class=&quot;octicon octicon-info mr-2&quot; viewbox=&quot;0 0 16 16&quot; version=&quot;1.1&quot; width=&quot;16&quot; height=&quot;16&quot; aria-hidden=&quot;true&quot;&gt;
+   &lt;path d=&quot;M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z&quot;&gt;&lt;/path&gt;
+  &lt;/svg&gt;Note&lt;/p&gt;
+ &lt;p&gt;DogSC 目前尚未经过 Apple 公证。请核实下载来源，参阅 &lt;a href=&quot;https://support.apple.com/zh-cn/102445&quot;&gt;Apple 的安全打开说明&lt;/a&gt;。如果系统提示文件已损坏或包含恶意软件，请停止安装。&lt;/p&gt; 
+&lt;/div&gt; 
+&lt;h3&gt;Windows 社区版本&lt;/h3&gt; 
+&lt;p&gt;以下两个 Windows 项目由网友提交并独立维护。&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/JACKWang19559/DogSC-Windows&quot;&gt;JACKWang19559/DogSC-Windows&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/doiiaioiiiailphin-cmyk/DogSC-for-Windows&quot;&gt;doiiaioiiiailphin-cmyk/DogSC-for-Windows&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;我本人没有测试过这两个版本，也不对它们的代码或安装包作任何担保。使用前请自行评估，相关问题请向对应仓库反馈。&lt;/p&gt; 
+&lt;h2&gt;功能&lt;/h2&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;想做什么&lt;/th&gt; 
+   &lt;th&gt;在 DogSC 里怎么做&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;录一段软件教程&lt;/td&gt; 
+   &lt;td&gt;录屏时同时收录系统声音、麦克风和摄像头。也可以连接 iPhone 或 iPad，录制设备画面。&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;把几次录制剪成一段&lt;/td&gt; 
+   &lt;td&gt;导入其他录屏项目，把片段拖到主画面轨。可以调整顺序、变速，或定格一帧留出讲解时间。&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;让观众看清操作&lt;/td&gt; 
+   &lt;td&gt;点击会生成自动缩放。选中镜头调整焦点、倍率和过渡，也能添加屏幕 3D、缓慢推进、光标样式和点击反馈。&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;插入动态标题&lt;/td&gt; 
+   &lt;td&gt;打开左侧「标题」，在四款基础标题下展开分类，悬停预览 32 款动效。点按或拖入时间线，选中片段即可在右侧改字、开关音效和调音量。&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;制作自己的标题&lt;/td&gt; 
+   &lt;td&gt;在「标题 → 我的模板」点「新建模板」，或将鼠标移到内置动态标题上点铅笔。添加文字、图片、形状和贴图，设置入场、淡出与音效。首次点播放从头试听，拖动进度条后从选定位置继续。双击画布上的动态标题可以单独改这一处。&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;复用和分享&lt;/td&gt; 
+   &lt;td&gt;在时间线上选中标题、贴图、动效和音效，右键「存为标题模板…」。组合内可含一段覆盖全组的主轨标题。再次插入时，各片段仍可分别调整。在「标题 → 我的模板」点「导入」，或直接拖入一个或多个 &lt;code&gt;.dogsctitle&lt;/code&gt; 文件。文件夹收起时也能接收。分享前请检查图片、动效和声音，再从模板的「…」菜单导出。&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;用标题接梗&lt;/td&gt; 
+   &lt;td&gt;「大胆」等全屏片段会在播放头处插入，原视频随后继续播放。想让原声不断，可右键选择「叠加到画面」。人物名条和一键三连默认叠加显示。&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;添加贴图&lt;/td&gt; 
+   &lt;td&gt;在左侧「贴图」展开分类，悬停预览极简、手绘和立体三种风格的动效。点按即可放在播放头处，也可拖到画布或时间线。导入或粘贴的图片和收藏可跨项目使用。&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;调整标注&lt;/td&gt; 
+   &lt;td&gt;拖动箭头两端设置起点和终点，拖动菱形调整弧度。聚焦框可独立调整宽高，线宽与圆角单独设置。指针从空心点移到实心点并点击。&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;控制贴图时间&lt;/td&gt; 
+   &lt;td&gt;拖动时间线片段两端调整出现和结束时间。选中动态贴图，在右侧「动画」中设置入场延迟和时长。入场时长设为 0 秒可直接显示完整贴图。&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;录制口播&lt;/td&gt; 
+   &lt;td&gt;单独录制摄像头，开启提词器、镜像或美颜。提词器文稿不会录进成片。&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;调平拍歪的视频&lt;/td&gt; 
+   &lt;td&gt;选中主画面或叠加视频，在右侧「布局」里左右旋转 90°，或用「调平」微调角度。只影响选中的片段，原文件保持不变。&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;统一每期的外观&lt;/td&gt; 
+   &lt;td&gt;调整比例、背景、边距、圆角、阴影与样机外框，存为场景预设，下次直接套用。&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;补画面、遮住隐私&lt;/td&gt; 
+   &lt;td&gt;把图片或视频拖上时间线做画中画。用柔化遮住敏感区域，用聚光突出操作位置。&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;加字幕和动效&lt;/td&gt; 
+   &lt;td&gt;本机识别语音，校对字幕，导入或导出 SRT。可在画布上直接调整 HTML 动效中的文字。&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;处理声音与导出&lt;/td&gt; 
+   &lt;td&gt;分别调整系统声音、麦克风与配乐的音量。视频导出为 MP4（H.264 / HEVC），最高 4K 60 fps，也可以单独导出 M4A。&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;h3&gt;可选的 AI 剪辑&lt;/h3&gt; 
+&lt;p&gt;基础录制、手动剪辑和导出无需配置 AI。在「设置 → AI」连接本机的 Codex、Claude Code 或 Antigravity CLI 后，按 &lt;kbd&gt;⌘K&lt;/kbd&gt; 可以直接提出剪辑要求。&lt;/p&gt; 
+&lt;blockquote&gt; 
+ &lt;p&gt;剪掉开头的准备时间和中间重复的那句，保留演示时的停顿，再加上中英双语字幕。&lt;/p&gt; 
+&lt;/blockquote&gt; 
+&lt;p&gt;先回看结果，再决定是否保留。需要回退时可以用「撤销本轮」或 &lt;kbd&gt;⌘Z&lt;/kbd&gt;。处理敏感素材前，请确认所选助手的数据处理方式。&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;用 AI 制作标题&lt;/strong&gt;　在「标题 → 我的模板」点「AI 制作」，也可以在模板的「…」菜单中选「让 AI 改编」。描述文字、画面和入场方式，助手会把新版本存到「我的模板」。悬停可以静音预览，满意后再拖进时间线。&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;用外部助手开始剪辑&lt;/strong&gt;　在 DogSC 的 AI 设置里连接助手，或复制接入说明。配置好 MCP 或 &lt;code&gt;dogsc-editor&lt;/code&gt; 技能后，可以直接说「打开 DogSC 项目库」「新建一个 9∶16 的项目，按这个顺序导入这两个视频」，也可以让助手查找并打开已有项目。首次导入的视频或图片会进入主轨，已有内容的项目会把新素材放进素材箱。更新后若助手看不到新工具，请重开 DogSC 并重新连接 MCP。&lt;/p&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;查看在画布上编辑 HTML 动效文字的示例&lt;/summary&gt; 
+ &lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/laogou717/dogsc/main/docs/images/motion.png&quot; alt=&quot;在新版 DogSC 画布上选中「收藏到相册」，用浮动工具栏改字，或在右栏调整颜色和字体&quot; /&gt;&lt;/p&gt; 
+&lt;/details&gt; 
+&lt;h2&gt;小技巧&lt;/h2&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;操作&lt;/th&gt; 
+   &lt;th&gt;快捷键&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;播放或暂停，逐帧检查切点&lt;/td&gt; 
+   &lt;td&gt;&lt;kbd&gt;空格&lt;/kbd&gt; 播放或暂停，&lt;kbd&gt;←&lt;/kbd&gt; / &lt;kbd&gt;→&lt;/kbd&gt; 逐帧移动&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;在播放头分割，或在鼠标位置分割&lt;/td&gt; 
+   &lt;td&gt;&lt;kbd&gt;S&lt;/kbd&gt;，或按住 &lt;kbd&gt;⌥&lt;/kbd&gt; 点击主画面片段&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;修剪当前片段的开头或结尾到播放头&lt;/td&gt; 
+   &lt;td&gt;&lt;kbd&gt;Q&lt;/kbd&gt; / &lt;kbd&gt;W&lt;/kbd&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;删除选中项，撤销上一步&lt;/td&gt; 
+   &lt;td&gt;&lt;kbd&gt;D&lt;/kbd&gt; 或 &lt;kbd&gt;Delete&lt;/kbd&gt;，&lt;kbd&gt;⌘Z&lt;/kbd&gt; 撤销&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;复制片段、粘贴片段&lt;/td&gt; 
+   &lt;td&gt;&lt;kbd&gt;⌘C&lt;/kbd&gt; 或 &lt;kbd&gt;⌃C&lt;/kbd&gt; 复制，&lt;kbd&gt;⌘V&lt;/kbd&gt; 粘贴&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;粘贴属性&lt;/td&gt; 
+   &lt;td&gt;&lt;kbd&gt;⇧⌘V&lt;/kbd&gt; 或 &lt;kbd&gt;⌥⌘V&lt;/kbd&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;打开项目、导入另一段录屏&lt;/td&gt; 
+   &lt;td&gt;&lt;kbd&gt;⌘O&lt;/kbd&gt; / &lt;kbd&gt;⌥⌘I&lt;/kbd&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;查看完整快捷键&lt;/td&gt; 
+   &lt;td&gt;&lt;kbd&gt;⌘/&lt;/kbd&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;p&gt;要让几段画面沿用同一套设置，先复制一个片段。从时间尺空白处向下拖动，框选要修改的片段，再按 &lt;kbd&gt;⇧⌘V&lt;/kbd&gt; 或右键选「粘贴属性」。勾选要复制的设置，点「粘贴」。只有同类片段会更新，按一次 &lt;kbd&gt;⌘Z&lt;/kbd&gt; 可一起撤销。&lt;/p&gt; 
+&lt;p&gt;主轨画面会沿用背景、布局与样机、光标、摄像头、运镜样式，以及片段音量和静音设置。每段的素材、裁切、时间、倍速和独立运镜片段会保留。只想统一边距、圆角和边框时，右键选「仅粘贴 → 背景、布局与样机」即可。&lt;/p&gt; 
+&lt;p&gt;按 &lt;kbd&gt;⌘/&lt;/kbd&gt; 打开快捷键列表，点按键位即可修改常用剪辑快捷键。上表列出默认键位。&lt;/p&gt; 
+&lt;p&gt;鼠标悬停在时间线上可以预览画面，播放头会留在原处。按 &lt;kbd&gt;S&lt;/kbd&gt; 时以播放头为准。剪错了，移到两个片段的接缝处可以查看能否合并切口。&lt;/p&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;录口播、裁剪画面和切换语言&lt;/summary&gt; 
+ &lt;ul&gt; 
+  &lt;li&gt;只录人像时，在录制条左端切到「相机」，预览取景，选好设备、镜像和美颜。需要看稿时，从「···」里打开提词器。&lt;/li&gt; 
+  &lt;li&gt;用 Skydive 演示操作时，屏幕上仍能看到它的悬浮窗和指针。录制屏幕或区域时，DogSC 会自动将它们排除在画面外。录完后仍可在剪辑台调整光标。&lt;/li&gt; 
+  &lt;li&gt;点击监视器下方的裁剪工具，拖动画面边角调整取景，按回车应用，按 &lt;kbd&gt;Esc&lt;/kbd&gt; 取消。预览倍速、监听音量和构图参考线只影响回看。&lt;/li&gt; 
+  &lt;li&gt;在「设置 → 通用」切换简体中文或英语，立即生效。&lt;/li&gt; 
+ &lt;/ul&gt; 
+&lt;/details&gt; 
+&lt;p&gt;&lt;a id=&quot;开发版预览&quot;&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;h2&gt;剪辑台用法&lt;/h2&gt; 
+&lt;p&gt;可以在&lt;a href=&quot;https://laogou717.github.io/dogsc/&quot;&gt;官网看操作演示&lt;/a&gt;，也可以直接查看&lt;a href=&quot;https://laogou717.github.io/dogsc/guide.html#captions&quot;&gt;字幕校对&lt;/a&gt;、&lt;a href=&quot;https://laogou717.github.io/dogsc/guide.html#titles&quot;&gt;标题与动效&lt;/a&gt;和&lt;a href=&quot;https://laogou717.github.io/dogsc/guide.html#voiceover&quot;&gt;补录旁白&lt;/a&gt;的分步图解。&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;先选段，再插入&lt;/strong&gt;　在素材箱拖动音频或视频两端的手柄，只把选中的部分拖到时间线。点击音频波形可跳到对应位置试听，暂停后能从原处继续。&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;查看 AI 正在检查哪一段&lt;/strong&gt;　助手对照画面或检查口播时，时间线上的蓝色指针会标出位置，左栏显示当前时间范围。展开「工作过程」可以回看每一步，播放头仍由你控制。&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;调整口播画面&lt;/strong&gt;　单击监视器里的人像即可打开摄像头设置。双击进入蒙版内取景，拖动画面调整构图，再次双击即可退出。&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;对着画面补旁白&lt;/strong&gt;　把播放头移到要开口的位置，点击时间线工具栏的话筒。默认沿用录制条的麦克风，也能单独更换。录制时原片静音播放，旁白轨实时显示波形。按空格停止并添加，按 Esc 放弃。&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;剪辑按键提示&lt;/strong&gt;　点击预览里的快捷键或「正在输入」，即可在按键轨上修剪、分割或删除该提示。右栏「全片 → 按键」可以调整大小和透明度。&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;添加操作音效&lt;/strong&gt;　在「全片 → 声音」打开音色菜单。悬停看波形、听声音，点击才会选用。4 种打字声、3 种点击声和 2 种运镜音效可按类别独立开关和调节音量。打字声跟随实际敲击，停顿时保持安静。场景预设可以保存音色和音量。&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;给静止画面加景深&lt;/strong&gt;　打开「画布 → 画面效果」，为全片、当前片段或选区调整景深、暗角和镜头质感。点击「对比原画」查看差别，无需先添加运镜。&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;为什么录完看不到按键，也听不到打字声？&lt;/summary&gt; 
+ &lt;p&gt;录制前在「设置 → 录制」打开「记录键盘提示」，或在剪辑台的「全片 → 按键」打开「下次录制时记录按键」。确认已授予辅助功能权限。录制时，键盘图标变蓝表示收到了标记。录完后，按键提示和打字声可以分别开关。&lt;/p&gt; 
+ &lt;p&gt;这项记录默认关闭。开启后只保留可编辑区域的敲击时间和常用的 ⌘ 组合键，跳过安全输入，不保存键入的文字。录制窗口时，输入焦点需要在所选窗口，鼠标可以停在窗口外。屏幕上的可见内容仍会被录进画面。没有按键记录的旧片段无法补出对应的敲击声。&lt;/p&gt; 
+&lt;/details&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;怎样调整取景、管理素材和切换轨道？&lt;/summary&gt; 
+ &lt;ul&gt; 
+  &lt;li&gt;点击监视器里的背景可直接更换背景。选择主画面后展开「布局」，调整位置、缩放与边距。双击滑杆恢复默认值。&lt;/li&gt; 
+  &lt;li&gt;在「运镜」中调整自动跟随与屏幕 3D。选中运镜后，在「过渡」里调运动模糊，在「画面效果」里调整这个镜头的景深、暗角和质感。本项目中新建的屏幕缩放和屏幕 3D 会记住上次手动调整的景深和暗角，包括关闭状态。&lt;/li&gt; 
+  &lt;li&gt;双击时间尺空白处添加标记，单击标记跳转。按住 &lt;kbd&gt;⌥&lt;/kbd&gt; 向左或向右拖出范围，双击范围改名。右键点击任意标记可清除所有标记，按 &lt;kbd&gt;⌘Z&lt;/kbd&gt; 可恢复。内置助手和连接到 DogSC 的 Codex 都能读取和添加标记。&lt;/li&gt; 
+  &lt;li&gt;某段动效播放卡顿时，右键选「预渲染此片段」，也可以框选多段或右键范围标记。标尺下的蓝线会分段变绿，变绿的部分可以先看，播放和暂停时都会继续准备。右键可取消任务或清除该范围的预渲染。&lt;/li&gt; 
+  &lt;li&gt;预览最高为 1080p、60 fps。暂停后仍能直接编辑原动效，声音跟随时间线，导出沿用原设置。全屏 HTML 片头没有叠加其他画面时，移动、裁短或改字幕通常可以复用已准备好的画面。&lt;/li&gt; 
+  &lt;li&gt;需要补录时，点剪辑台左下角的录制按钮唤出录制条，当前项目保持打开。再点一次，或点「隐藏录制条」即可收起。&lt;/li&gt; 
+  &lt;li&gt;锁定轨道可防止误改，隐藏轨道只收起对应的行。要去掉一条音轨的声音，点扬声器将它静音，这会影响成片。&lt;/li&gt; 
+  &lt;li&gt;导入其他录屏项目时，选「独立保存」可以在导入完成后移动原项目。选「引用原文件」则要保持原文件路径可用。&lt;/li&gt; 
+ &lt;/ul&gt; 
+&lt;/details&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;为什么开了后台预渲染，仍然需要常规导出？&lt;/summary&gt; 
+ &lt;p&gt;点「导出」左侧的「导出偏好」查看当前状态。接通电源后，DogSC 会在编辑间隙提前处理画面。不到 10 秒的短片按常规导出。画面需要美颜处理时，DogSC 会在导出时渲染。&lt;/p&gt; 
+ &lt;p&gt;随时都可以导出，不必等准备完成。改音量可复用已有画面，改分辨率、帧率、编码或画质则需要重新准备。画面达到 100% 后可能还在混音和拼接，显示「成片就绪」才表示整片已准备好。常规导出整片时会显示实际复用情况。开启缓存且空间足够时，取消导出后已完成的片段仍可复用。&lt;/p&gt; 
+ &lt;p&gt;在「设置 → 编辑与导出 → 导出缓存」可以查看占用，选择自动上限（32 GB）或自定义容量。打开项目时，「清理其他项目」保留当前项目的缓存。若调低上限会影响当前项目，会先提示确认。达到缓存上限时可以调高上限，磁盘可用空间不足时需要先腾出空间。&lt;/p&gt; 
+&lt;/details&gt; 
+&lt;h2&gt;从源码构建&lt;/h2&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;需要 Apple Silicon Mac、Xcode 26+ 和你自己的 Apple Development 证书&lt;/summary&gt; 
+ &lt;br /&gt; 
+ &lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;git clone https://github.com/laogou717/dogsc.git
+cd dogsc
+
+# 找到自己证书的 40 位 SHA-1 指纹
+security find-identity -v -p codesigning
+
+DOGSC_SIGNING_IDENTITY=&quot;&amp;lt;SHA-1 指纹&amp;gt;&quot; bash build-app.sh
+open &quot;.build/local/DogSC Dev.app&quot;
+&lt;/code&gt;&lt;/pre&gt; 
+ &lt;ul&gt; 
+  &lt;li&gt;脚本完成 Release 编译，组装图标、字体、本地化与 Sparkle，并签名整个 App。单独 &lt;code&gt;swift build&lt;/code&gt; 不会生成 &lt;code&gt;.app&lt;/code&gt;。&lt;/li&gt; 
+  &lt;li&gt;开发版 &lt;code&gt;DogSC Dev&lt;/code&gt;（&lt;code&gt;cn.laogou.dogsc.dev&lt;/code&gt;）与正式版的偏好和系统权限相互独立，也不接收正式版更新。&lt;/li&gt; 
+  &lt;li&gt;Xcode 不在 &lt;code&gt;/Applications&lt;/code&gt; 时，用 &lt;code&gt;DEVELOPER_DIR&lt;/code&gt; 指定位置。首次构建需要联网下载 Sparkle。&lt;/li&gt; 
+ &lt;/ul&gt; 
+&lt;/details&gt; 
+&lt;h2&gt;许可&lt;/h2&gt; 
+&lt;p&gt;源代码采用 &lt;a href=&quot;https://raw.githubusercontent.com/laogou717/dogsc/main/LICENSE&quot;&gt;MIT License&lt;/a&gt;。随附字体遵循其自身许可，见 &lt;a href=&quot;https://raw.githubusercontent.com/laogou717/dogsc/main/Resources/Fonts/README.md&quot;&gt;字体说明&lt;/a&gt;。&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ce3972be757da04d8496a9030d7f5af0ff7b78aa6982236816f1886f86427022/laogou717/dogsc" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

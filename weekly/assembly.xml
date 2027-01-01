@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Assembly Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of Assembly on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 07:56:02 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>leachim6/hello-world</title>
+      <link>https://github.com/leachim6/hello-world</link>
+      <description>&lt;p&gt;Hello world in every computer language. Thanks to everyone who contributes to this, make sure to see contributing.md for contribution instructions!&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://github.com/leachim6/hello-world/wikis&quot;&gt;http://github.com/leachim6/hello-world/wikis&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e6fae4cc3bf20b41229d22ffb5b9305c6f0169787a9b34c9d24d2d1a35498bfb/leachim6/hello-world" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>apple/swift-crypto</title>
+      <link>https://github.com/apple/swift-crypto</link>
+      <description>&lt;p&gt;Open-source implementation of a substantial portion of the API of Apple CryptoKit suitable for use on all Swift supported platforms.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://swiftpackageindex.com/apple/swift-crypto/documentation/crypto&quot;&gt;https://swiftpackageindex.com/apple/swift-crypto/documentation/crypto&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6d9653dd325c3693127f2f57223efd2794290dd8dbd45ced29f086c84c8920e6/apple/swift-crypto" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Rangi42/polishedcrystal</title>
+      <link>https://github.com/Rangi42/polishedcrystal</link>
+      <description>&lt;p&gt;An upgrade to Pokémon Crystal. Brings features and content up to date, and adds some original content.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.pokecommunity.com/threads/pok%C3%A9mon-polished-crystal-update-3-1-1.373172/&quot;&gt;https://www.pokecommunity.com/threads/pok%C3%A9mon-polished-crystal-update-3-1-1.373172/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/af139720fcfb7156db178a2f894275879b3ec55b980a488b07d7b856ff0dcc35/Rangi42/polishedcrystal" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>pq-code-package/mlkem-native</title>
+      <link>https://github.com/pq-code-package/mlkem-native</link>
+      <description>&lt;p&gt;Secure, fast, and portable C90 implementation of ML-KEM / FIPS 203&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://pq-code-package.github.io/mlkem-native/dev/bench/&quot;&gt;https://pq-code-package.github.io/mlkem-native/dev/bench/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/662b4fb9e2def1c65a5f65fcc059f3c42c73e0f89b415d9e1ab3f698417d48e1/pq-code-package/mlkem-native" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ROCm/rocm-libraries</title>
+      <link>https://github.com/ROCm/rocm-libraries</link>
+      <description>&lt;p&gt;super repo for rocm libraries&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3feaa65b70131c1fe694a463580204dbcad071add14441bbea65bffc1f0051ee/ROCm/rocm-libraries" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>86Box/roms</title>
+      <link>https://github.com/86Box/roms</link>
+      <description>&lt;p&gt;ROMs for the 86Box emulator. For development versions of 86Box, the recommended way to use this repository is to clone it instead of downloading the tagged releases.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/bf73b0674e01b69d65c352dd27773f4b1698d863a1f23a729a40c5d644d6802a/86Box/roms" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>apache/arrow-go</title>
+      <link>https://github.com/apache/arrow-go</link>
+      <description>&lt;p&gt;Official Go implementation of Apache Arrow&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://arrow.apache.org/go/&quot;&gt;https://arrow.apache.org/go/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/af124f077025368ff44ab9d19b6f2e0dcfaec8fb1b4822443c79d15db498ae3c/apache/arrow-go" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>riscv/riscv-arch-test</title>
+      <link>https://github.com/riscv/riscv-arch-test</link>
+      <description>&lt;p&gt;The RISC-V Architectural Certification Tests (ACTs) are a set of assembly language tests designed to certify that a design faithfully implements the RISC-V specification.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://riscv.atlassian.net/browse/RVG-141&quot;&gt;https://riscv.atlassian.net/browse/RVG-141&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/fa5c272ed56e455b14ca66b1d36c9d56280535447b242d1c8e0c8bc819e8d45d/riscv/riscv-arch-test" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>pq-code-package/mldsa-native</title>
+      <link>https://github.com/pq-code-package/mldsa-native</link>
+      <description>&lt;p&gt;Secure, fast, and portable C90 implementation of ML-DSA / FIPS 204&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://pq-code-package.github.io/mldsa-native/dev/bench/&quot;&gt;https://pq-code-package.github.io/mldsa-native/dev/bench/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f7730d8f426aa43ec38620c998439673984917f057f2a78a845f1ef76e5cff43/pq-code-package/mldsa-native" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>z88dk/z88dk</title>
+      <link>https://github.com/z88dk/z88dk</link>
+      <description>&lt;p&gt;The development kit for over a hundred z80 family machines - c compiler, assembler, linker, libraries.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.z88dk.org&quot;&gt;https://www.z88dk.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/755c6cedc88edba3be47af8c61d30e2f726b1e6a4a33855c3ef3a000d37a987f/z88dk/z88dk" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>briansmith/ring</title>
+      <link>https://github.com/briansmith/ring</link>
+      <description>&lt;p&gt;An experiment.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f7636d55f440cdaaf2f33f53dae02ab831c22e2a209b70f23f5edf71da963ec7/briansmith/ring" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>supranational/blst</title>
+      <link>https://github.com/supranational/blst</link>
+      <description>&lt;p&gt;Multilingual BLS12-381 signature library&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7586dda58e73cab614495495667d257712eb3360e706b8199ce0e6ca042195fd/supranational/blst" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>BLAKE3-team/BLAKE3</title>
+      <link>https://github.com/BLAKE3-team/BLAKE3</link>
+      <description>&lt;p&gt;the official Rust and C implementations of the BLAKE3 cryptographic hash function&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/11f40a363d4ffa9f31432180821f42b48f9d8b6f10dfc1ad476bce10c44ccefd/BLAKE3-team/BLAKE3" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>pret/pokecrystal</title>
+      <link>https://github.com/pret/pokecrystal</link>
+      <description>&lt;p&gt;Disassembly of Pokémon Crystal&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://pret.github.io/pokecrystal/&quot;&gt;https://pret.github.io/pokecrystal/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e39374d01ab6998d33f28fd9f420c0951a440caf2c2f3da495c419530bc00124/pret/pokecrystal" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>openhwfoundation/cva6</title>
+      <link>https://github.com/openhwfoundation/cva6</link>
+      <description>&lt;p&gt;The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Application class configurations are capable of booting Linux.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://docs.openhwgroup.org/projects/cva6-user-manual/&quot;&gt;https://docs.openhwgroup.org/projects/cva6-user-manual/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2d4dd8c30ae27c0859db7359dd3e93b677d7967d902822d8c1c0c045fd7eb132/openhwfoundation/cva6" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cemu-project/cemu_graphic_packs</title>
+      <link>https://github.com/cemu-project/cemu_graphic_packs</link>
+      <description>&lt;p&gt;Community Graphic Packs for Cemu&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://cemu-project.github.io/cemu_graphic_packs/&quot;&gt;https://cemu-project.github.io/cemu_graphic_packs/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/78496486/8e3b8680-2d88-11eb-90a5-b416bd64998a" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>fdemusso/OpenCarin</title>
+      <link>https://github.com/fdemusso/OpenCarin</link>
+      <description>&lt;p&gt;Open-source reverse-engineering and map compilation toolkit for Philips/VDO CARiN navigation databases (BMW MK3/MK4, Renault, VDO Dayton)&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://fdemusso.github.io/OpenCarin/&quot;&gt;https://fdemusso.github.io/OpenCarin/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/36d5d6b4caaeedeae9b13834ffc2620cd5111d663d44b0febde1623961db9172/fdemusso/OpenCarin" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>hiteshchoudhary/open-source-contribution</title>
+      <link>https://github.com/hiteshchoudhary/open-source-contribution</link>
+      <description>&lt;p&gt;A repo to contribute in open source via README only. A dream repo for open source beginner&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8790e83ad3f4341a5deac7b0cf737509eb71ff27e4e6ee45ca9fb07040c16d28/hiteshchoudhary/open-source-contribution" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>chrislgarry/Apollo-11</title>
+      <link>https://github.com/chrislgarry/Apollo-11</link>
+      <description>&lt;p&gt;Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/507a749c7934570f4815280580a9df2a1814725eafdc5149f82671caf1cb3804/chrislgarry/Apollo-11" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>giaf/blasfeo</title>
+      <link>https://github.com/giaf/blasfeo</link>
+      <description>&lt;p&gt;Basic linear algebra subroutines for embedded optimization&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/05c8f825cb7331b48ee2e9ef8ef8eaed5717ec33a9294551a23cf67e4bba3768/giaf/blasfeo" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

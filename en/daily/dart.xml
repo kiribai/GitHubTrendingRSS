@@ -1,0 +1,792 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Dart Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of Dart on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:00:12 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>ente/ente</title>
+      <link>https://github.com/ente/ente</link>
+      <description>&lt;p&gt;💚 End-to-end encrypted cloud for everything.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://ente.com&quot;&gt;https://ente.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;div align=&quot;center&quot;&gt; 
+ &lt;img src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/ente-rocketship.png&quot; width=&quot;400&quot; /&gt; 
+ &lt;p&gt;Fully open source end-to-end encrypted photos, authenticators and more.&lt;/p&gt; 
+&lt;/div&gt; 
+&lt;h1&gt;Ente&lt;/h1&gt; 
+&lt;p&gt;Ente is a service that provides a fully open source, end-to-end encrypted platform for you to store your data in the cloud without needing to trust the service provider. On top of this platform, we have built three apps so far: Ente Photos (an alternative to Apple and Google Photos), Ente Locker (a safe space for your most important documents and credentials), and Ente Auth (a 2FA alternative to the deprecated Authy).&lt;/p&gt; 
+&lt;p&gt;This monorepo contains all our source code - the client apps (iOS / Android / F-Droid / Web / Linux / macOS / Windows) for both the products (and more planned future ones!), and the server that powers them.&lt;/p&gt; 
+&lt;p&gt;Our source code and cryptography have been externally audited by Cure53 (a German cybersecurity firm, arguably the world&#39;s best), Symbolic Software (French cryptography experts) and Fallible (an Indian penetration testing firm).&lt;/p&gt; 
+&lt;p&gt;Learn more at &lt;a href=&quot;https://ente.com&quot;&gt;ente.com&lt;/a&gt;.&lt;/p&gt; 
+&lt;br /&gt; 
+&lt;h2&gt;Ente Photos&lt;/h2&gt; 
+&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/photos.png&quot; alt=&quot;Screenshots of Ente Photos&quot; /&gt;&lt;/p&gt; 
+&lt;p&gt;Our flagship product. Face detection. Semantic search. Private sharing. Collaborative albums. Family plans. Easy import, easier export. Background uploads. 2x data replication. The list goes on. And of course, all of this, while being fully end-to-end encrypted across platforms.&lt;/p&gt; 
+&lt;p&gt;Ente Photos is a paid service, but we offer 10GB of free storage. You can also clone this repository and choose to self-host.&lt;/p&gt; 
+&lt;br /&gt; 
+&lt;div align=&quot;center&quot;&gt; 
+ &lt;p&gt;&lt;a href=&quot;https://apps.apple.com/app/id1542026904&quot;&gt;&lt;img height=&quot;40&quot; src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/app-store-badge.svg?sanitize=true&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://play.google.com/store/apps/details?id=io.ente.photos&quot;&gt;&lt;img height=&quot;40&quot; src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/play-store-badge.png&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://f-droid.org/packages/io.ente.photos.fdroid/&quot;&gt;&lt;img height=&quot;40&quot; src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/f-droid-badge.png&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22io.ente.photos.independent%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fente%2Fente%22%2C%22author%22%3A%22ente%22%2C%22name%22%3A%22Ente%20Photos%22%2C%22preferredApkIndex%22%3A0%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22filterReleaseTitlesByRegEx%5C%22%3A%5C%22%5C%22%2C%5C%22filterReleaseNotesByRegEx%5C%22%3A%5C%22%5C%22%2C%5C%22verifyLatestTag%5C%22%3Afalse%2C%5C%22dontSortReleasesList%5C%22%3Atrue%2C%5C%22useLatestAssetDateAsReleaseDate%5C%22%3Afalse%2C%5C%22releaseTitleAsVersion%5C%22%3Afalse%2C%5C%22trackOnly%5C%22%3Afalse%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%5C%22%2C%5C%22versionDetection%5C%22%3Atrue%2C%5C%22releaseDateAsVersion%5C%22%3Afalse%2C%5C%22useVersionCodeAsOSVersion%5C%22%3Afalse%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22ente-photos*%5C%22%2C%5C%22invertAPKFilter%5C%22%3Afalse%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22appName%5C%22%3A%5C%22%5C%22%2C%5C%22shizukuPretendToBeGooglePlay%5C%22%3Afalse%2C%5C%22allowInsecure%5C%22%3Afalse%2C%5C%22exemptFromBackgroundUpdates%5C%22%3Afalse%2C%5C%22skipUpdateNotifications%5C%22%3Afalse%2C%5C%22about%5C%22%3A%5C%22%5C%22%7D%22%2C%22overrideSource%22%3Anull%7D&quot;&gt;&lt;img height=&quot;40&quot; src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/obtainium-badge.png&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://ente.com/download/desktop&quot;&gt;&lt;img height=&quot;40&quot; src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/desktop-badge.png&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://photos.ente.com&quot;&gt;&lt;img height=&quot;40&quot; src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/web-badge.svg?sanitize=true&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;/div&gt; 
+&lt;br /&gt; 
+&lt;h2&gt;Ente Auth&lt;/h2&gt; 
+&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/auth.png&quot; alt=&quot;Screenshots of Ente Photos&quot; /&gt;&lt;/p&gt; 
+&lt;p&gt;Our labour of love. Two years ago, while building Ente Photos, we realized that there was no open source end-to-end encrypted authenticator app. We already had the building blocks, so we built one.&lt;/p&gt; 
+&lt;p&gt;Ente Auth is free, and will remain free forever. You can use it without an account, and sign up only if you want encrypted backups and sync. If you like the service and want to give back, please check out Ente Photos or spread the word.&lt;/p&gt; 
+&lt;br /&gt; 
+&lt;div align=&quot;center&quot;&gt; 
+ &lt;p&gt;&lt;a href=&quot;https://apps.apple.com/app/id6444121398&quot;&gt;&lt;img height=&quot;40&quot; src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/app-store-badge.svg?sanitize=true&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://play.google.com/store/apps/details?id=io.ente.auth&quot;&gt;&lt;img height=&quot;40&quot; src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/play-store-badge.png&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://f-droid.org/packages/io.ente.auth/&quot;&gt;&lt;img height=&quot;40&quot; src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/f-droid-badge.png&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22io.ente.auth.independent%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fente%2Fente%22%2C%22author%22%3A%22ente%22%2C%22name%22%3A%22Ente%20Auth%22%2C%22preferredApkIndex%22%3A0%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22filterReleaseTitlesByRegEx%5C%22%3A%5C%22%5C%22%2C%5C%22filterReleaseNotesByRegEx%5C%22%3A%5C%22%5C%22%2C%5C%22verifyLatestTag%5C%22%3Afalse%2C%5C%22dontSortReleasesList%5C%22%3Atrue%2C%5C%22useLatestAssetDateAsReleaseDate%5C%22%3Afalse%2C%5C%22releaseTitleAsVersion%5C%22%3Afalse%2C%5C%22trackOnly%5C%22%3Afalse%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%5C%22%2C%5C%22versionDetection%5C%22%3Atrue%2C%5C%22releaseDateAsVersion%5C%22%3Afalse%2C%5C%22useVersionCodeAsOSVersion%5C%22%3Afalse%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22ente-auth*%5C%22%2C%5C%22invertAPKFilter%5C%22%3Afalse%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22appName%5C%22%3A%5C%22%5C%22%2C%5C%22shizukuPretendToBeGooglePlay%5C%22%3Afalse%2C%5C%22allowInsecure%5C%22%3Afalse%2C%5C%22exemptFromBackgroundUpdates%5C%22%3Afalse%2C%5C%22skipUpdateNotifications%5C%22%3Afalse%2C%5C%22about%5C%22%3A%5C%22%5C%22%7D%22%2C%22overrideSource%22%3Anull%7D&quot;&gt;&lt;img height=&quot;40&quot; src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/obtainium-badge.png&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/ente/ente/releases?q=tag%3Aauth-v4&quot;&gt;&lt;img height=&quot;40&quot; src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/desktop-badge.png&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://auth.ente.com&quot;&gt;&lt;img height=&quot;40&quot; src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/web-badge.svg?sanitize=true&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;/div&gt; 
+&lt;br /&gt; 
+&lt;h2&gt;Ente Locker&lt;/h2&gt; 
+&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/locker.png&quot; alt=&quot;Screenshots of Ente Locker&quot; /&gt;&lt;/p&gt; 
+&lt;p&gt;Protect your most important documents, credentials, and notes with end-to-end encryption. Share privately with people you trust, and set up access for emergencies. Available for iOS and Android.&lt;/p&gt; 
+&lt;p&gt;Ente Locker is free for up to 100 items. If you&#39;re subscribed to Ente Photos, you can store up to 1000 items. Learn more at &lt;a href=&quot;https://ente.com/locker&quot;&gt;ente.com/locker&lt;/a&gt;.&lt;/p&gt; 
+&lt;div align=&quot;center&quot;&gt; 
+ &lt;p&gt;&lt;a href=&quot;https://apps.apple.com/us/app/ente-locker/id6747611956&quot;&gt;&lt;img height=&quot;40&quot; src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/app-store-badge.svg?sanitize=true&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://play.google.com/store/apps/details?id=io.ente.locker&quot;&gt;&lt;img height=&quot;40&quot; src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/play-store-badge.png&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://f-droid.org/packages/io.ente.locker.fdroid/&quot;&gt;&lt;img height=&quot;40&quot; src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/f-droid-badge.png&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22io.ente.locker.independent%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fente%2Fente%22%2C%22author%22%3A%22ente%22%2C%22name%22%3A%22Ente%20Locker%22%2C%22preferredApkIndex%22%3A0%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22filterReleaseTitlesByRegEx%5C%22%3A%5C%22%5C%22%2C%5C%22filterReleaseNotesByRegEx%5C%22%3A%5C%22%5C%22%2C%5C%22verifyLatestTag%5C%22%3Afalse%2C%5C%22dontSortReleasesList%5C%22%3Atrue%2C%5C%22useLatestAssetDateAsReleaseDate%5C%22%3Afalse%2C%5C%22releaseTitleAsVersion%5C%22%3Afalse%2C%5C%22trackOnly%5C%22%3Afalse%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%5C%22%2C%5C%22versionDetection%5C%22%3Atrue%2C%5C%22releaseDateAsVersion%5C%22%3Afalse%2C%5C%22useVersionCodeAsOSVersion%5C%22%3Afalse%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22ente-locker*%5C%22%2C%5C%22invertAPKFilter%5C%22%3Afalse%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22appName%5C%22%3A%5C%22%5C%22%2C%5C%22shizukuPretendToBeGooglePlay%5C%22%3Afalse%2C%5C%22allowInsecure%5C%22%3Afalse%2C%5C%22exemptFromBackgroundUpdates%5C%22%3Afalse%2C%5C%22skipUpdateNotifications%5C%22%3Afalse%2C%5C%22about%5C%22%3A%5C%22%5C%22%7D%22%2C%22overrideSource%22%3Anull%7D&quot;&gt;&lt;img height=&quot;40&quot; src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/obtainium-badge.png&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;/div&gt; 
+&lt;br /&gt; 
+&lt;h2&gt;Contributing&lt;/h2&gt; 
+&lt;p&gt;Want to get aboard the Ente hype train? Welcome along! Don&#39;t hesitate if you&#39;re not a developer, there are many other important ways in which &lt;a href=&quot;https://raw.githubusercontent.com/ente/ente/main/CONTRIBUTING.md&quot;&gt;you can contribute&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Support&lt;/h2&gt; 
+&lt;p&gt;We are never more than an email away. For the various ways to ask for help, please see our &lt;a href=&quot;https://raw.githubusercontent.com/ente/ente/main/SUPPORT.md&quot;&gt;support guide&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Community&lt;/h2&gt; 
+&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/ente-ducky.png&quot; width=&quot;200&quot; alt=&quot;Ente&#39;s Mascot, Ducky,
+    inviting people to Ente&#39;s source code repository&quot; /&gt;&lt;/p&gt; 
+&lt;p&gt;Please visit the &lt;a href=&quot;https://ente.com/about#community&quot;&gt;community section&lt;/a&gt; for all the ways to connect with our community.&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://discord.gg/z2YVKkycX3&quot;&gt;&lt;img src=&quot;https://img.shields.io/discord/948937918347608085?style=for-the-badge&amp;amp;logo=Discord&amp;amp;logoColor=white&amp;amp;label=Discord&quot; alt=&quot;Discord&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://ente.com/blog/rss.xml&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/blog-rss-F88900?style=for-the-badge&amp;amp;logo=rss&amp;amp;logoColor=white&quot; alt=&quot;Ente&#39;s Blog RSS&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://twitter.com/enteio&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/twitter.svg?sanitize=true&quot; alt=&quot;Twitter&quot; /&gt;&lt;/a&gt; &amp;nbsp; &lt;a href=&quot;https://fosstodon.org/@ente&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ente/ente/main/.github/assets/mastodon.svg?sanitize=true&quot; alt=&quot;Mastodon&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;hr /&gt; 
+&lt;h2&gt;Security&lt;/h2&gt; 
+&lt;p&gt;If you believe you have found a security vulnerability, please responsibly disclose it by emailing &lt;a href=&quot;mailto:security@ente.com&quot;&gt;security@ente.com&lt;/a&gt; or &lt;a href=&quot;https://github.com/ente/ente/security/advisories/new&quot;&gt;using this link&lt;/a&gt; instead of opening a public issue. We will investigate all legitimate reports. To know more, please see our &lt;a href=&quot;https://raw.githubusercontent.com/ente/ente/main/SECURITY.md&quot;&gt;security policy&lt;/a&gt;.&lt;/p&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/560284721/287de75f-f76a-44bd-80af-773a3f2d0960" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>harmonoid/harmonoid</title>
+      <link>https://github.com/harmonoid/harmonoid</link>
+      <description>&lt;p&gt;🎵 Beautiful music player for desktop &amp; mobile.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://harmonoid.com&quot;&gt;https://harmonoid.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;p&gt;&lt;img align=&quot;left&quot; src=&quot;https://user-images.githubusercontent.com/28951144/190144379-364185ea-3e3e-4f41-87fd-9581acfc7f7f.png&quot; width=&quot;64&quot; height=&quot;64&quot; /&gt;&lt;/p&gt; 
+&lt;h1 align=&quot;left&quot;&gt;Harmonoid&lt;/h1&gt; 
+&lt;p&gt;&lt;strong&gt;🎵 Beautiful music player for desktop &amp;amp; mobile&lt;/strong&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://harmonoid.com/downloads&quot;&gt;Download&lt;/a&gt; • Available for Windows, GNU/Linux, macOS, Android &amp;amp; iOS!&lt;/p&gt; 
+&lt;p&gt;&lt;img src=&quot;https://github.com/harmonoid/harmonoid/raw/screenshots/macos/light-2/0.webp?raw=true&quot; alt=&quot;&quot; /&gt; &lt;img src=&quot;https://github.com/harmonoid/harmonoid/raw/screenshots/macos/light-2/1.webp?raw=true&quot; alt=&quot;&quot; /&gt; &lt;img src=&quot;https://github.com/harmonoid/harmonoid/raw/screenshots/macos/light-2/2.webp?raw=true&quot; alt=&quot;&quot; /&gt; &lt;img src=&quot;https://github.com/harmonoid/harmonoid/raw/screenshots/macos/light-2/3.webp?raw=true&quot; alt=&quot;&quot; /&gt; &lt;img src=&quot;https://github.com/harmonoid/harmonoid/raw/screenshots/macos/light-2/4.webp?raw=true&quot; alt=&quot;&quot; /&gt; &lt;img src=&quot;https://github.com/harmonoid/harmonoid/raw/screenshots/macos/light-2/7.webp?raw=true&quot; alt=&quot;&quot; /&gt; &lt;img src=&quot;https://github.com/harmonoid/harmonoid/raw/screenshots/macos/dark-2/0.webp?raw=true&quot; alt=&quot;&quot; /&gt; &lt;img src=&quot;https://github.com/harmonoid/harmonoid/raw/screenshots/macos/dark-2/1.webp?raw=true&quot; alt=&quot;&quot; /&gt; &lt;img src=&quot;https://github.com/harmonoid/harmonoid/raw/screenshots/macos/dark-2/2.webp?raw=true&quot; alt=&quot;&quot; /&gt; &lt;img src=&quot;https://github.com/harmonoid/harmonoid/raw/screenshots/macos/dark-2/3.webp?raw=true&quot; alt=&quot;&quot; /&gt; &lt;img src=&quot;https://github.com/harmonoid/harmonoid/raw/screenshots/macos/dark-2/4.webp?raw=true&quot; alt=&quot;&quot; /&gt; &lt;img src=&quot;https://github.com/harmonoid/harmonoid/raw/screenshots/macos/dark-2/7.webp?raw=true&quot; alt=&quot;&quot; /&gt;&lt;/p&gt; 
+&lt;table&gt; 
+ &lt;tbody&gt;
+  &lt;tr&gt; 
+   &lt;td&gt; &lt;img src=&quot;https://github.com/harmonoid/harmonoid/raw/screenshots/ios/light-3/0.webp?raw=true&quot; /&gt; &lt;/td&gt; 
+   &lt;td&gt; &lt;img src=&quot;https://github.com/harmonoid/harmonoid/raw/screenshots/ios/light-3/1.webp?raw=true&quot; /&gt; &lt;/td&gt; 
+   &lt;td&gt; &lt;img src=&quot;https://github.com/harmonoid/harmonoid/raw/screenshots/ios/light-3/2.webp?raw=true&quot; /&gt; &lt;/td&gt; 
+   &lt;td&gt; &lt;img src=&quot;https://github.com/harmonoid/harmonoid/raw/screenshots/ios/light-3/3.webp?raw=true&quot; /&gt; &lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt; &lt;img src=&quot;https://github.com/harmonoid/harmonoid/raw/screenshots/ios/dark-3/4.webp?raw=true&quot; /&gt; &lt;/td&gt; 
+   &lt;td&gt; &lt;img src=&quot;https://github.com/harmonoid/harmonoid/raw/screenshots/ios/dark-3/6.webp?raw=true&quot; /&gt; &lt;/td&gt; 
+   &lt;td&gt; &lt;img src=&quot;https://github.com/harmonoid/harmonoid/raw/screenshots/ios/dark-3/7.webp?raw=true&quot; /&gt; &lt;/td&gt; 
+   &lt;td&gt; &lt;img src=&quot;https://github.com/harmonoid/harmonoid/raw/screenshots/ios/dark-3/8.webp?raw=true&quot; /&gt; &lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt;
+&lt;/table&gt; 
+&lt;h2&gt;Features&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Performant media library &amp;amp; tag reader.&lt;/li&gt; 
+ &lt;li&gt;Material Design 3 &amp;amp; 2.&lt;/li&gt; 
+ &lt;li&gt;Light &amp;amp; dark themes.&lt;/li&gt; 
+ &lt;li&gt;Lyrics (LRC, tags &amp;amp; online).&lt;/li&gt; 
+ &lt;li&gt;Lyrics translations.&lt;/li&gt; 
+ &lt;li&gt;Notification lyrics.&lt;/li&gt; 
+ &lt;li&gt;Artist images.&lt;/li&gt; 
+ &lt;li&gt;Playlists.&lt;/li&gt; 
+ &lt;li&gt;Gapless playback.&lt;/li&gt; 
+ &lt;li&gt;Speed adjustment.&lt;/li&gt; 
+ &lt;li&gt;Pitch adjustment.&lt;/li&gt; 
+ &lt;li&gt;Volume boost.&lt;/li&gt; 
+ &lt;li&gt;Crossfade.&lt;/li&gt; 
+ &lt;li&gt;ReplayGain.&lt;/li&gt; 
+ &lt;li&gt;Exclusive audio.&lt;/li&gt; 
+ &lt;li&gt;Tag editor.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;http://Last.fm&quot;&gt;Last.fm&lt;/a&gt; integration.&lt;/li&gt; 
+ &lt;li&gt;ListenBrainz integration.&lt;/li&gt; 
+ &lt;li&gt;Discord RPC integration.&lt;/li&gt; 
+ &lt;li&gt;mpv/FFmpeg backend. Supports all file formats.&lt;/li&gt; 
+ &lt;li&gt;Multiple artist &amp;amp; genre support.&lt;/li&gt; 
+ &lt;li&gt;Fallback cover support. e.g. cover.jpg, Folder.jpg etc.&lt;/li&gt; 
+ &lt;li&gt;Small installer (≈ 35 MB) &amp;amp; low RAM usage (≈ 150 MB).&lt;/li&gt; 
+ &lt;li&gt;Excellent backward compatibility, Windows 10+, macOS 10.15+, Android 7.0+ &amp;amp; iOS 14.0+.&lt;/li&gt; 
+ &lt;li&gt;Portable.&lt;/li&gt; 
+ &lt;li&gt;Cross-platform (Windows, GNU/Linux, macOS, Android &amp;amp; iOS).&lt;/li&gt; 
+ &lt;li&gt;System Media Transport Controls &amp;amp; Taskbar Thumbnail Toolbar for Windows.&lt;/li&gt; 
+ &lt;li&gt;D-Bus MPRIS controls for GNU/Linux.&lt;/li&gt; 
+ &lt;li&gt;MPNowPlayingInfoCenter for macOS &amp;amp; iOS.&lt;/li&gt; 
+ &lt;li&gt;Notification.MediaStyle for Android.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Why&lt;/h2&gt; 
+&lt;p&gt;It&#39;s really hard to find software with good design &amp;amp; animations on desktop. It&#39;s almost like desktop app developers don&#39;t have faith in adding animations to their UI. Other music players, which look kind-of good don&#39;t work properly, refuse to support an audio format, read tags incorrectly, don&#39;t have my favorite feature or simply use electron.js.&lt;/p&gt; 
+&lt;p&gt;Harmonoid very strictly implements Material Design to be a consistent, cohesive &amp;amp; modern music player for all platforms. There are no inconsistent paddings, spacings or weird alignments to make me feel uncomfortable. It&#39;s built with care &amp;amp; proper time is given to everything.&lt;/p&gt; 
+&lt;h2&gt;Localizations&lt;/h2&gt; 
+&lt;p&gt;You can help the project by adding or updating localizations at &lt;a href=&quot;https://github.com/harmonoid/localizations&quot;&gt;harmonoid/localizations&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;License&lt;/h2&gt; 
+&lt;p&gt;This project &amp;amp; the work under this repository is governed by &lt;a href=&quot;https://polyformproject.org/licenses/strict/1.0.0&quot;&gt;PolyForm Strict License 1.0.0&lt;/a&gt; that can be found in the &lt;a href=&quot;https://github.com/harmonoid/harmonoid/raw/master/LICENSE&quot;&gt;LICENSE&lt;/a&gt; file.&lt;/p&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/284947581/6f70a319-b34e-4587-82c1-070844d18058" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Catrobat/Paintroid-Flutter</title>
+      <link>https://github.com/Catrobat/Paintroid-Flutter</link>
+      <description>&lt;h1&gt;Paintroid&lt;/h1&gt; 
+&lt;p&gt;Paintroid, also known as &lt;strong&gt;Pocket Paint&lt;/strong&gt;, is associated to &lt;a href=&quot;https://github.com/Catrobat/Catroid&quot;&gt;Catroid&lt;/a&gt;. It is a graphical paint editor application for the Android platform that, among others, allows setting parts of pictures to transparent.&lt;/p&gt; 
+&lt;p&gt;Since Pocket Paint is now available in &lt;strong&gt;Google Play store&lt;/strong&gt; you can also download Paintroid (Pocket Paint) from &lt;a href=&quot;https://play.google.com/store/apps/details?id=org.catrobat.paintroid&quot;&gt;here&lt;/a&gt;. Alternatively, you can find it on **F-Droid ** &lt;a href=&quot;https://f-droid.org/packages/org.catrobat.paintroid/&quot;&gt;here&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;For more information oriented towards developers please visit our &lt;a href=&quot;http://developer.catrobat.org/&quot;&gt;developers page&lt;/a&gt;.&lt;/p&gt; 
+&lt;blockquote&gt; 
+ &lt;p&gt;&lt;strong&gt;Note&lt;/strong&gt; This repository is the Flutter version of &lt;a href=&quot;https://github.com/Catrobat/Paintroid&quot;&gt;Paintroid&lt;/a&gt;&lt;/p&gt; 
+&lt;/blockquote&gt; 
+&lt;h2&gt;Getting Started&lt;/h2&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Install &lt;a href=&quot;https://docs.flutter.dev/get-started/install&quot;&gt;Flutter&lt;/a&gt;: 
+  &lt;ul&gt; 
+   &lt;li&gt;Currently used version specified in &lt;em&gt;.github/workflows/main.yml&lt;/em&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;strong&gt;Recommended&lt;/strong&gt;: Use &lt;a href=&quot;https://fvm.app/&quot;&gt;fvm&lt;/a&gt; for managing Flutter versions&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;Get dependencies: &lt;code&gt;make get&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;Run app: &lt;code&gt;make run&lt;/code&gt;&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;p&gt;Alternatively &lt;code&gt;make all&lt;/code&gt; can be used to:&lt;/p&gt; 
+&lt;blockquote&gt; 
+ &lt;p&gt;&lt;code&gt;flutter clean&lt;/code&gt; → &lt;code&gt;flutter pub get&lt;/code&gt; → &lt;code&gt;build_runner build&lt;/code&gt; → → &lt;code&gt;flutter run&lt;/code&gt;&lt;/p&gt; 
+&lt;/blockquote&gt; 
+&lt;h2&gt;Building generated files&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;run &lt;code&gt;make build&lt;/code&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Tests&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Run tests for &lt;strong&gt;all&lt;/strong&gt; packages: 
+  &lt;ul&gt; 
+   &lt;li&gt;all: &lt;code&gt;make test&lt;/code&gt;&lt;/li&gt; 
+   &lt;li&gt;unit: &lt;code&gt;make unit&lt;/code&gt;&lt;/li&gt; 
+   &lt;li&gt;widget: &lt;code&gt;make widget&lt;/code&gt;&lt;/li&gt; 
+   &lt;li&gt;integration: &lt;code&gt;make integration&lt;/code&gt;&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;&lt;strong&gt;For integration tests:&lt;/strong&gt;&lt;/p&gt; 
+&lt;p&gt;Run the integration tests &lt;strong&gt;without device&lt;/strong&gt;:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Run &lt;code&gt;make integration&lt;/code&gt; to run all integration tests&lt;/li&gt; 
+ &lt;li&gt;Run &lt;code&gt;make integration target=name_test&lt;/code&gt; to run a specific integration test file example: &lt;code&gt;make integration target=line_tool&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;Run &lt;code&gt;make integration target=name_test id=n&lt;/code&gt; to run a specific test in a file example: &lt;code&gt;make integration target=line_tool id=1&lt;/code&gt; (make sure to add the &lt;code&gt;test&lt;/code&gt; suffix to the test file name)&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;p&gt;Run the integration tests &lt;strong&gt;with device&lt;/strong&gt;:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Make sure you have an iOS/Android device online by running &lt;code&gt;flutter devices&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;Run &lt;code&gt;make integration-drive&lt;/code&gt; to run all integration tests&lt;/li&gt; 
+ &lt;li&gt;Run &lt;code&gt;make integration-drive target=name_test&lt;/code&gt; to run a specific integration test file example: &lt;code&gt;make integration-drive target=line_tool&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;Run &lt;code&gt;make integration-drive target=name_test id=x&lt;/code&gt; to run a specific test in a file example: &lt;code&gt;make integration-drive target=line_tool id=1&lt;/code&gt; (make sure to add the &lt;code&gt;test&lt;/code&gt; suffix to the file name)&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h2&gt;Issues&lt;/h2&gt; 
+&lt;p&gt;&lt;strong&gt;Please report all bugs on our &lt;a href=&quot;https://catrobat.atlassian.net/jira/&quot;&gt;Jira Bugtracker&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt; 
+&lt;h2&gt;Contributing&lt;/h2&gt; 
+&lt;p&gt;If you want to contribute we suggest that you start with &lt;a href=&quot;https://help.github.com/articles/fork-a-repo/&quot;&gt;forking&lt;/a&gt; our repository and browse the code. Then you can look at our &lt;a href=&quot;https://catrobat.atlassian.net/jira/software/c/projects/PAINTROID/issues/PAINTROID-678?filter=allissues&amp;amp;jql=project%20%3D%20%22PAINTROID%22%0Aand%20status%20%3D%20%22Ready%20For%20Development%22%0Aand%20assignee%20%3D%20empty%0Aand%20type%20in%20%28Bug%2C%20Story%2C%20Task%29%0Aand%20labels%20%3D%20Flutter%0AORDER%20BY%20created%20DESC&quot;&gt;Issue-Tracker&lt;/a&gt; and start with fixing one ticket. Please make sure to pick a ticket with the status &quot;Ready for development&quot; and comment on the ticket that you are working on it. We strictly use &lt;a href=&quot;http://c2.com/cgi/wiki?TestDrivenDevelopment&quot;&gt;Test-Driven Development&lt;/a&gt; and &lt;a href=&quot;http://www.planetgeek.ch/wp-content/uploads/2013/06/Clean-Code-V2.2.pdf&quot;&gt;Clean Code&lt;/a&gt;, so first read everything you can about these development methods. Code developed in a different style will not be accepted. When you are done, comment again on the ticket and create a pull request on github. After you&#39;ve created a pull request we will review your code and do a full testrun on your branch.&lt;/p&gt; 
+&lt;p&gt;Let&#39;s start to set up the working environment using the instructions in our &lt;a href=&quot;https://github.com/Catrobat/Catroid/wiki/Setup-working-environment&quot;&gt;Wiki&lt;/a&gt;!&lt;/p&gt; 
+&lt;h2&gt;Resources and links&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://play.google.com/store/apps/details?id=org.catrobat.paintroid&quot;&gt;Google Play Store Download&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://f-droid.org/packages/org.catrobat.paintroid/&quot;&gt;F-Droid Download&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/Catrobat/Catroid/wiki/Frequently-Asked-Questions&quot;&gt;Frequently Asked Questions&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;http://developer.catrobat.org/credits&quot;&gt;Credits&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.openhub.net/p/catrobat/&quot;&gt;Statistics on OpenHub&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;http://twitter.com/Catroid&quot;&gt;Twitter&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://groups.google.com/forum/?fromgroups#!forum/catrobat&quot;&gt;Our Google group&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;License&lt;/h2&gt; 
+&lt;p&gt;&lt;a href=&quot;http://developer.catrobat.org/licenses&quot;&gt;License&lt;/a&gt; of our project (mainly AGPL v3).&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/baa0cb18d0d8d268468e80ec25f474c0b69a512a796fe023414c34f9fbbd3324/Catrobat/Paintroid-Flutter" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ImranR98/Obtainium</title>
+      <link>https://github.com/ImranR98/Obtainium</link>
+      <description>&lt;p&gt;Get Android app updates straight from the source.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://obtainium.imranr.dev&quot;&gt;https://obtainium.imranr.dev&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/icon_small.png&quot; alt=&quot;Obtainium Icon&quot; /&gt; Obtainium&lt;/h1&gt; 
+&lt;p&gt;Get Android app updates straight from the source.&lt;/p&gt; 
+&lt;p&gt;Obtainium allows you to install and update apps directly from their releases pages, and receive notifications when new releases are made available.&lt;/p&gt; 
+&lt;p&gt;Learn More:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://wiki.obtainium.imranr.dev/&quot;&gt;Obtainium Wiki&lt;/a&gt; (&lt;a href=&quot;https://github.com/ImranR98/Obtainium-Wiki&quot;&gt;repository&lt;/a&gt;)&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=0MF_v2OBncw&quot;&gt;Obtainium 101&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=BlzdK-L5wFg&quot;&gt;How to Use Obtainium: Beginner to Advanced Guide&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Other Links:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://obtainium.imranr.dev&quot;&gt;Website&lt;/a&gt; (&lt;a href=&quot;https://github.com/ImranR98/obtainium.imranr.dev&quot;&gt;repository&lt;/a&gt;)&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://apps.obtainium.imranr.dev/&quot;&gt;Crowdsourced app configurations&lt;/a&gt; (&lt;a href=&quot;https://github.com/ImranR98/apps.obtainium.imranr.dev&quot;&gt;repository&lt;/a&gt;)&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/privacyguides/verified-apps-android&quot;&gt;&quot;Verified Apps&quot;&lt;/a&gt; - App verification tool (recommended, integrates with Obtainium)&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://youtu.be/FFz57zNR_M0&quot;&gt;Side Of Burritos - You should use this instead of F-Droid | How to use app RSS feed&lt;/a&gt; - Original motivation for this app&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Currently supported App sources:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Open Source - General: 
+  &lt;ul&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://github.com/&quot;&gt;GitHub&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://gitlab.com/&quot;&gt;GitLab&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://forgejo.org/&quot;&gt;Forgejo&lt;/a&gt; (&lt;a href=&quot;https://codeberg.org/&quot;&gt;Codeberg&lt;/a&gt;)&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://f-droid.org/&quot;&gt;F-Droid&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;Third Party F-Droid Repos&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://android.izzysoft.de/&quot;&gt;IzzyOnDroid&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://git.sr.ht/&quot;&gt;SourceHut&lt;/a&gt;&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;Other - General: 
+  &lt;ul&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://apkpure.net/&quot;&gt;APKPure&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://aptoide.com/&quot;&gt;Aptoide&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://uptodown.com/&quot;&gt;Uptodown&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://itch.io/&quot;&gt;itch.io&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://appgallery.huawei.com/&quot;&gt;Huawei AppGallery&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://sj.qq.com/&quot;&gt;Tencent App Store&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://h5.appstore.vivo.com.cn/&quot;&gt;vivo App Store (CN)&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://rustore.ru/&quot;&gt;RuStore&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://www.farsroid.com&quot;&gt;Farsroid&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://galaxystore.samsung.com/&quot;&gt;Samsung Galaxy Store&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://liteapks.com/&quot;&gt;LiteAPKs&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://apk4free.net/&quot;&gt;APK4Free&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://coolapk.com/&quot;&gt;CoolApk&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://sourceforge.net/&quot;&gt;SourceForge&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;Jenkins Jobs&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://apkmirror.com/&quot;&gt;APKMirror&lt;/a&gt; &lt;em&gt;(Track-Only)&lt;/em&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://rockmods.net/&quot;&gt;RockMods&lt;/a&gt; &lt;em&gt;(Track-Only)&lt;/em&gt;&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;Other - App-Specific: 
+  &lt;ul&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://telegram.org/&quot;&gt;Telegram App&lt;/a&gt;&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://neutroncode.com/&quot;&gt;Neutron Code&lt;/a&gt;&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;Direct APK Link&lt;/li&gt; 
+ &lt;li&gt;&quot;HTML&quot; (Fallback): Any other URL that returns an HTML page with links to APK files&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Finding App Configurations&lt;/h2&gt; 
+&lt;p&gt;You can find crowdsourced app configurations at &lt;a href=&quot;https://apps.obtainium.imranr.dev&quot;&gt;apps.obtainium.imranr.dev&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;If you can&#39;t find the configuration for an app you want, feel free to leave a request on the &lt;a href=&quot;https://github.com/ImranR98/apps.obtainium.imranr.dev/issues&quot;&gt;issues page&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;Or, contribute some configurations to the website by creating a PR at &lt;a href=&quot;https://github.com/ImranR98/apps.obtainium.imranr.dev&quot;&gt;this repo&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Installation&lt;/h2&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/ImranR98/Obtainium/releases&quot;&gt;&lt;img src=&quot;https://github.com/machiav3lli/oandbackupx/raw/034b226cea5c1b30eb4f6a6f313e4dadcbb0ece4/badge_github.png&quot; alt=&quot;Get it on GitHub&quot; height=&quot;80&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/dev.imranr.obtainium&quot;&gt;&lt;img src=&quot;https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png&quot; alt=&quot;Get it on IzzyOnDroid&quot; height=&quot;80&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://f-droid.org/packages/dev.imranr.obtainium.fdroid/&quot;&gt;&lt;img src=&quot;https://fdroid.gitlab.io/artwork/badge/get-it-on.png&quot; alt=&quot;Get it on F-Droid&quot; height=&quot;80&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;h3&gt;Google TV or Fire TV&lt;/h3&gt; 
+&lt;p&gt;Use the app &lt;code&gt;Downloader&lt;/code&gt; with the code 4982362.&lt;/p&gt; 
+&lt;h3&gt;Verification info&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Package name: &lt;code&gt;dev.imranr.obtainium&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;SHA-256 hash of signing certificate:&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;B3:53:60:1F:6A:1D:5F:D6:60:3A:E2:F5:0B:E8:0C:F3:01:36:7B:86:B6:AB:8B:1F:66:24:3D:A9:6C:D5:73:62
+&lt;/code&gt;&lt;/pre&gt; 
+  &lt;ul&gt; 
+   &lt;li&gt;Note: The above signature is also valid for the F-Droid flavour of Obtainium, thanks to &lt;a href=&quot;https://f-droid.org/docs/Reproducible_Builds/&quot;&gt;reproducible builds&lt;/a&gt;.&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;PGP Public Key (to verify APK hashes): &lt;a href=&quot;https://raw.githubusercontent.com/ImranR98/Obtainium/main/pgp-public-key.asc&quot;&gt;pgp-public-key.asc&lt;/a&gt; 
+  &lt;ul&gt; 
+   &lt;li&gt;Fingerprint: &lt;code&gt;8E27 EC48 A4FE 21C7 1055 E2E3 C4EB 2B69 C138 EBEA&lt;/code&gt;&lt;/li&gt; 
+   &lt;li&gt;Also available via &lt;a href=&quot;https://github.com/ImranR98.gpg&quot;&gt;GitHub&lt;/a&gt; and &lt;a href=&quot;https://keyserver.ubuntu.com/pks/lookup?op=get&amp;amp;search=0x8e27ec48a4fe21c71055e2e3c4eb2b69c138ebea&quot;&gt;keyserver.ubuntu.com&lt;/a&gt;&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Contributing / Developing&lt;/h2&gt; 
+&lt;p&gt;Please see the pertinent documentation, &lt;a href=&quot;https://raw.githubusercontent.com/ImranR98/Obtainium/main/docs/CONTRIBUTING.md&quot;&gt;on contributing&lt;/a&gt; and &lt;a href=&quot;https://raw.githubusercontent.com/ImranR98/Obtainium/main/docs/DEVELOPER_GUIDE.md&quot;&gt;the developer guide&lt;/a&gt; (architecture description).&lt;/p&gt; 
+&lt;h2&gt;Limitations&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;For some sources, data is gathered using Web scraping and can easily break due to changes in website design. In such cases, more reliable methods may be unavailable.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Screenshots&lt;/h2&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/screenshots/1.apps.png&quot; alt=&quot;Apps Page&quot; /&gt;&lt;/th&gt; 
+   &lt;th&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/screenshots/2.dark_theme.png&quot; alt=&quot;Dark Theme&quot; /&gt;&lt;/th&gt; 
+   &lt;th&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/screenshots/3.material_you.png&quot; alt=&quot;Material You&quot; /&gt;&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/screenshots/4.app.png&quot; alt=&quot;App Page&quot; /&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/screenshots/5.app_opts.png&quot; alt=&quot;App Options&quot; /&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/screenshots/6.app_webview.png&quot; alt=&quot;App Web View&quot; /&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/459fe95e35da75a9e0956c9da0a712cb58bbe2df8c2a17e21f1af7489d72ebde/ImranR98/Obtainium" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>lollipopkit/ServerBox</title>
+      <link>https://github.com/lollipopkit/ServerBox</link>
+      <description>&lt;p&gt;💚 ServerBox — Cross-platform server monitor &amp; management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter &amp; Rust.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://serverbox.lollipopkit.com&quot;&gt;https://serverbox.lollipopkit.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;p&gt;English | &lt;a href=&quot;https://raw.githubusercontent.com/lollipopkit/ServerBox/main/README_zh.md&quot;&gt;简体中文&lt;/a&gt;&lt;/p&gt; 
+&lt;h1 align=&quot;center&quot;&gt;ServerBox&lt;/h1&gt; 
+&lt;div align=&quot;center&quot;&gt; 
+ &lt;a href=&quot;https://discord.gg/SsVNbRhK7w&quot;&gt;&lt;img alt=&quot;discord&quot; src=&quot;https://img.shields.io/badge/Discord-lpkt-purple?logo=discord&amp;amp;logoColor=white&quot; /&gt;&lt;/a&gt; 
+ &lt;a href=&quot;https://qm.qq.com/q/daCGa7eShG&quot;&gt;&lt;img alt=&quot;qq&quot; src=&quot;https://img.shields.io/badge/QQ-Group-pink?logo=qq&amp;amp;logoColor=white&quot; /&gt;&lt;/a&gt; 
+ &lt;a href=&quot;https://t.me/lpktg&quot;&gt;&lt;img alt=&quot;telegram&quot; src=&quot;https://img.shields.io/badge/Telegram-lpktg-green?logo=telegram&amp;amp;logoColor=white&quot; /&gt;&lt;/a&gt; 
+ &lt;a href=&quot;https://lollipopkit.com/donate&quot;&gt;&lt;img alt=&quot;donate&quot; src=&quot;https://img.shields.io/badge/donate-me-pink?logo=githubsponsors&amp;amp;logoColor=white&quot; /&gt;&lt;/a&gt; 
+ &lt;a href=&quot;https://x.com/lollipopkit&quot;&gt;&lt;img alt=&quot;x&quot; src=&quot;https://img.shields.io/badge/Follow-@lollipopkit-black?logo=x&amp;amp;logoColor=white&quot; /&gt;&lt;/a&gt; 
+&lt;/div&gt; 
+&lt;p align=&quot;center&quot;&gt; A Flutter+Rust project which provides charts to display Linux, Unix and Windows server status and tools to manage servers. &lt;br /&gt; Visit the &lt;a href=&quot;https://serverbox.lollipopkit.com&quot;&gt;website&lt;/a&gt; and &lt;a href=&quot;https://serverbox.lollipopkit.com/docs/&quot;&gt;documentation site&lt;/a&gt; for an overview, user guides, architecture notes, and development instructions. &lt;/p&gt; 
+&lt;h2&gt;Acknowledgements&lt;/h2&gt; 
+&lt;p&gt;Special thanks to &lt;a href=&quot;https://github.com/TerminalStudio/dartssh2&quot;&gt;dartssh2&lt;/a&gt; &amp;amp; &lt;a href=&quot;https://github.com/TerminalStudio/xterm.dart&quot;&gt;xterm.dart&lt;/a&gt;. Thanks to my partner for their emotional and financial support. Thanks to &lt;a href=&quot;https://openai.com&quot;&gt;OpenAI&lt;/a&gt; for providing six months of ChatGPT Pro 20x subscription.&lt;/p&gt; 
+&lt;h2&gt;Screenshots&lt;/h2&gt; 
+&lt;table&gt; 
+ &lt;tbody&gt;
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/home.jpg?v=20261208&quot; alt=&quot;Desktop server list&quot; /&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/server-details.jpg?v=20261208&quot; alt=&quot;Desktop server details&quot; /&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/terminal.jpg?v=20261208&quot; alt=&quot;Desktop terminal&quot; /&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/files.jpg?v=20261208&quot; alt=&quot;Desktop files&quot; /&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt;
+&lt;/table&gt; 
+&lt;table&gt; 
+ &lt;tbody&gt;
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/home.jpg?v=20261208&quot; alt=&quot;iPhone server list&quot; /&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/server-details.jpg?v=20261224&quot; alt=&quot;iPhone server details&quot; /&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/terminal.jpg?v=20261208&quot; alt=&quot;iPhone terminal&quot; /&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/files.jpg?v=20261208&quot; alt=&quot;iPhone files&quot; /&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt;
+&lt;/table&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;More screenshots (Desktop, iPhone Duo, iPhone)&lt;/summary&gt; 
+ &lt;br /&gt; 
+ &lt;p&gt;&lt;strong&gt;Desktop&lt;/strong&gt;&lt;/p&gt; 
+ &lt;table&gt; 
+  &lt;tbody&gt;
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/workspace.jpg?v=20261208&quot; alt=&quot;Desktop workspace&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/remote-desktop.jpg?v=20261208&quot; alt=&quot;Desktop remote desktop&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/container.jpg?v=20261208&quot; alt=&quot;Desktop containers&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/process.jpg?v=20261208&quot; alt=&quot;Desktop processes&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/services.jpg?v=20261208&quot; alt=&quot;Desktop services&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/users.jpg?v=20261208&quot; alt=&quot;Desktop users&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/storage.jpg?v=20261208&quot; alt=&quot;Desktop storage&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/shares.jpg?v=20261208&quot; alt=&quot;Desktop network shares&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/firewall.jpg?v=20261208&quot; alt=&quot;Desktop firewall&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/scheduled-tasks.jpg?v=20261208&quot; alt=&quot;Desktop scheduled tasks&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/virt.jpg?v=20261208&quot; alt=&quot;Desktop virtualization&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/bench.jpg?v=20261208&quot; alt=&quot;Desktop benchmark&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/agent.jpg?v=20261208&quot; alt=&quot;Desktop Agent&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/monitor.jpg?v=20261208&quot; alt=&quot;Desktop Monitor&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/snippets.jpg?v=20261208&quot; alt=&quot;Desktop snippets&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/port-forward.jpg?v=20261208&quot; alt=&quot;Desktop port forwarding&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/globe.jpg?v=20261208&quot; alt=&quot;Desktop 3D globe&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/themes.jpg?v=20261208&quot; alt=&quot;Desktop theme store&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;420&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/mac/settings.jpg?v=20261208&quot; alt=&quot;Desktop settings&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+  &lt;/tbody&gt;
+ &lt;/table&gt; 
+ &lt;p&gt;&lt;strong&gt;iPhone Duo&lt;/strong&gt;&lt;/p&gt; 
+ &lt;table&gt; 
+  &lt;tbody&gt;
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/home.jpg?v=20261208&quot; alt=&quot;iPhone Duo server list&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/server-details.jpg?v=20261208&quot; alt=&quot;iPhone Duo server details&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/terminal.jpg?v=20261208&quot; alt=&quot;iPhone Duo terminal&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/files.jpg?v=20261208&quot; alt=&quot;iPhone Duo files&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/workspace.jpg?v=20261208&quot; alt=&quot;iPhone Duo workspace&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/remote-desktop.jpg?v=20261208&quot; alt=&quot;iPhone Duo remote desktop&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/container.jpg?v=20261208&quot; alt=&quot;iPhone Duo containers&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/process.jpg?v=20261208&quot; alt=&quot;iPhone Duo processes&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/services.jpg?v=20261208&quot; alt=&quot;iPhone Duo services&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/users.jpg?v=20261208&quot; alt=&quot;iPhone Duo users&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/storage.jpg?v=20261208&quot; alt=&quot;iPhone Duo storage&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/shares.jpg?v=20261208&quot; alt=&quot;iPhone Duo network shares&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/firewall.jpg?v=20261208&quot; alt=&quot;iPhone Duo firewall&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/scheduled-tasks.jpg?v=20261208&quot; alt=&quot;iPhone Duo scheduled tasks&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/virt.jpg?v=20261208&quot; alt=&quot;iPhone Duo virtualization&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/bench.jpg?v=20261208&quot; alt=&quot;iPhone Duo benchmark&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/agent.jpg?v=20261208&quot; alt=&quot;iPhone Duo Agent&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/monitor.jpg?v=20261208&quot; alt=&quot;iPhone Duo Monitor&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/snippets.jpg?v=20261208&quot; alt=&quot;iPhone Duo snippets&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/port-forward.jpg?v=20261208&quot; alt=&quot;iPhone Duo port forwarding&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/globe.jpg?v=20261208&quot; alt=&quot;iPhone Duo 3D globe&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/themes.jpg?v=20261208&quot; alt=&quot;iPhone Duo theme store&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/settings.jpg?v=20261208&quot; alt=&quot;iPhone Duo settings&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;280&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone-duo/more.jpg?v=20261208&quot; alt=&quot;iPhone Duo tools menu&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+  &lt;/tbody&gt;
+ &lt;/table&gt; 
+ &lt;p&gt;&lt;strong&gt;iPhone&lt;/strong&gt;&lt;/p&gt; 
+ &lt;table&gt; 
+  &lt;tbody&gt;
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/workspace.jpg?v=20261208&quot; alt=&quot;iPhone workspace&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/remote-desktop.jpg?v=20261208&quot; alt=&quot;iPhone remote desktop&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/container.jpg?v=20261208&quot; alt=&quot;iPhone containers&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/process.jpg?v=20261208&quot; alt=&quot;iPhone processes&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/services.jpg?v=20261208&quot; alt=&quot;iPhone services&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/users.jpg?v=20261208&quot; alt=&quot;iPhone users&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/storage.jpg?v=20261208&quot; alt=&quot;iPhone storage&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/shares.jpg?v=20261208&quot; alt=&quot;iPhone network shares&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/firewall.jpg?v=20261208&quot; alt=&quot;iPhone firewall&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/scheduled-tasks.jpg?v=20261208&quot; alt=&quot;iPhone scheduled tasks&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/virt.jpg?v=20261208&quot; alt=&quot;iPhone virtualization&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/bench.jpg?v=20261208&quot; alt=&quot;iPhone benchmark&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/agent.jpg?v=20261208&quot; alt=&quot;iPhone Agent&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/monitor.jpg?v=20261208&quot; alt=&quot;iPhone Monitor&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/snippets.jpg?v=20261208&quot; alt=&quot;iPhone snippets&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/port-forward.jpg?v=20261208&quot; alt=&quot;iPhone port forwarding&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/globe.jpg?v=20261208&quot; alt=&quot;iPhone 3D globe&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/themes.jpg?v=20261208&quot; alt=&quot;iPhone theme store&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/settings.jpg?v=20261208&quot; alt=&quot;iPhone settings&quot; /&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;img width=&quot;180&quot; loading=&quot;lazy&quot; src=&quot;https://cdn.lollipopkit.com/serverbox/screenshot/iphone/more.jpg?v=20261208&quot; alt=&quot;iPhone tools menu&quot; /&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+  &lt;/tbody&gt;
+ &lt;/table&gt; 
+&lt;/details&gt; 
+&lt;h2&gt;Installation&lt;/h2&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Platform&lt;/th&gt; 
+   &lt;th&gt;Download&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;iOS&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://apps.apple.com/app/id1586449703&quot;&gt;AppStore&lt;/a&gt; / &lt;a href=&quot;https://github.com/lollipopkit/ServerBox/releases&quot;&gt;GitHub&lt;/a&gt; (&lt;code&gt;_NoSign.ipa&lt;/code&gt;, unsigned, you need to sign it yourself)&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;macOS&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/lollipopkit/ServerBox/releases&quot;&gt;GitHub&lt;/a&gt; (architecture-specific &lt;code&gt;.dmg&lt;/code&gt;) / &lt;code&gt;brew install --cask server-box&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Android&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/lollipopkit/ServerBox/releases&quot;&gt;GitHub&lt;/a&gt; / &lt;a href=&quot;https://f-droid.org/packages/tech.lolli.toolbox&quot;&gt;F-Droid&lt;/a&gt; / &lt;a href=&quot;https://www.openapk.net/serverbox/tech.lolli.toolbox/&quot;&gt;OpenAPK&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Windows&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/lollipopkit/ServerBox/releases&quot;&gt;GitHub&lt;/a&gt; (&lt;code&gt;.exe&lt;/code&gt; installer &amp;amp; portable &lt;code&gt;.zip&lt;/code&gt;) / &lt;code&gt;winget install lollipopkit.serverbox&lt;/code&gt; / &lt;code&gt;scoop bucket add extras &amp;amp;&amp;amp; scoop install extras/serverbox&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Linux&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/lollipopkit/ServerBox/releases&quot;&gt;GitHub&lt;/a&gt; (&lt;code&gt;.deb&lt;/code&gt;, &lt;code&gt;.rpm&lt;/code&gt;, &lt;code&gt;.AppImage&lt;/code&gt;, portable &lt;code&gt;.tar.gz&lt;/code&gt;)&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;p&gt;Download packages only from sources you trust. CI-built GitHub Release artifacts include SLSA build provenance attestations verifiable with &lt;code&gt;gh attestation verify&lt;/code&gt; (macOS &lt;code&gt;.dmg&lt;/code&gt; releases are Apple Developer ID signed and notarized).&lt;/p&gt; 
+&lt;h2&gt;Features&lt;/h2&gt; 
+&lt;p&gt;&lt;strong&gt;Connecting&lt;/strong&gt;&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Connect directly over SSH, through a jump host, reusable proxy or &lt;code&gt;ProxyCommand&lt;/code&gt;, over &lt;strong&gt;Mosh&lt;/strong&gt; with local echo prediction, through built-in cross-platform userspace &lt;strong&gt;Tailscale&lt;/strong&gt; (per-server accounts &amp;amp; Tailcat transport), or via native &lt;strong&gt;Cloudflare Access&lt;/strong&gt; SSH (no &lt;code&gt;cloudflared&lt;/code&gt; required). Arrange multi-hop and failover paths in a visual route topology canvas, and troubleshoot failures by exporting redacted connection traces.&lt;/li&gt; 
+ &lt;li&gt;Supports &lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/host-keys/&quot;&gt;SSH host key and CA certificate verification&lt;/a&gt;, post-quantum SSH (&lt;code&gt;mlkem768x25519-sha256&lt;/code&gt;, &lt;code&gt;ssh-mldsa44-ed25519&lt;/code&gt;), &lt;code&gt;ssh-agent&lt;/code&gt; authentication and forwarding, multi-key auth and private key management (including ECDSA P-384/P-521), host discovery (SSH config, Tailscale, Cloudflare Tunnel, LAN), Wake-on-LAN and &lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/bulk-import/&quot;&gt;bulk JSON import&lt;/a&gt;.&lt;/li&gt; 
+ &lt;li&gt;Connect over HTTP through the &lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/monitor-agent/&quot;&gt;Monitor&lt;/a&gt; (with fallback address and &lt;code&gt;trusted_proxies&lt;/code&gt; support) when you do not want to expose a host&#39;s SSH port. A server can use both SSH and Monitor, with automatic failover if one is unavailable.&lt;/li&gt; 
+ &lt;li&gt;Open a shell on this device (with customizable default shell on desktop) or install a Linux userland (&lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/local-terminal/&quot;&gt;local terminal&lt;/a&gt;) on supported platforms.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;&lt;strong&gt;Watching&lt;/strong&gt;&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Live and historical charts for CPU, memory, swap, disks, disk I/O and network, plus sensors, GPUs (NVIDIA, AMD), batteries, disk S.M.A.R.T. and &lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/custom-commands/&quot;&gt;custom commands&lt;/a&gt;.&lt;/li&gt; 
+ &lt;li&gt;View servers, standalone BMC hosts and &lt;strong&gt;Uptimer&lt;/strong&gt; cards in customizable status layouts, manage tags and category filters, share status as a poster or text, or view hosts on a &lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/globe/&quot;&gt;globe&lt;/a&gt;.&lt;/li&gt; 
+ &lt;li&gt;Push alerts (with custom threshold rules and notification channels), native &lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/widgets/&quot;&gt;widgets&lt;/a&gt; (iOS, Android, macOS), a watchOS app, and a desktop system tray (macOS, Windows, Linux) with launch at login and start minimized to tray. The Monitor keeps alerts, widgets and the watch app working while the app is closed.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;&lt;strong&gt;Working on a server&lt;/strong&gt;&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;A full terminal with virtual keys on phones, customizable title bar, &lt;strong&gt;Mosh&lt;/strong&gt; transport, tmux integration (including control mode on SSH &amp;amp; Monitor and pane zoom), &lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/program-status/&quot;&gt;program status&lt;/a&gt; indicators and notifications (&lt;code&gt;OSC 7501&lt;/code&gt;, &lt;code&gt;OSC 9;4&lt;/code&gt;, &lt;code&gt;OSC 133&lt;/code&gt;), terminal color and light/dark scheme reporting (&lt;code&gt;OSC 4/10/11/12&lt;/code&gt;, &lt;code&gt;CSI ? 996 n&lt;/code&gt;, &lt;code&gt;DEC Mode 2031&lt;/code&gt;), built-in and custom &lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/terminal-palettes/&quot;&gt;terminal palettes&lt;/a&gt; (with Palette Studio and JSON import/export), plus a &lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/workspace/&quot;&gt;workspace&lt;/a&gt; with split panes that can send input to several terminals at once.&lt;/li&gt; 
+ &lt;li&gt;Browse, upload, download and edit files over SFTP, SCP or the Monitor file API, with built-in previews (Markdown, images, SVGs, archives, structured data), a chunked viewer for large text and binary/hex files, and a fast editor with incremental syntax highlighting.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/remote-desktop/&quot;&gt;RDP and VNC&lt;/a&gt;, to the server itself or to a desktop it can reach.&lt;/li&gt; 
+ &lt;li&gt;Docker and Podman, power actions, port forwards and snippets.&lt;/li&gt; 
+ &lt;li&gt;Virtual machines and containers on libvirt and Proxmox VE (snapshots, hardware, backups, VNC and serial consoles), and a server&#39;s hardware over Redfish (&lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/bmc/&quot;&gt;BMC&lt;/a&gt;: sensors, power, logs, drives, boot order and virtual media).&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Unified Plugin System (&lt;code&gt;.fsba&lt;/code&gt;):&lt;/strong&gt; cross-platform WebAssembly Component Model plugins running natively in both the App (including iOS and macOS via Wasmtime Pulley64) and Monitor — ships with 13 built-in plugins (processes, systemd services, users and groups, firewall rules, storage, memory hardware, sensors, GPU, battery, network shares, cron tasks, &lt;code&gt;iperf&lt;/code&gt;, YABS benchmarks) whose cards blend directly into server detail views, with explicit permission approval, per-plugin placement controls, searchable/sortable quick picker, and live dev hot reload (&lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/plugins/&quot;&gt;Plugins&lt;/a&gt;).&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Monitor web panel:&lt;/strong&gt; a desktop-style web UI served by the Monitor with built-in server tools, Docker Compose &lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/monitor-apps/&quot;&gt;Monitor Apps&lt;/a&gt;, sandboxed third-party &lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/monitor-desk-apps/&quot;&gt;Desk Apps&lt;/a&gt; (&lt;code&gt;.fsba&lt;/code&gt;), encrypted &lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/monitor-backup/&quot;&gt;Monitor settings backup&lt;/a&gt; and &lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/monitor-agent-mode/&quot;&gt;Monitor Agent Mode&lt;/a&gt;.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;&lt;strong&gt;AI &amp;amp; Automation&lt;/strong&gt;&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;A built-in &lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/agent/&quot;&gt;AI Agent&lt;/a&gt; that works with your servers and the model providers, MCP servers and skills you choose, with secret redaction before sending prompts to models and conversation export/import.&lt;/li&gt; 
+ &lt;li&gt;A built-in &lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/app-mcp/&quot;&gt;App MCP server&lt;/a&gt; (HTTP and stdio bridge) and a Monitor MCP endpoint with scoped API tokens so external MCP clients can reach the servers ServerBox manages.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/url-scheme/&quot;&gt;&lt;code&gt;serverbox://&lt;/code&gt; links&lt;/a&gt; to open a server, tool or snippet from Shortcuts, launchers and scripts.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;&lt;strong&gt;Making it yours&lt;/strong&gt;&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Install &lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/theme-packages/&quot;&gt;themes and icon packs&lt;/a&gt; from the built-in store, design or import &lt;a href=&quot;https://serverbox.lollipopkit.com/docs/advanced/terminal-palettes/&quot;&gt;terminal palettes&lt;/a&gt;, or make your own.&lt;/li&gt; 
+ &lt;li&gt;Biometric app lock, and encrypted backups and sync via iCloud or WebDAV with a password you choose.&lt;/li&gt; 
+ &lt;li&gt;iOS, watchOS, Android, macOS, Linux and Windows, in 17 languages.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Help&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;a href=&quot;https://github.com/lollipopkit/ServerBox/tree/main/monitor&quot;&gt;ServerBox Monitor&lt;/a&gt; is a component you install on your servers. It is required for features that need to work while the app is closed — &lt;strong&gt;push notifications&lt;/strong&gt;, &lt;strong&gt;widgets&lt;/strong&gt;, and the &lt;strong&gt;watch app&lt;/strong&gt;. It also offers another way to add a server: the app can connect to it over HTTP instead of SSH, which suits hosts whose SSH port you prefer not to expose, and gives charts historical data from before the app&#39;s first connection. Monitor also serves its own web panel.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;&lt;strong&gt;Agent skills:&lt;/strong&gt; This repository includes five skills for AI agents. Add them with&lt;/p&gt; &lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;npx skills add lollipopkit/ServerBox
+&lt;/code&gt;&lt;/pre&gt; 
+  &lt;ul&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/lollipopkit/ServerBox/main/.claude/skills/serverbox-help&quot;&gt;&lt;code&gt;serverbox-help&lt;/code&gt;&lt;/a&gt;: using the app and deploying and configuring the Monitor — adding servers, why a feature is missing for a server, permissions, alerts, widgets, backups. The app&#39;s own Agent ships with it.&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/lollipopkit/ServerBox/main/.claude/skills/serverbox-onboarding&quot;&gt;&lt;code&gt;serverbox-onboarding&lt;/code&gt;&lt;/a&gt;: working on the code — setting up the Flutter + Rust + Node environment, building and testing, and how the project works.&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/lollipopkit/ServerBox/main/.claude/skills/serverbox-plugin&quot;&gt;&lt;code&gt;serverbox-plugin&lt;/code&gt;&lt;/a&gt;: building, testing, hot-reloading, and packaging a WebAssembly plugin (&lt;code&gt;.fsba&lt;/code&gt;) with &lt;code&gt;sbm:app@0.1.0&lt;/code&gt; / &lt;code&gt;sbm:monitor@0.1.0&lt;/code&gt; and &lt;code&gt;sbm_plugin_sdk&lt;/code&gt;.&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/lollipopkit/ServerBox/main/.claude/skills/serverbox-theme&quot;&gt;&lt;code&gt;serverbox-theme&lt;/code&gt;&lt;/a&gt;: making a theme package (&lt;code&gt;.fsbt&lt;/code&gt;), validating it and publishing it to the theme store.&lt;/li&gt; 
+   &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/lollipopkit/ServerBox/main/.claude/skills/serverbox-webapp&quot;&gt;&lt;code&gt;serverbox-webapp&lt;/code&gt;&lt;/a&gt;: packaging a self-hosted web service as a Docker Compose Monitor web app (&lt;code&gt;store/apps/&lt;/code&gt;) and validating it for the catalog.&lt;/li&gt; 
+  &lt;/ul&gt; &lt;p&gt;Their source is in this repository, so you can read what they will tell your agent before installing them.&lt;/p&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Bug reports, feature requests, and suggestions all go directly to &lt;a href=&quot;https://github.com/lollipopkit/ServerBox/issues&quot;&gt;GitHub Issues&lt;/a&gt; — no need to post in Discussions. Before opening an issue, please:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Use the appropriate issue template (for bug reports, include reproduction details).&lt;/li&gt; 
+ &lt;li&gt;Confirm that the issue is caused by ServerBox.&lt;/li&gt; 
+ &lt;li&gt;Concrete, constructive feedback is welcome. Subjective requests, such as preferring another UI, may not be accepted.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h2&gt;History&lt;/h2&gt; 
+&lt;p&gt;ServerBox started in September 2021 as &lt;code&gt;lollipopkit/flutter_server_box&lt;/code&gt;, a lightweight Flutter app for viewing Linux server status charts and opening SSH sessions on mobile. Through continuous maintenance since 2021, it grew across iOS, Android, macOS, Windows, and Linux into a full server operations workspace — adding SFTP, Docker/Podman, virtualization (Proxmox VE / libvirt), BMC, a Rust core, and the self-hosted &lt;strong&gt;ServerBox Monitor&lt;/strong&gt; daemon and web desktop. In 2026, the repository was renamed to &lt;code&gt;lollipopkit/ServerBox&lt;/code&gt; to match the product name and its Flutter + Rust architecture.&lt;/p&gt; 
+&lt;h2&gt;Contributions&lt;/h2&gt; 
+&lt;p&gt;&lt;a href=&quot;https://raw.githubusercontent.com/lollipopkit/ServerBox/main/CONTRIBUTING.md&quot;&gt;CONTRIBUTING.md&lt;/a&gt; covers the development setup, the commit convention, the checks to run, and how translations work.&lt;/p&gt; 
+&lt;p&gt;Contributors sign the &lt;a href=&quot;https://raw.githubusercontent.com/lollipopkit/ServerBox/main/CLA.md&quot;&gt;CLA&lt;/a&gt; once by leaving a comment on their first pull request. It grants the right to ship your work in App Store builds alongside the AGPLv3 source. You retain the copyright to your work.&lt;/p&gt; 
+&lt;p&gt;If I forgot to add your name to the contributors list, please add a comment in the issue or PR you opened to let me know, I will add it as soon as possible.&lt;/p&gt; 
+&lt;h2&gt;My other apps&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/lollipopkit/llmbox&quot;&gt;LLMBox&lt;/a&gt;: a third-party client for the OpenAI API.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://mfuse.lollipopkit.com&quot;&gt;MFuse&lt;/a&gt;: mounts SFTP, S3, WebDAV and more in macOS Finder through File Provider.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://mosaic.lollipopkit.com&quot;&gt;MosaicIt&lt;/a&gt;: redacts names, phone numbers, IDs, QR codes, faces and more in screenshots, completely offline.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;License&lt;/h2&gt; 
+&lt;p&gt;&lt;code&gt;AGPL v3 lollipopkit &amp;amp; all contributors&lt;/code&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/405856817/51e66d7f-8432-4070-925a-b3542e1958f5" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>supabase/supabase-flutter</title>
+      <link>https://github.com/supabase/supabase-flutter</link>
+      <description>&lt;p&gt;Flutter integration for Supabase. These packages makes it simple for developers to build secure and scalable products.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://supabase.com/&quot;&gt;https://supabase.com/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;br /&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;a href=&quot;https://supabase.com&quot;&gt; 
+  &lt;picture&gt; 
+   &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://raw.githubusercontent.com/supabase/supabase/master/packages/common/assets/images/supabase-logo-wordmark--dark.svg&quot; /&gt; 
+   &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;https://raw.githubusercontent.com/supabase/supabase/master/packages/common/assets/images/supabase-logo-wordmark--light.svg&quot; /&gt; 
+   &lt;img alt=&quot;Supabase Logo&quot; width=&quot;300&quot; src=&quot;https://raw.githubusercontent.com/supabase/supabase/master/packages/common/assets/images/logo-preview.jpg&quot; /&gt; 
+  &lt;/picture&gt; &lt;/a&gt; &lt;/p&gt;
+&lt;h1 align=&quot;center&quot;&gt;Supabase Flutter&lt;/h1&gt; 
+&lt;p align=&quot;center&quot;&gt; Flutter client library for &lt;a href=&quot;https://supabase.com&quot;&gt;Supabase&lt;/a&gt;. &lt;/p&gt; 
+&lt;p align=&quot;center&quot;&gt; &lt;a href=&quot;https://supabase.com/docs/guides/with-flutter&quot;&gt;Guides&lt;/a&gt; · &lt;a href=&quot;https://supabase.com/docs/reference/dart/introduction&quot;&gt;Reference Docs&lt;/a&gt; · &lt;a href=&quot;https://github.com/supabase/supabase-flutter/raw/main/MIGRATION.md&quot;&gt;Migration Guides&lt;/a&gt; &lt;/p&gt; 
+&lt;p&gt;&lt;/p&gt; 
+&lt;div align=&quot;center&quot;&gt; 
+ &lt;p&gt;&lt;a href=&quot;https://github.com/supabase/supabase-flutter/actions/workflows/test.yml?query=branch%3Amain&quot;&gt;&lt;img src=&quot;https://github.com/supabase/supabase-flutter/actions/workflows/test.yml/badge.svg?branch=main&quot; alt=&quot;Build&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://pub.dev/packages/supabase_flutter&quot;&gt;&lt;img src=&quot;https://img.shields.io/pub/v/supabase_flutter.svg?sanitize=true&quot; alt=&quot;Package&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/#license&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/License-MIT-blue.svg?sanitize=true&quot; alt=&quot;License: MIT&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;/div&gt; 
+&lt;p&gt;This repository holds the Supabase client libraries for Dart and Flutter. This README describes v3. Most Supabase Dart examples published elsewhere are v2 code, which no longer compiles. To upgrade a v2 project, follow &lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/MIGRATION.md&quot;&gt;MIGRATION.md&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Which package to use&lt;/h2&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Package&lt;/th&gt; 
+   &lt;th&gt;Use it for&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/packages/supabase_flutter&quot;&gt;&lt;code&gt;supabase_flutter&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;Flutter apps. Start here.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/packages/supabase&quot;&gt;&lt;code&gt;supabase&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;Dart without Flutter: servers and command line tools&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/packages/supabase_typegen&quot;&gt;&lt;code&gt;supabase_typegen&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;Generating the typed database schema, as a dev dependency&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/packages/supabase_test&quot;&gt;&lt;code&gt;supabase_test&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;Testing code that uses Supabase, as a dev dependency&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/packages/supabase_flutter_web_auth&quot;&gt;&lt;code&gt;supabase_flutter_web_auth&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;OAuth and SSO sign in through an in-app browser session&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/packages/supabase_opentelemetry&quot;&gt;&lt;code&gt;supabase_opentelemetry&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;OpenTelemetry spans and metrics of database requests&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;p&gt;&lt;code&gt;supabase_flutter&lt;/code&gt; and &lt;code&gt;supabase&lt;/code&gt; bring in the service clients, which you do not add yourself: &lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/packages/postgrest&quot;&gt;&lt;code&gt;postgrest&lt;/code&gt;&lt;/a&gt;, &lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/packages/supabase_auth&quot;&gt;&lt;code&gt;supabase_auth&lt;/code&gt;&lt;/a&gt;, &lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/packages/supabase_realtime&quot;&gt;&lt;code&gt;supabase_realtime&lt;/code&gt;&lt;/a&gt;, &lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/packages/supabase_storage&quot;&gt;&lt;code&gt;supabase_storage&lt;/code&gt;&lt;/a&gt;, &lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/packages/supabase_functions&quot;&gt;&lt;code&gt;supabase_functions&lt;/code&gt;&lt;/a&gt; and &lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/packages/iceberg&quot;&gt;&lt;code&gt;iceberg&lt;/code&gt;&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Supabase Service Compatibility&lt;/h2&gt; 
+&lt;p&gt;The Supabase Dart and Flutter SDKs only guarantee compatibility with the latest release of each Supabase service, unless a minimum supported version is explicitly listed below.&lt;/p&gt; 
+&lt;p&gt;Older service releases are supported on a best-effort basis, but compatibility is not guaranteed.&lt;/p&gt; 
+&lt;p&gt;If you self-host Supabase, we recommend upgrading your services to their latest releases when upgrading the SDK.&lt;/p&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Service&lt;/th&gt; 
+   &lt;th&gt;SDK package&lt;/th&gt; 
+   &lt;th&gt;Server releases&lt;/th&gt; 
+   &lt;th&gt;Lowest supported version&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Auth&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/packages/supabase_auth&quot;&gt;&lt;code&gt;supabase_auth&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/supabase/auth/releases&quot;&gt;supabase/auth&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;Latest release&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Storage&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/packages/supabase_storage&quot;&gt;&lt;code&gt;supabase_storage&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/supabase/storage/releases&quot;&gt;supabase/storage&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;Latest release&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Functions&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/packages/supabase_functions&quot;&gt;&lt;code&gt;supabase_functions&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/supabase/edge-runtime/releases&quot;&gt;supabase/edge-runtime&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;Latest release&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;PostgREST&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/packages/postgrest&quot;&gt;&lt;code&gt;postgrest&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/PostgREST/postgrest/releases&quot;&gt;PostgREST/postgrest&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;Latest release&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Realtime&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/packages/supabase_realtime&quot;&gt;&lt;code&gt;supabase_realtime&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/supabase/realtime/releases&quot;&gt;supabase/realtime&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;Latest release&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;h2&gt;Quick start&lt;/h2&gt; 
+&lt;p&gt;Add the package and the schema generator:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;flutter pub add supabase_flutter
+flutter pub add dev:supabase_typegen
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Generate the typed schema of your database with the &lt;a href=&quot;https://supabase.com/docs/guides/local-development/cli/getting-started&quot;&gt;Supabase CLI&lt;/a&gt;, version 3.0.0 or newer:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;supabase gen types --lang dart &amp;gt; lib/supabase_schema.g.dart
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Initialize Supabase once, then query through the generated types, imported from &lt;code&gt;supabase_schema.g.dart&lt;/code&gt;:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-dart&quot;&gt;import &#39;package:flutter/widgets.dart&#39;;
+import &#39;package:supabase_flutter/supabase_flutter.dart&#39;;
+
+import &#39;supabase_schema.g.dart&#39;;
+
+Future&amp;lt;void&amp;gt; main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Supabase.initialize(
+    url: &#39;https://your-project.supabase.co&#39;,
+    publishableKey: &#39;your-publishable-key&#39;,
+  );
+  runApp(const Placeholder());
+}
+
+Future&amp;lt;List&amp;lt;BooksRow&amp;gt;&amp;gt; booksInPrint() {
+  return Supabase.instance.client
+      .table(Books.table)
+      .select()
+      .where(Books.inPrint.isTrue())
+      .order(Books.title);
+}
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;The &lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/packages/supabase_flutter/README.md&quot;&gt;&lt;code&gt;supabase_flutter&lt;/code&gt; README&lt;/a&gt; walks through every part of the API.&lt;/p&gt; 
+&lt;h2&gt;Using an AI coding agent&lt;/h2&gt; 
+&lt;p&gt;&lt;code&gt;supabase_flutter&lt;/code&gt;, &lt;code&gt;supabase&lt;/code&gt;, &lt;code&gt;supabase_typegen&lt;/code&gt; and &lt;code&gt;supabase_test&lt;/code&gt; ship &lt;a href=&quot;https://dart.dev/ai/package-skills&quot;&gt;package skills&lt;/a&gt;, instructions that teach coding agents such as Claude Code, Cursor, Gemini or Copilot the v3 API. Agents trained on v2 examples otherwise tend to write code that does not compile. Install the skills of every package you use, with &lt;code&gt;supabase&lt;/code&gt; in place of &lt;code&gt;supabase_flutter&lt;/code&gt; in a Dart project without Flutter:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;dart run skills@ get -p supabase_flutter
+dart run skills@ get -p supabase_typegen
+dart run skills@ get -p supabase_test
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Run the commands again after upgrading the packages to update the skills.&lt;/p&gt; 
+&lt;h2&gt;Testing your app&lt;/h2&gt; 
+&lt;p&gt;&lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/packages/supabase_test&quot;&gt;&lt;code&gt;supabase_test&lt;/code&gt;&lt;/a&gt; runs your tests against a real &lt;code&gt;SupabaseClient&lt;/code&gt; whose HTTP requests are answered by stubs and whose realtime socket runs in memory, so no running stack is needed:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;dart pub add dev:supabase_test
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-dart&quot;&gt;final httpClient = MockSupabaseHttpClient()
+  ..stubTable(
+    &#39;books&#39;,
+    rows: [
+      {&#39;id&#39;: 1, &#39;author_id&#39;: 2, &#39;title&#39;: &#39;Dune&#39;, &#39;in_print&#39;: true},
+    ],
+  );
+final supabase = testSupabaseClient(httpClient: httpClient);
+addTearDown(supabase.dispose);
+
+final books = await supabase.table(Books.table).selectOnly([
+  Books.id,
+  Books.title,
+]);
+
+expect(books.single.title, &#39;Dune&#39;);
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;See the &lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/packages/supabase_test/README.md&quot;&gt;supabase_test README&lt;/a&gt; for the full guide: stubbing database, rpc, edge function and auth endpoints, asserting on recorded requests, running tests as a signed-in user, and wiring &lt;code&gt;Supabase.initialize&lt;/code&gt; in Flutter widget tests.&lt;/p&gt; 
+&lt;h2&gt;Run locally&lt;/h2&gt; 
+&lt;p&gt;This repository is a monorepo powered by &lt;a href=&quot;https://melos.invertase.dev/&quot;&gt;Melos&lt;/a&gt;. All packages are in the &lt;code&gt;packages&lt;/code&gt; directory.&lt;/p&gt; 
+&lt;p&gt;To use a local checkout in an app:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt; &lt;p&gt;Clone this repository.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Install Melos if you have not already: &lt;code&gt;dart pub global activate melos&lt;/code&gt;.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Run &lt;code&gt;melos bootstrap&lt;/code&gt;, or &lt;code&gt;melos bs&lt;/code&gt;, at the root of the clone to install the dependencies.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Point the dependency in your &lt;code&gt;pubspec.yaml&lt;/code&gt; at the local package:&lt;/p&gt; &lt;pre&gt;&lt;code class=&quot;language-yaml&quot;&gt;supabase_flutter:
+  path: &amp;lt;your-path-to-the-local-supabase-flutter-repo&amp;gt;/packages/supabase_flutter
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Testing this repo&lt;/h2&gt; 
+&lt;p&gt;The tests for the packages &lt;code&gt;postgrest&lt;/code&gt;, &lt;code&gt;supabase_auth&lt;/code&gt;, &lt;code&gt;supabase_realtime&lt;/code&gt; and &lt;code&gt;supabase_storage&lt;/code&gt; run against a local Supabase stack. To run these tests locally you need &lt;code&gt;docker&lt;/code&gt; and the &lt;a href=&quot;https://supabase.com/docs/guides/local-development/cli/getting-started&quot;&gt;Supabase CLI&lt;/a&gt; installed.&lt;/p&gt; 
+&lt;p&gt;The single configuration for the stack lives in the &lt;code&gt;supabase&lt;/code&gt; directory at the repository root. Start it with:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;supabase start
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Run the Dart tests within the package directory in &lt;code&gt;packages/&amp;lt;package&amp;gt;&lt;/code&gt; with the following command. The &lt;code&gt;-j 1&lt;/code&gt; flag runs the tests not concurrently, which works better since the tests run against the same services.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;dart test -j 1
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;To stop the stack run the following command from the repository root:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;supabase stop
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;Contributing&lt;/h2&gt; 
+&lt;p&gt;See &lt;a href=&quot;https://raw.githubusercontent.com/supabase/supabase-flutter/main/CONTRIBUTING.md&quot;&gt;CONTRIBUTING.md&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;License&lt;/h2&gt; 
+&lt;p&gt;This repo is licensed under MIT.&lt;/p&gt; 
+&lt;h2&gt;Resources&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://supabase.com/docs/guides/with-flutter&quot;&gt;Quickstart: Flutter&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://supabase.com/blog/flutter-tutorial-building-a-chat-app&quot;&gt;Flutter Tutorial: building a Flutter chat app&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://supabase.com/blog/flutter-authentication-and-authorization-with-rls&quot;&gt;Flutter Tutorial - Part 2: Authentication and Authorization with RLS&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/503c6b37cc1966cf4307c3f5621bb60af80aa3c70b52de2ebbba8fd1e6354eff/supabase/supabase-flutter" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

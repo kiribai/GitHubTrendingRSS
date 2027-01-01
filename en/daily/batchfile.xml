@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Batchfile Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of Batchfile on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 07:57:04 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>pal1000/mesa-dist-win</title>
+      <link>https://github.com/pal1000/mesa-dist-win</link>
+      <description>&lt;p&gt;Pre-built Mesa3D drivers for Windows&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1a89f09a8f122e7e19264aec3c588d46f552bed6eb62729ef2be1dea7e771beb/pal1000/mesa-dist-win" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

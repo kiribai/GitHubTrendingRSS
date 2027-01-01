@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Crystal Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of Crystal on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 07:58:23 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>iyilang/iyi</title>
+      <link>https://github.com/iyilang/iyi</link>
+      <description>&lt;p&gt;A friendly, fast programming language for people and their agents.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://iyi.dev&quot;&gt;https://iyi.dev&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/360f8dc3aa0db26d67a641ed4509268c07e95e5a2941312c4814f99b6d652ea6/iyilang/iyi" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>iv-org/invidious</title>
+      <link>https://github.com/iv-org/invidious</link>
+      <description>&lt;p&gt;Invidious is an alternative front-end to YouTube&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://invidious.io&quot;&gt;https://invidious.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e9a1148ffcfbc0fce6ce191001300beec92533b9881d03f9f5bc4ace7650ad2c/iv-org/invidious" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>crystal-lang/crystal</title>
+      <link>https://github.com/crystal-lang/crystal</link>
+      <description>&lt;p&gt;The Crystal Programming Language&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://crystal-lang.org&quot;&gt;https://crystal-lang.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/48ee2c415aa03a8b8aec85834adce0ca6f7f8776620bc21953d7509d60959f9d/crystal-lang/crystal" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

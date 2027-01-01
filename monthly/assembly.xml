@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Assembly Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of Assembly on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 07:55:39 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>aws/aws-lc</title>
+      <link>https://github.com/aws/aws-lc</link>
+      <description>&lt;p&gt;AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://aws.github.io/aws-lc/headers.html&quot;&gt;https://aws.github.io/aws-lc/headers.html&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a55d640a19e113dacef6f14b1996624c1acf0be92d0f6849f8f28c8355fd1bfe/aws/aws-lc" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>openhwfoundation/cva6</title>
+      <link>https://github.com/openhwfoundation/cva6</link>
+      <description>&lt;p&gt;The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Application class configurations are capable of booting Linux.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://docs.openhwgroup.org/projects/cva6-user-manual/&quot;&gt;https://docs.openhwgroup.org/projects/cva6-user-manual/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2d4dd8c30ae27c0859db7359dd3e93b677d7967d902822d8c1c0c045fd7eb132/openhwfoundation/cva6" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>apache/arrow-go</title>
+      <link>https://github.com/apache/arrow-go</link>
+      <description>&lt;p&gt;Official Go implementation of Apache Arrow&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://arrow.apache.org/go/&quot;&gt;https://arrow.apache.org/go/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/af124f077025368ff44ab9d19b6f2e0dcfaec8fb1b4822443c79d15db498ae3c/apache/arrow-go" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>apple/swift-crypto</title>
+      <link>https://github.com/apple/swift-crypto</link>
+      <description>&lt;p&gt;Open-source implementation of a substantial portion of the API of Apple CryptoKit suitable for use on all Swift supported platforms.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://swiftpackageindex.com/apple/swift-crypto/documentation/crypto&quot;&gt;https://swiftpackageindex.com/apple/swift-crypto/documentation/crypto&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6d9653dd325c3693127f2f57223efd2794290dd8dbd45ced29f086c84c8920e6/apple/swift-crypto" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ROCm/rocm-libraries</title>
+      <link>https://github.com/ROCm/rocm-libraries</link>
+      <description>&lt;p&gt;super repo for rocm libraries&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3feaa65b70131c1fe694a463580204dbcad071add14441bbea65bffc1f0051ee/ROCm/rocm-libraries" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>BLAKE3-team/BLAKE3</title>
+      <link>https://github.com/BLAKE3-team/BLAKE3</link>
+      <description>&lt;p&gt;the official Rust and C implementations of the BLAKE3 cryptographic hash function&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/11f40a363d4ffa9f31432180821f42b48f9d8b6f10dfc1ad476bce10c44ccefd/BLAKE3-team/BLAKE3" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>riscv/riscv-arch-test</title>
+      <link>https://github.com/riscv/riscv-arch-test</link>
+      <description>&lt;p&gt;The RISC-V Architectural Certification Tests (ACTs) are a set of assembly language tests designed to certify that a design faithfully implements the RISC-V specification.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://riscv.atlassian.net/browse/RVG-141&quot;&gt;https://riscv.atlassian.net/browse/RVG-141&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/fa5c272ed56e455b14ca66b1d36c9d56280535447b242d1c8e0c8bc819e8d45d/riscv/riscv-arch-test" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Rangi42/polishedcrystal</title>
+      <link>https://github.com/Rangi42/polishedcrystal</link>
+      <description>&lt;p&gt;An upgrade to Pokémon Crystal. Brings features and content up to date, and adds some original content.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.pokecommunity.com/threads/pok%C3%A9mon-polished-crystal-update-3-1-1.373172/&quot;&gt;https://www.pokecommunity.com/threads/pok%C3%A9mon-polished-crystal-update-3-1-1.373172/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/af139720fcfb7156db178a2f894275879b3ec55b980a488b07d7b856ff0dcc35/Rangi42/polishedcrystal" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ebitengine/purego</title>
+      <link>https://github.com/ebitengine/purego</link>
+      <description>&lt;p&gt;A library for calling C functions from Go without Cgo&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/921a79ed927641a7984082b5d4b56ee7b6691fefeb64133ff984ed5b82208868/ebitengine/purego" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>pret/pokecrystal</title>
+      <link>https://github.com/pret/pokecrystal</link>
+      <description>&lt;p&gt;Disassembly of Pokémon Crystal&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://pret.github.io/pokecrystal/&quot;&gt;https://pret.github.io/pokecrystal/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e39374d01ab6998d33f28fd9f420c0951a440caf2c2f3da495c419530bc00124/pret/pokecrystal" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>riscv-software-src/riscv-tests</title>
+      <link>https://github.com/riscv-software-src/riscv-tests</link>
+      <description>&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://riscv.atlassian.net/browse/RVG-476&quot;&gt;https://riscv.atlassian.net/browse/RVG-476&lt;/a&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/edd423a090d59abafc7c2a640314217358784c17bf74575066e62e16c04c74ac/riscv-software-src/riscv-tests" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>86Box/roms</title>
+      <link>https://github.com/86Box/roms</link>
+      <description>&lt;p&gt;ROMs for the 86Box emulator. For development versions of 86Box, the recommended way to use this repository is to clone it instead of downloading the tagged releases.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/bf73b0674e01b69d65c352dd27773f4b1698d863a1f23a729a40c5d644d6802a/86Box/roms" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>vxunderground/MalwareSourceCode</title>
+      <link>https://github.com/vxunderground/MalwareSourceCode</link>
+      <description>&lt;p&gt;Collection of malware source code for a variety of platforms in an array of different programming languages.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://vx-underground.org&quot;&gt;https://vx-underground.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/302800491/44604f00-0b00-11eb-8160-9e389c61d28d" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ThirteenAG/GTAIV.EFLC.FusionFix</title>
+      <link>https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix</link>
+      <description>&lt;p&gt;This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://fusionfix.io/iv&quot;&gt;https://fusionfix.io/iv&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/203648476/8b39955c-5eb7-454a-8666-3d10b6674da7" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>hiteshchoudhary/open-source-contribution</title>
+      <link>https://github.com/hiteshchoudhary/open-source-contribution</link>
+      <description>&lt;p&gt;A repo to contribute in open source via README only. A dream repo for open source beginner&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8790e83ad3f4341a5deac7b0cf737509eb71ff27e4e6ee45ca9fb07040c16d28/hiteshchoudhary/open-source-contribution" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>RibShark/OmniDrive</title>
+      <link>https://github.com/RibShark/OmniDrive</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/425912bbb5200173863ba1f377776a7b26297ce94d95b13b3d18f079ced660e1/RibShark/OmniDrive" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leachim6/hello-world</title>
+      <link>https://github.com/leachim6/hello-world</link>
+      <description>&lt;p&gt;Hello world in every computer language. Thanks to everyone who contributes to this, make sure to see contributing.md for contribution instructions!&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://github.com/leachim6/hello-world/wikis&quot;&gt;http://github.com/leachim6/hello-world/wikis&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e6fae4cc3bf20b41229d22ffb5b9305c6f0169787a9b34c9d24d2d1a35498bfb/leachim6/hello-world" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Makefile Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of Makefile on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:05:15 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>ashishb/android-security-awesome</title>
+      <link>https://github.com/ashishb/android-security-awesome</link>
+      <description>&lt;p&gt;A collection of android security related resources&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7ad93fe7540783267b98171ad28bf3c671785de782fb94b48bc1a7620e01107d/ashishb/android-security-awesome" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>openwrt/packages</title>
+      <link>https://github.com/openwrt/packages</link>
+      <description>&lt;p&gt;Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/15fd78029f6c8d667adcc2a253b7e01370612bd871a7b6a75172c643482824fe/openwrt/packages" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>LibreELEC/LibreELEC.tv</title>
+      <link>https://github.com/LibreELEC/LibreELEC.tv</link>
+      <description>&lt;p&gt;Just enough OS for KODI&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://libreelec.tv&quot;&gt;http://libreelec.tv&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2f2de17a11c8de4f0c7e130d112c2d0bb4b9dcbb8e06ea1b0bec781454feacd2/LibreELEC/LibreELEC.tv" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>freebsd/freebsd-ports</title>
+      <link>https://github.com/freebsd/freebsd-ports</link>
+      <description>&lt;p&gt;FreeBSD ports tree (read-only mirror)&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.FreeBSD.org/ports&quot;&gt;https://www.FreeBSD.org/ports&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/06a94199c982162ea37e772722cb67803c3a701d9253daa29b548e47334a59c9/freebsd/freebsd-ports" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>geneontology/go-ontology</title>
+      <link>https://github.com/geneontology/go-ontology</link>
+      <description>&lt;p&gt;Source ontology files for the Gene Ontology&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://geneontology.org/page/download-ontology&quot;&gt;http://geneontology.org/page/download-ontology&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/37750722/d90ca416-78f8-49c5-8480-ebb9f2c91dfb" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>adriannovegil/awesome-observability</title>
+      <link>https://github.com/adriannovegil/awesome-observability</link>
+      <description>&lt;p&gt;Awesome observability page&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2c373ac3c869ba235ac9fb4dce2cfdbdb9a90eba9f00b81af82b334a44dd44e4/adriannovegil/awesome-observability" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>open-telemetry/opentelemetry-proto</title>
+      <link>https://github.com/open-telemetry/opentelemetry-proto</link>
+      <description>&lt;p&gt;OpenTelemetry protocol (OTLP) specification and Protobuf definitions&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://opentelemetry.io/docs/specs/otlp/&quot;&gt;https://opentelemetry.io/docs/specs/otlp/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3e6c51a679732b4d658d8cfa1151ee41882d84244515a180054266605f60b761/open-telemetry/opentelemetry-proto" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>awesome-selfhosted/awesome-selfhosted-data</title>
+      <link>https://github.com/awesome-selfhosted/awesome-selfhosted-data</link>
+      <description>&lt;p&gt;machine-readable data for https://awesome-selfhosted.net&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://awesome-selfhosted.net&quot;&gt;https://awesome-selfhosted.net&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5e6a246e4a3ad171bc29d3c003637ba0777170d3bfee62c793bd5d4216a2d3d9/awesome-selfhosted/awesome-selfhosted-data" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>SynoCommunity/spksrc</title>
+      <link>https://github.com/SynoCommunity/spksrc</link>
+      <description>&lt;p&gt;Cross compilation framework to create native packages for the Synology&#39;s NAS&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://synocommunity.com&quot;&gt;https://synocommunity.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/757e44d27766f86b1b8d0c2aa71a2a861b0d2d930ae18ed6e281e7895fbabbc4/SynoCommunity/spksrc" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ROCKNIX/distribution</title>
+      <link>https://github.com/ROCKNIX/distribution</link>
+      <description>&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://rocknix.org&quot;&gt;https://rocknix.org&lt;/a&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3bc65c5612751da09d6dcd805c1bcb4d788bbaa5ce0d24909290fcafc247d579/ROCKNIX/distribution" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>motioneye-project/motioneyeos</title>
+      <link>https://github.com/motioneye-project/motioneyeos</link>
+      <description>&lt;p&gt;A Video Surveillance OS For Single-board Computers&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/70729ef77dcfdd9dfd0eea9bb7bc32f0e4d5a664f678b48b34e31eb9945a812d/motioneye-project/motioneyeos" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>dbt-labs/dbt-utils</title>
+      <link>https://github.com/dbt-labs/dbt-utils</link>
+      <description>&lt;p&gt;Utility functions for dbt projects.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://hub.getdbt.com/dbt-labs/dbt_utils/latest/&quot;&gt;https://hub.getdbt.com/dbt-labs/dbt_utils/latest/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8f0a05f75b429ad8de5e5d6e47123a5d20936d676e7d031caa3327beab27cba5/dbt-labs/dbt-utils" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>duhow/xiaoai-patch</title>
+      <link>https://github.com/duhow/xiaoai-patch</link>
+      <description>&lt;p&gt;Patching for XiaoAi Speakers (小爱音箱), add custom binaries and open source software. Tested on LX06, LX01, LX05, L09A&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/73f8da7aafdd42506d834a51c3b14ef2c82befdbf989aba39c9e45d91bd86cce/duhow/xiaoai-patch" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>pfsense/FreeBSD-ports</title>
+      <link>https://github.com/pfsense/FreeBSD-ports</link>
+      <description>&lt;p&gt;FreeBSD ports tree with pfSense changes&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/dea0d2b512c13ea6a4cf3898e4f2eb6a63bfa4b4a30ae16f98eedd01ab2bbd1f/pfsense/FreeBSD-ports" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cncf/people</title>
+      <link>https://github.com/cncf/people</link>
+      <description>&lt;p&gt;Stores the data that will populate the various people listings on cncf.io&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/505b19810e80bc587ea0e353a820d10ef725ffadcf36390dce7bfde079b5c18e/cncf/people" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>shaaravraghu/ClipWallet</title>
+      <link>https://github.com/shaaravraghu/ClipWallet</link>
+      <description>&lt;p&gt;Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/1162746169/295748cc-b659-4c24-b9ac-66f68de45d0f" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>sidpalas/devops-directive-docker-course</title>
+      <link>https://github.com/sidpalas/devops-directive-docker-course</link>
+      <description>&lt;p&gt;Companion repo for complete Docker course&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4ea3fac9bf1d3ccbb4276fbb96bccd389061a6981722f5903154a6afc4259410/sidpalas/devops-directive-docker-course" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>thenullastris/Zenith-Launcher</title>
+      <link>https://github.com/thenullastris/Zenith-Launcher</link>
+      <description>&lt;p&gt;A Minecraft: Java Edition Launcher for iOS based on PojavLauncher&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0d0778c42f226fbf35278afe02a172bb61b1ce779f95ad802d581ddcaf6a7397/thenullastris/Zenith-Launcher" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>qmk/qmk_userspace</title>
+      <link>https://github.com/qmk/qmk_userspace</link>
+      <description>&lt;p&gt;Userspace for the open-source QMK keyboard firmware.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://qmk.fm/&quot;&gt;https://qmk.fm/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/fd9eb1811f1ade425d81cad66de11811d4f4f191cc02cedee26823c443976112/qmk/qmk_userspace" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

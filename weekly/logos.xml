@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Logos Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of Logos on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:05:09 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>dayanch96/YTLite</title>
+      <link>https://github.com/dayanch96/YTLite</link>
+      <description>&lt;p&gt;A flexible enhancer for YouTube on iOS&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f4ab885193a64a5954570861b1a9432239f495d37c21d7a63b74992966a6570d/dayanch96/YTLite" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>HierarchThurs/DYKiller</title>
+      <link>https://github.com/HierarchThurs/DYKiller</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/dc6411b1b0ff539a654db90acad9ae53f5ef9cbb72b6b72661620e107ba9cde2/HierarchThurs/DYKiller" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Tonwalter888/YouMod</title>
+      <link>https://github.com/Tonwalter888/YouMod</link>
+      <description>&lt;p&gt;A YouTube tweak that try to make similar features from YTLite as much as possible.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4b99e18d25fa22b0e6579e4cd3fb76835fcab13d8e90dd3bd520a2664c3e5838/Tonwalter888/YouMod" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

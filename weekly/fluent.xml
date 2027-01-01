@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Fluent Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of Fluent on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:00:37 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>SlimeVR/SlimeVR-Server</title>
+      <link>https://github.com/SlimeVR/SlimeVR-Server</link>
+      <description>&lt;p&gt;Server app for SlimeVR ecosystem&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://slimevr.dev&quot;&gt;https://slimevr.dev&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0bff1b89a04354465f1e407aa767cdcebed8ffd2bf08f0e7da8b9179730ad8a4/SlimeVR/SlimeVR-Server" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>janeczku/calibre-web</title>
+      <link>https://github.com/janeczku/calibre-web</link>
+      <description>&lt;p&gt;📚 Web app for browsing, reading and downloading eBooks stored in a Calibre database&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a98b47f2c56f075265415394dd1343f407c5414e42bbe61437f1712bca7bce9f/janeczku/calibre-web" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

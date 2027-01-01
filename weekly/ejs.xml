@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub EJS Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of EJS on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:00:05 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>github/haikus-for-codespaces</title>
+      <link>https://github.com/github/haikus-for-codespaces</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1519b9d70b533b46d838ec63b6763db45ca50276cb16aebcef92990134aabb34/github/haikus-for-codespaces" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

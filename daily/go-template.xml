@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Go Template Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of Go Template on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:02:26 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>zabbix/zabbix</title>
+      <link>https://github.com/zabbix/zabbix</link>
+      <description>&lt;p&gt;Real-time monitoring of IT components and services, such as networks, servers, VMs, applications and the cloud.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.zabbix.com/&quot;&gt;https://www.zabbix.com/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f2a2420b2e3a8d6130f50fcdf88a23473b367c99ea36cf653483caee4daf226e/zabbix/zabbix" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>bitnami/charts</title>
+      <link>https://github.com/bitnami/charts</link>
+      <description>&lt;p&gt;Bitnami Helm Charts&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://bitnami.com&quot;&gt;https://bitnami.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/63e963c4c9f6183137f488aab84c9eaa8bab39a4d6ecd78facfa567a897e54e4/bitnami/charts" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>hyperledger-bevel/bevel</title>
+      <link>https://github.com/hyperledger-bevel/bevel</link>
+      <description>&lt;p&gt;An automation framework for rapidly and consistently deploying production-ready DLT platforms&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://hyperledger-bevel.readthedocs.io/en/latest/&quot;&gt;https://hyperledger-bevel.readthedocs.io/en/latest/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/215624636/bc2b5564-9027-4269-b0e8-78f24e8f349a" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>grafana/helm-charts</title>
+      <link>https://github.com/grafana/helm-charts</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ab4883b628234070f8ebea204236953542deb26afb9d77f2bd53e38283f6c718/grafana/helm-charts" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>GoogleCloudPlatform/magic-modules</title>
+      <link>https://github.com/GoogleCloudPlatform/magic-modules</link>
+      <description>&lt;p&gt;Add Google Cloud Platform support to Terraform&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://googlecloudplatform.github.io/magic-modules/&quot;&gt;https://googlecloudplatform.github.io/magic-modules/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/114834469/a3545980-8266-11e9-8f93-b0227549cea7" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

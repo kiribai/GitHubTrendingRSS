@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Fluent Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of Fluent on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:01:23 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>janeczku/calibre-web</title>
+      <link>https://github.com/janeczku/calibre-web</link>
+      <description>&lt;p&gt;📚 Web app for browsing, reading and downloading eBooks stored in a Calibre database&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a98b47f2c56f075265415394dd1343f407c5414e42bbe61437f1712bca7bce9f/janeczku/calibre-web" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

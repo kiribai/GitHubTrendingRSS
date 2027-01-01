@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub DM Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of DM on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 07:59:57 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>vgstation-coders/vgstation13</title>
+      <link>https://github.com/vgstation-coders/vgstation13</link>
+      <description>&lt;p&gt;Butts&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/870ceae6180b8003443b4362000f914c2476ed7ed397af520dbddaacd2d7a226/vgstation-coders/vgstation13" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Smali Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of Smali on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:11:19 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>Producdevity/gamehub-lite</title>
+      <link>https://github.com/Producdevity/gamehub-lite</link>
+      <description>&lt;p&gt;GameHub Lite is a community-maintained modified version of GameHub for education purposes&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.emuready.com/&quot;&gt;https://www.emuready.com/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/896959b188896e31a8ccc1b364e08f427b0be0f3fa9a6d391a739bc49add1d7a/Producdevity/gamehub-lite" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>RANH-F/Smartisan-original-launcher</title>
+      <link>https://github.com/RANH-F/Smartisan-original-launcher</link>
+      <description>&lt;p&gt;这个项目想做的，不只是让原版 Smartisan Launcher 重新运行起来，而是希望在今天越来越复杂、花哨的 Android 系统上，让人们重新看见 Smartisan OS 那套简洁、精致、统一，并始终认真对待细节的设计美学。&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/170d00e2902ee8a65fd5bdef16be7607db6e2f728229239f050b1418fc592cd1/RANH-F/Smartisan-original-launcher" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>AhMyth/AhMyth-Android-RAT</title>
+      <link>https://github.com/AhMyth/AhMyth-Android-RAT</link>
+      <description>&lt;p&gt;Android Remote Administration Tool&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a7265a58f0e39fc4e8359fc9c10efa0c4c51a0824086a82de837f83ae8b8887b/AhMyth/AhMyth-Android-RAT" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>vtosters/lite</title>
+      <link>https://github.com/vtosters/lite</link>
+      <description>&lt;p&gt;Модифицированный клиент VK&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/760c2870a824065f6e0d8322b5c427a92e0ab930140bf1e6ab3d3828f0a719d7/vtosters/lite" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

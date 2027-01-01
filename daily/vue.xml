@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Vue Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of Vue on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:14:54 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>yuhonas/free-exercise-db</title>
+      <link>https://github.com/yuhonas/free-exercise-db</link>
+      <description>&lt;p&gt;Open public JSON dataset of 800+ exercises, schema validated, linted, and structured for easy integration, complete with a demo explorable web frontend&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://yuhonas.github.io/free-exercise-db/&quot;&gt;https://yuhonas.github.io/free-exercise-db/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/621570166/67f5dc5c-cf5c-4059-8215-b86d4eb70474" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>FreeTubeApp/FreeTube</title>
+      <link>https://github.com/FreeTubeApp/FreeTube</link>
+      <description>&lt;p&gt;An Open Source YouTube app for privacy&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://freetubeapp.io/&quot;&gt;https://freetubeapp.io/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/74a485ed862e972ed64e958fa741d2905e37a121745cda697ca4ab85b9b60e3e/FreeTubeApp/FreeTube" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>advplyr/audiobookshelf-app</title>
+      <link>https://github.com/advplyr/audiobookshelf-app</link>
+      <description>&lt;p&gt;Mobile application for Audiobookshelf&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://audiobookshelf.org&quot;&gt;https://audiobookshelf.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5be57e7452c06e224a27213a7c40a7cf31a70d9d2c07ffb09c8aa615825b13f4/advplyr/audiobookshelf-app" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>frappe/helpdesk</title>
+      <link>https://github.com/frappe/helpdesk</link>
+      <description>&lt;p&gt;Modern, Streamlined, Free and Open Source Customer Service Software&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://frappe.io/helpdesk&quot;&gt;https://frappe.io/helpdesk&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/419635982/817f2750-a9db-4170-9f1b-eb031573ed62" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>RikkaApps/websites</title>
+      <link>https://github.com/RikkaApps/websites</link>
+      <description>&lt;p&gt;Websites for Rikka apps.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://rikka.app&quot;&gt;https://rikka.app&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6a93f6226237bcce7162b04f57b07a817165aae4bdd50e64cae62c5d574442e3/RikkaApps/websites" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>hefengxian/my-ielts</title>
+      <link>https://github.com/hefengxian/my-ielts</link>
+      <description>&lt;p&gt;雅思词汇真经、雅思语法、听力 179、阅读 538 同义替换等。Everything during preparing for my IELTS exam.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://hefengxian.github.io/my-ielts/&quot;&gt;https://hefengxian.github.io/my-ielts/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/53ee999fca1ab2ab5264bab955f1513dede740b0dd4e2c095790be781d2d97de/hefengxian/my-ielts" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>zyronon/TypeWords</title>
+      <link>https://github.com/zyronon/TypeWords</link>
+      <description>&lt;p&gt;Practice English, one strike, one step forward&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://typewords.cc&quot;&gt;https://typewords.cc&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2a79df5109381f5ea55c46284604a28a6b1084462a8e143f6378e806cdd4f998/zyronon/TypeWords" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>CorentinTh/it-tools</title>
+      <link>https://github.com/CorentinTh/it-tools</link>
+      <description>&lt;p&gt;Collection of handy online tools for developers, with great UX.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://it-tools.tech&quot;&gt;https://it-tools.tech&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0474d3940241887cb12faee908f8ee833ef9176708e5d95bb5de8f05c35f1344/CorentinTh/it-tools" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>HuLaSpark/HuLa</title>
+      <link>https://github.com/HuLaSpark/HuLa</link>
+      <description>&lt;p&gt;🍀 A cross-platform instant messaging desktop application with exceptional performance built on Rust + Vue3, compatible with Windows, macOS, Linux, Android, and iOS（一款基于Rust+Vue3极致性能的跨平台即时通讯桌面应用，兼容Windows、MacOS、Linux、Android、IOS）&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://hulaspark.com&quot;&gt;https://hulaspark.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/743770309/f9a947fc-ef2c-4a91-acef-36315a589364" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>lissy93/dashy</title>
+      <link>https://github.com/lissy93/dashy</link>
+      <description>&lt;p&gt;🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://dashy.to&quot;&gt;https://dashy.to&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/343078060/82f850a2-b1af-4e9f-9245-c92700d74856" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>wux1an/wxapkg</title>
+      <link>https://github.com/wux1an/wxapkg</link>
+      <description>&lt;p&gt;跨平台微信小程序反编译 GUI 工具，.wxapkg 文件扫描 + 解密 + 解包工具&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/063410a4f3fb1c4317e037c1269667c9ff1e8a9e73fa832dd8bfb60a66357c27/wux1an/wxapkg" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Tencent/tdesign-miniprogram</title>
+      <link>https://github.com/Tencent/tdesign-miniprogram</link>
+      <description>&lt;p&gt;Wechat MiniProgram and Uniapp UI components lib for TDesign&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://tdesign.tencent.com/miniprogram&quot;&gt;https://tdesign.tencent.com/miniprogram&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8f0345b4a35b63bdee873a096d912eb29e2d1cfba15573ff40d2c3859f73266f/Tencent/tdesign-miniprogram" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>varletjs/varlet</title>
+      <link>https://github.com/varletjs/varlet</link>
+      <description>&lt;p&gt;A Vue3 component library based on Material Design 2 and 3, supporting mobile and desktop.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://varletjs.org&quot;&gt;https://varletjs.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2b928551022acd6ee8deee0e9f3c67d22350456111b4daf19ebc2b9a681181b3/varletjs/varlet" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>markterence/discord-quest-completer</title>
+      <link>https://github.com/markterence/discord-quest-completer</link>
+      <description>&lt;p&gt;A Windows desktop application to complete quests on Discord without installing the full actual games.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/76bf95dcd78ff28b35fa05f8d072cc5d322fca303729f1b5df08354773f95a51/markterence/discord-quest-completer" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

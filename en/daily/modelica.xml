@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Modelica Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of Modelica on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:07:07 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>lbl-srg/modelica-buildings</title>
+      <link>https://github.com/lbl-srg/modelica-buildings</link>
+      <description>&lt;p&gt;Modelica Buildings library&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6dc3295d225dfd058cebb91d763f970505a5806036168d283015e1c5da13f06c/lbl-srg/modelica-buildings" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

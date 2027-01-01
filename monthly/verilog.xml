@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Verilog Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of Verilog on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:13:46 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>The-OpenROAD-Project/OpenROAD</title>
+      <link>https://github.com/The-OpenROAD-Project/OpenROAD</link>
+      <description>&lt;p&gt;OpenROAD&#39;s unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/latest/&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://theopenroadproject.org/&quot;&gt;https://theopenroadproject.org/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/fb9ccc9dffd1fdf9db0b7bb51f7335205287e32a81b7b11dbdf6f506b7f3a765/The-OpenROAD-Project/OpenROAD" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>steveicarus/iverilog</title>
+      <link>https://github.com/steveicarus/iverilog</link>
+      <description>&lt;p&gt;Icarus Verilog&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://steveicarus.github.io/iverilog/&quot;&gt;https://steveicarus.github.io/iverilog/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/31a6e699f2b00ad3a1589c0a5dcc281c074b83b376bb4f17a84ec54c2e3387d6/steveicarus/iverilog" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>The-OpenROAD-Project/OpenROAD-flow-scripts</title>
+      <link>https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts</link>
+      <description>&lt;p&gt;OpenROAD&#39;s scripts implementing an RTL-to-GDS Flow. Documentation at https://openroad-flow-scripts.readthedocs.io/en/latest/&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://theopenroadproject.org/&quot;&gt;https://theopenroadproject.org/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8f8edbebd26b4d42e9af3db4ec059642db9c8cc31da3fd450b279c9f46b51526/The-OpenROAD-Project/OpenROAD-flow-scripts" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>YosysHQ/picorv32</title>
+      <link>https://github.com/YosysHQ/picorv32</link>
+      <description>&lt;p&gt;PicoRV32 - A Size-Optimized RISC-V CPU&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e34a1556e7e3d80ad49b2fde702b80294ca9ea3a5253b27133645c90cbdcd38d/YosysHQ/picorv32" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>nvdla/hw</title>
+      <link>https://github.com/nvdla/hw</link>
+      <description>&lt;p&gt;RTL, Cmodel, and testbench for NVDLA&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e279264bdf462a891e76ac122ee2a749bd90946134d3fbcb8572159011f95371/nvdla/hw" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>FeSens/openTPU</title>
+      <link>https://github.com/FeSens/openTPU</link>
+      <description>&lt;p&gt;An open-source AI accelerator, developed by AI: RTL, ISA, simulator, compiler and profiler in one repo. Runs Qwen3, LFM2.5 and Qwen3.5 on a Kintex-7 PCIe card.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/afc68f19b55691f20ee09d012418b2f2d3aa7a78087ca7a6484ae4f3926c3564/FeSens/openTPU" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

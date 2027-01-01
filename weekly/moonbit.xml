@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub MoonBit Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of MoonBit on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:06:42 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>moonbitlang/openseek</title>
+      <link>https://github.com/moonbitlang/openseek</link>
+      <description>&lt;p&gt;DeepSeek-backed MoonBit coding agent.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://moonbit365.com&quot;&gt;https://moonbit365.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e44ac741032bf6c5ea8df43965b3021fd379c13cedcea466d1dd25b6beee188a/moonbitlang/openseek" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

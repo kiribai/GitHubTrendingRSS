@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub MLIR Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of MLIR on GitHub</description>
+    
+    <pubDate>Fri, 01 Jan 2027 08:06:55 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>triton-lang/triton</title>
+      <link>https://github.com/triton-lang/triton</link>
+      <description>&lt;p&gt;Development repository for the Triton language and compiler&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://triton-lang.org/&quot;&gt;https://triton-lang.org/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7c9cb4fe3583ffa4317d3c88860abe214576b520c35a1ac26a9a8bfab2b89d4a/triton-lang/triton" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>facebookexperimental/triton</title>
+      <link>https://github.com/facebookexperimental/triton</link>
+      <description>&lt;p&gt;Github mirror of trition-lang/triton repo.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/15cab0b3b47f3a8e0f72b8887d5815d234c94fdfe57233df1f4b882a883d167a/facebookexperimental/triton" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>
